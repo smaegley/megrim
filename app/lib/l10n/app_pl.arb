@@ -431,7 +431,7 @@
   "@medClassSimpleExamples": {
     "description": "[medical] Examples under the class name. Generic drug names; use the local names (paracetamol / acetaminophen)."
   },
-  "medClassGepantExamples": "ubrogepant, rimegepant, zavegepant",
+  "medClassGepantExamples": "ubrogepant, rymegepant, zavegepant",
   "@medClassGepantExamples": {
     "description": "[medical] Examples under the class name. Generic drug names."
   },
@@ -525,7 +525,7 @@
   "@caveatNotCausation": {
     "description": "Caveat under Suspected Factors and Migraine days vs clear days."
   },
-  "trackedNeedsDays": "Wymagana liczba zarejestrowanych dni: {needDays}, w tym co najmniej {needMigraine} z migreną i {needClear} bez migreny. Dotychczas (od pierwszego odnotowania dnia bez migreny): {tracked} zarejestrowanych, {migraine} z migreną, {clear} bez migreny.",
+  "trackedNeedsDays": "Wymagana liczba zarejestrowanych dni: {needDays}, w tym co najmniej {needMigraine} z migreną i {needClear} bez migreny. Dotychczas (od pierwszego oznaczenia dnia bez migreny): {tracked} zarejestrowanych, {migraine} z migreną, {clear} bez migreny.",
   "@trackedNeedsDays": {
     "description": "Why Migraine days vs clear days isn't shown yet. A 'clear day' is a day logged as migraine-free with a check-in.",
     "placeholders": {
@@ -585,7 +585,7 @@
   "@homeTabSettings": {
     "description": "Bottom navigation tab."
   },
-  "legalMedicalDisclaimer": "Megrim to osobisty dziennik, a nie wyrób medyczny. Nie służy do diagnozowania, leczenia, wyleczenia ani zapobiegania jakimkolwiek schorzeniom. „Potencjalne czynniki” to zależności statystyczne w Twoim własnym dzienniku — zależność statystyczna nie oznacza związku przyczynowego. Zawsze konsultuj się z wykwalifikowanym pracownikiem ochrony zdrowia w sprawie swoich migren oraz przed podjęciem jakichkolwiek decyzji dotyczących leczenia.",
+  "legalMedicalDisclaimer": "Megrim to osobisty dziennik, a nie wyrób medyczny. Nie służy do diagnozowania, leczenia ani wyleczenia jakichkolwiek schorzeń, ani do zapobiegania im. „Potencjalne czynniki” to zależności statystyczne w Twoim własnym dzienniku — zależność statystyczna nie oznacza związku przyczynowego. Zawsze konsultuj się z wykwalifikowanym pracownikiem ochrony zdrowia w sprawie swoich migren oraz przed podjęciem jakichkolwiek decyzji dotyczących leczenia.",
   "@legalMedicalDisclaimer": {
     "description": "[legal] [medical] The medical disclaimer, accepted during onboarding and shown in About and the PDF report. Needs a second reviewer. Keep 'Megrim' untranslated; 'Suspected factors' is the name of an Analytics card."
   },
@@ -653,7 +653,7 @@
   "@onboardingHomeTitle": {
     "description": "Title of the onboarding step that asks for a home location."
   },
-  "onboardingHomeBody": "Służy do lokalnego obliczania długości dnia i pory roku oraz — wyłącznie jeśli w następnym kroku włączysz dane pogodowe — do pobierania pogody dla wpisów. Wyszukiwanie w tym miejscu przesyła wpisaną nazwę miejscowości do usługi geokodowania Open-Meteo w celu ustalenia współrzędnych. Później przesyłane mogą być wyłącznie współrzędne zaokrąglone do ok. 1 km i tylko w celu pobrania pogody. Wolisz nie wyszukiwać online? Wpisz współrzędne GPS lub kod Plus Code — oba są odczytywane na urządzeniu.",
+  "onboardingHomeBody": "Służy do lokalnego obliczania długości dnia i pory roku oraz — wyłącznie jeśli w następnym kroku włączysz dane pogodowe — do pobierania pogody dla wpisów. Wyszukiwanie w tym miejscu przesyła wpisaną nazwę miejscowości do usługi geokodowania Open-Meteo w celu ustalenia współrzędnych. Później przesyłane mogą być wyłącznie współrzędne zaokrąglone do ok. 1 km i tylko w celu pobrania pogody. Wolisz nie wyszukiwać online? Wpisz współrzędne GPS lub kod Plus Code — oba formaty są odczytywane na urządzeniu.",
   "@onboardingHomeBody": {
     "description": "[legal] Explains what the home location is used for and what is sent over the network. Keep it as precise as the English. 'Plus Code' is the name of Google's open location code format."
   },
@@ -867,7 +867,7 @@
       }
     }
   },
-  "settingsDailyReminderExplain": "Jedno powiadomienie dziennie z pytaniem, jak minął dzień, oraz opcjami „Dzisiaj bez migreny” i „Zapisz”. Nie ujawnia żadnych informacji o Twoim zdrowiu, a żadne dane nie opuszczają telefonu.",
+  "settingsDailyReminderExplain": "Jedno powiadomienie dziennie z pytaniem, jak minął dzień, oraz opcjami „Dzisiaj bez migreny” i „Dodaj wpis”. Nie ujawnia żadnych informacji o Twoim zdrowiu, a żadne dane nie opuszczają telefonu.",
   "@settingsDailyReminderExplain": {
     "description": "In the daily reminder dialog. 'No migraine today' and 'Log' are the notification's two buttons; use the same words as those buttons."
   },
@@ -1077,7 +1077,7 @@
   "@daysSinceNoHistory": {
     "description": "Days-since-last-migraine card (Log and Analytics): shown until there are enough attacks to compare the current gap with the usual one."
   },
-  "daysSinceWellWithin": "Wyraźnie poniżej typowego odstępu (średnio {avg} dni).",
+  "daysSinceWellWithin": "Wyraźnie poniżej typowego odstępu (średnio {avg} d).",
   "@daysSinceWellWithin": {
     "description": "Days-since-last-migraine card: the gap since the last migraine is well below the usual gap between migraines. 'd' = days.",
     "placeholders": {
@@ -1087,7 +1087,7 @@
       }
     }
   },
-  "daysSinceApproaching": "Zbliżasz się do średniego odstępu (średnio {avg} dni).",
+  "daysSinceApproaching": "Zbliżasz się do średniego odstępu (średnio {avg} d).",
   "@daysSinceApproaching": {
     "description": "Days-since-last-migraine card: the gap is getting close to the average gap between migraines. 'd' = days.",
     "placeholders": {
@@ -1097,7 +1097,7 @@
       }
     }
   },
-  "daysSincePast": "Przekroczono średni odstęp (średnio {avg} dni).",
+  "daysSincePast": "Przekroczono średni odstęp (średnio {avg} d).",
   "@daysSincePast": {
     "description": "Days-since-last-migraine card: the gap is longer than the average gap between migraines. 'd' = days.",
     "placeholders": {
@@ -1107,7 +1107,7 @@
       }
     }
   },
-  "daysSinceWellPast": "Znacznie przekroczono średni odstęp (średnio {avg} dni).",
+  "daysSinceWellPast": "Znacznie przekroczono średni odstęp (średnio {avg} d).",
   "@daysSinceWellPast": {
     "description": "Days-since-last-migraine card: the gap is much longer than usual. 'd' = days.",
     "placeholders": {
@@ -2696,7 +2696,7 @@
   "@notifActionNoMigraine": {
     "description": "Button on the daily reminder: record today as migraine-free."
   },
-  "notifActionLog": "Zapisz",
+  "notifActionLog": "Dodaj wpis",
   "@notifActionLog": {
     "description": "Button on the daily reminder: open the app to log a migraine. Short."
   },
@@ -3144,7 +3144,7 @@
   "@quickLogNotificationsOff": {
     "description": "Snack bar: the notification can't be shown because the phone blocks Megrim's notifications."
   },
-  "quickLogDiscardTitle": "Odrzucić ten napad migreny?",
+  "quickLogDiscardTitle": "Odrzucić ten wpis o migrenie?",
   "@quickLogDiscardTitle": {
     "description": "Confirmation title before deleting the migraine that is in progress."
   },
@@ -3160,7 +3160,7 @@
   "@quickLogDiscard": {
     "description": "Button: delete the migraine in progress (started by mistake)."
   },
-  "quickLogDiscarded": "Odrzucono napad migreny",
+  "quickLogDiscarded": "Odrzucono wpis o migrenie",
   "@quickLogDiscarded": {
     "description": "Snack bar after the migraine in progress was discarded (with Undo)."
   },

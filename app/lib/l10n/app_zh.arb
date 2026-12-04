@@ -99,7 +99,7 @@
   "@dataSymptomSound": {
     "description": "[medical] Default migraine symptom (phonophobia)."
   },
-  "dataSymptomSmell": "畏嗅",
+  "dataSymptomSmell": "气味敏感",
   "@dataSymptomSmell": {
     "description": "[medical] Default migraine symptom (osmophobia)."
   },
@@ -175,7 +175,7 @@
   "@dataMoonNew": {
     "description": "Moon phase."
   },
-  "dataMoonWaxingCrescent": "娥眉月",
+  "dataMoonWaxingCrescent": "蛾眉月",
   "@dataMoonWaxingCrescent": {
     "description": "Moon phase."
   },
@@ -339,11 +339,11 @@
   "@impactNormal": {
     "description": "Impact on the day, short button label: functioned normally. Answers 'How well could you do your usual things?'"
   },
-  "impactReduced": "下降",
+  "impactReduced": "受限",
   "@impactReduced": {
     "description": "Impact on the day, short button label: reduced function, did less or less well."
   },
-  "impactUnable": "无法",
+  "impactUnable": "无法活动",
   "@impactUnable": {
     "description": "Impact on the day, short button label: unable to do usual activities. Must not read as 'unable to stop me'."
   },
@@ -371,11 +371,11 @@
   "@impactUnableExplanation": {
     "description": "Shown under the impact buttons once 'Unable' is chosen."
   },
-  "medClassTriptan": "曲普坦",
+  "medClassTriptan": "曲普坦类",
   "@medClassTriptan": {
     "description": "[medical] Class of acute migraine medication."
   },
-  "medClassErgot": "麦角胺",
+  "medClassErgot": "麦角胺类",
   "@medClassErgot": {
     "description": "[medical] Class of acute migraine medication (ergotamines)."
   },
@@ -391,11 +391,11 @@
   "@medClassSimple": {
     "description": "[medical] Class of acute medication: paracetamol, ibuprofen, aspirin and similar (ICHD-3 'non-opioid analgesic')."
   },
-  "medClassGepant": "吉帕净类",
+  "medClassGepant": "吉泮类",
   "@medClassGepant": {
     "description": "[medical] Class of acute migraine medication (CGRP receptor antagonists)."
   },
-  "medClassDitan": "迪坦类",
+  "medClassDitan": "地坦类",
   "@medClassDitan": {
     "description": "[medical] Class of acute migraine medication (lasmiditan)."
   },
@@ -411,7 +411,7 @@
   "@medClassNotSet": {
     "description": "Shown for a medication the user hasn't given a class."
   },
-  "medClassTriptanExamples": "舒马曲普坦、利扎曲普坦、佐米曲普坦……",
+  "medClassTriptanExamples": "舒马普坦、利扎曲普坦、佐米曲普坦……",
   "@medClassTriptanExamples": {
     "description": "[medical] Examples under the class name in the picker. Generic drug names, no brands; use the local generic names."
   },
@@ -431,11 +431,11 @@
   "@medClassSimpleExamples": {
     "description": "[medical] Examples under the class name. Generic drug names; use the local names (paracetamol / acetaminophen)."
   },
-  "medClassGepantExamples": "乌布吉帕净、瑞美吉帕净、扎维吉帕净",
+  "medClassGepantExamples": "乌布吉泮、瑞美吉泮、扎维吉泮",
   "@medClassGepantExamples": {
     "description": "[medical] Examples under the class name. Generic drug names."
   },
-  "medClassDitanExamples": "拉司米定",
+  "medClassDitanExamples": "拉米地坦",
   "@medClassDitanExamples": {
     "description": "[medical] Example under the class name. Generic drug name."
   },
@@ -451,11 +451,11 @@
   "@overuseNoticeTitle": {
     "description": "[medical] Title of the notice shown when acute-medication days reached the ICHD-3 medication-overuse reference level in each of the last 3 months. Calm and factual; not a warning or a diagnosis."
   },
-  "overuseNoticeBody": "在过去 3 个完整月份中，您每月的急性用药天数已达到头痛指南（ICHD-3）用于评估药物过度使用性头痛的参考水平，即频繁使用急性药物可能使头痛更加频繁。这只是您记录内容的统计，并非诊断。请勿因此改变用药方式；建议与医生讨论。",
+  "overuseNoticeBody": "在最近 3 个完整月份中，您每个月使用急性期药物的天数均达到了头痛指南（ICHD-3）在评估药物过度使用性头痛时采用的参考水平；药物过度使用性头痛是指频繁使用急性期药物可能使头痛变得更频繁的情况。这只是对您所记录内容的统计，并非诊断。请勿因此改变您的用药方式；或许值得与您的医生讨论一下。",
   "@overuseNoticeBody": {
     "description": "[medical] Body of the medication-overuse notice. It must not say the user has medication-overuse headache, and must not tell them to stop or change a medication. Needs a second reviewer."
   },
-  "overuseLevelClass": "{medClass} 共 {days} 天（水平 {level}）",
+  "overuseLevelClass": "{medClass} 共 {days} 天（参考水平 {level}）",
   "@overuseLevelClass": {
     "description": "[medical] One month's reason for the notice: a class's medication days and the ICHD-3 reference level, e.g. 'Triptan on 11 days (level 10)'.",
     "placeholders": {
@@ -471,7 +471,7 @@
       }
     }
   },
-  "overuseLevelMixed": "多种类别共 {days} 天（水平 {level}）",
+  "overuseLevelMixed": "多类药物合计 {days} 天（参考水平 {level}）",
   "@overuseLevelMixed": {
     "description": "[medical] One month's reason for the notice when several classes together reached the level (ICHD-3 8.2.6).",
     "placeholders": {
@@ -585,11 +585,11 @@
   "@homeTabSettings": {
     "description": "Bottom navigation tab."
   },
-  "legalMedicalDisclaimer": "Megrim 是一款个人日记，并非医疗器械。它不诊断、治疗、治愈或预防任何疾病。“疑似因素”只是您自己记录中的统计关联——关联不等于因果。关于偏头痛问题以及任何治疗决定，请务必咨询合格的医疗专业人员。",
+  "legalMedicalDisclaimer": "Megrim 是一款个人日记，并非医疗器械。它不诊断、治疗、治愈或预防任何疾病。“疑似因素”只是您自己记录中的统计关联——关联不等于因果。有关您的偏头痛问题，以及在做出任何治疗决定之前，请务必咨询合格的医疗专业人员。",
   "@legalMedicalDisclaimer": {
     "description": "[legal] [medical] The medical disclaimer, accepted during onboarding and shown in About and the PDF report. Needs a second reviewer. Keep 'Megrim' untranslated; 'Suspected factors' is the name of an Analytics card."
   },
-  "legalPrivacySummary": "所有数据都保留在您的设备上。我们不运营服务器，也不收集任何信息——没有账户、没有分析统计、没有标识符、没有崩溃报告。天气增强默认关闭，除非您开启；开启后，应用唯一的自动网络流量是访问 Open-Meteo.com，用于获取您创建的记录的大致位置（约 1 公里取整）和日期的天气。备份使用您手机自带的备份功能（Android 为 Google，iPhone 为 iCloud 或您的电脑），您可以在其设置中控制；导出文件会保存到您选择的位置。",
+  "legalPrivacySummary": "所有数据都保留在您的设备上。我们不运营任何服务器，也不收集任何信息——没有账户、没有统计分析、没有标识符、没有崩溃报告。天气数据补充功能在您开启之前一直处于关闭状态；开启后，应用唯一的自动网络流量是访问 Open-Meteo.com，用于按您所创建记录的大致位置（取整至约 1 公里）和日期获取天气。备份使用您手机自带的备份功能（Android 上为 Google，iPhone 上为 iCloud 或您的电脑），由您在其设置中控制；导出文件会保存到您选择的位置。",
   "@legalPrivacySummary": {
     "description": "[legal] Privacy summary in About. Must stay as precise as the English: what is sent, to whom, and when. Keep 'Open-Meteo.com' as is."
   },
@@ -609,7 +609,7 @@
   "@legalShortDescription": {
     "description": "One-line description shown in About."
   },
-  "legalFullDescription": "Megrim 是一款开源、离线优先的偏头痛日记，帮助您找到个人诱因。应用会自动为您的记录添加时间、季节、日照和月相信息（如果您选择加入，还会添加当地天气和气压），并完全在手机上计算相关性。没有账户、没有云服务器、零追踪，您的健康数据完全私密并由您掌控。",
+  "legalFullDescription": "Megrim 是一款开源、离线优先的偏头痛日记，帮助您找到个人诱因。应用会自动为您的记录添加时段、季节、日照和月相信息（如果您选择开启，还会添加当地天气和气压），并完全在手机上计算相关性。没有账户、没有云服务器、零追踪，您的健康数据完全私密并由您掌控。",
   "@legalFullDescription": {
     "description": "Full description shown in About. Keep 'Megrim' untranslated."
   },
@@ -649,19 +649,19 @@
   "@onboardingContinue": {
     "description": "Button to the next onboarding step."
   },
-  "onboardingHomeTitle": "您的家庭位置",
+  "onboardingHomeTitle": "您的住所位置",
   "@onboardingHomeTitle": {
     "description": "Title of the onboarding step that asks for a home location."
   },
-  "onboardingHomeBody": "用于设备端计算日照和季节分析；并且——仅当您在下一步启用天气增强时——用于为您的记录获取天气。在此处搜索会将您输入的地名发送到 Open-Meteo 的地理编码器以查找坐标；此后只发送取整后（约 1 公里）的坐标，且仅用于获取天气。不想在线搜索？可以改为输入 GPS 坐标或 Plus 代码——两者均在设备端解析。",
+  "onboardingHomeBody": "在设备端用于日照和季节分析；并且——仅当您在下一步启用天气数据补充时——用于为您的记录获取天气。在此处搜索会将您输入的地名发送到 Open-Meteo 的地理编码服务以查找坐标；此后即使发送数据，也只会发送取整后（约 1 公里）的坐标，且仅用于获取天气。不想在线搜索？可以改为输入 GPS 坐标或 Plus Code——两者均在设备端解析。",
   "@onboardingHomeBody": {
     "description": "[legal] Explains what the home location is used for and what is sent over the network. Keep it as precise as the English. 'Plus Code' is the name of Google's open location code format."
   },
-  "onboardingWeatherTitle": "天气增强",
+  "onboardingWeatherTitle": "天气数据补充",
   "@onboardingWeatherTitle": {
     "description": "Title of the onboarding step that asks whether to fetch weather. 'Enrichment' means adding weather data to entries."
   },
-  "onboardingWeatherBody": "Megrim 可以获取每次偏头痛周围的天气——温度、湿度、气压、空气质量——以便分析功能寻找诸如发作前气压波动等规律。\n\n如果您开启此功能，记录的日期和取整后（约 1 公里）的坐标将发送到 Open-Meteo.com，这是一家非商业天气服务。除此之外，没有任何信息会离开您的设备：没有账户、没有遥测，也没有我们的服务器。\n\n关闭此功能，Megrim 将完全离线运行。您可以随时在设置中更改。",
+  "onboardingWeatherBody": "Megrim 可以获取每次偏头痛发作前后的天气——温度、湿度、气压、空气质量——以便“分析”寻找规律，例如发作前的气压波动。\n\n如果您开启此功能，记录的日期和取整后（约 1 公里）的坐标将发送到 Open-Meteo.com，这是一项非商业性的天气服务。除此之外，没有任何信息会离开您的设备：没有账户、没有遥测，也没有我们的服务器。\n\n保持关闭，Megrim 即完全离线运行。您可以随时在设置中更改。",
   "@onboardingWeatherBody": {
     "description": "[legal] Explains the weather opt-in and what is sent. Keep the blank lines between paragraphs. Keep it as precise as the English."
   },
@@ -685,11 +685,11 @@
   "@settingsOff": {
     "description": "A setting that is turned off: the daily reminder, or the backup reminder interval."
   },
-  "settingsHomeLocation": "家庭位置",
+  "settingsHomeLocation": "住所位置",
   "@settingsHomeLocation": {
     "description": "Settings row: the home location used for daylight, season and weather."
   },
-  "settingsWeather": "天气增强",
+  "settingsWeather": "天气数据补充",
   "@settingsWeather": {
     "description": "Settings switch: fetch weather for entries. 'Enrichment' means adding weather data to entries."
   },
@@ -697,15 +697,15 @@
   "@settingsWeatherOnSubtitle": {
     "description": "[legal] Under the weather switch when it's on: what is sent."
   },
-  "settingsWeatherOffSubtitle": "关闭——不使用自动网络（仅您主动输入的搜索）",
+  "settingsWeatherOffSubtitle": "关闭——不会自动联网（仅在您主动输入搜索时联网）",
   "@settingsWeatherOffSubtitle": {
     "description": "Under the weather switch when it's off."
   },
-  "settingsWeatherOnSnack": "天气增强已开启——正在为您的记录获取天气……",
+  "settingsWeatherOnSnack": "天气数据补充已开启——正在为您的记录获取天气……",
   "@settingsWeatherOnSnack": {
     "description": "Brief message after turning weather on."
   },
-  "settingsWeatherOffSnack": "天气增强已关闭——不再发送自动网络请求。",
+  "settingsWeatherOffSnack": "天气数据补充已关闭——不再发送自动网络请求。",
   "@settingsWeatherOffSnack": {
     "description": "Brief message after turning weather off."
   },
@@ -751,7 +751,7 @@
       }
     }
   },
-  "settingsBackupSubtitleDue": "{age} · {reminder} · 到期",
+  "settingsBackupSubtitleDue": "{age} · {reminder} · 该备份了",
   "@settingsBackupSubtitleDue": {
     "description": "Under 'Last backup' when a backup is overdue: how long ago, the reminder interval, and 'due'.",
     "placeholders": {
@@ -913,7 +913,7 @@
   "@settingsLockAfter": {
     "description": "Settings row and dialog title: how long the app may be in the background before it locks."
   },
-  "settingsLockAfterSubtitle": "在后台 {timeout}",
+  "settingsLockAfterSubtitle": "进入后台{timeout}锁定",
   "@settingsLockAfterSubtitle": {
     "description": "Under 'Lock after', e.g. 'After 1 minute in the background' or 'Immediately in the background'.",
     "placeholders": {
@@ -972,15 +972,15 @@
   "@settingsUnlockError": {
     "description": "Shown when the phone's unlock prompt couldn't be shown."
   },
-  "settingsChangeHomeTitle": "更改家庭位置",
+  "settingsChangeHomeTitle": "更改住所位置",
   "@settingsChangeHomeTitle": {
     "description": "Dialog title."
   },
-  "settingsSaveReenrich": "保存并重新增强",
+  "settingsSaveReenrich": "保存并重新补充数据",
   "@settingsSaveReenrich": {
     "description": "Button: save the new home location and recompute weather and daylight for all entries."
   },
-  "settingsReenriching": "正在重新增强记录……",
+  "settingsReenriching": "正在为记录重新补充数据……",
   "@settingsReenriching": {
     "description": "Brief message while weather and daylight are recomputed for all entries."
   },
@@ -1117,7 +1117,7 @@
       }
     }
   },
-  "daysSinceLabel": "{count, plural, other{距上次偏头痛 {count} 天}}",
+  "daysSinceLabel": "{count, plural, other{距上次偏头痛的天数}}",
   "@daysSinceLabel": {
     "description": "Days-since-last-migraine card: shown next to a big number (the count is displayed separately, so the text has no number).",
     "placeholders": {
@@ -1178,7 +1178,7 @@
   "@monthlyFootnoteWithLower": {
     "description": "Note under the monthly chart when some bars have a lighter lower part. The '*' marks the current, unfinished month."
   },
-  "monthlyPreventiveFrom": "{name} 自 {start}",
+  "monthlyPreventiveFrom": "{name} 自 {start} 起",
   "@monthlyPreventiveFrom": {
     "description": "Monthly chart note: a preventive medication still being taken, and the month it started.",
     "placeholders": {
@@ -1288,11 +1288,11 @@
       }
     }
   },
-  "medCardTitle": "急性用药天数",
+  "medCardTitle": "急性期用药天数",
   "@medCardTitle": {
     "description": "Title of the Analytics card counting days on which medication was taken for an attack."
   },
-  "medCardIntro": "为发作服药的天数。同一天服用两次只计一次。",
+  "medCardIntro": "因偏头痛发作而服药的天数。同一天服药两次只计一次。",
   "@medCardIntro": {
     "description": "Intro text of the Acute medication days card."
   },
@@ -1313,7 +1313,7 @@
       }
     }
   },
-  "medCardChartTitle": "每月急性用药天数",
+  "medCardChartTitle": "每月急性期用药天数",
   "@medCardChartTitle": {
     "description": "Title of the per-month bar chart on the Acute medication days card (read by screen readers)."
   },
@@ -1414,7 +1414,7 @@
       }
     }
   },
-  "helpedMore": "以及 {count} 种更多（见导出）。",
+  "helpedMore": "另有 {count} 项（见导出文件）。",
   "@helpedMore": {
     "description": "What helped card: more rows than shown; the full list is in the data export.",
     "placeholders": {
@@ -1596,7 +1596,7 @@
   "@analyticsByMoonPhase": {
     "description": "Analytics: title of a chart of migraines per moon phase."
   },
-  "analyticsNeedsWeather": "需要天气增强（已关闭）——请在设置中开启",
+  "analyticsNeedsWeather": "需要天气数据补充（已关闭）——请在设置中开启",
   "@analyticsNeedsWeather": {
     "description": "Analytics: shown on the pressure chart when weather lookups are turned off. 'Weather enrichment' is the Settings option's name."
   },
@@ -1654,7 +1654,7 @@
       }
     }
   },
-  "analyticsPressureOff": "未分析气压——天气增强已关闭（设置 › 天气增强）。",
+  "analyticsPressureOff": "未分析气压——天气数据补充已关闭（设置 › 天气数据补充）。",
   "@analyticsPressureOff": {
     "description": "Analytics, Top suspected factors: pressure can't be a factor while weather lookups are off. 'Settings › Weather enrichment' names the setting."
   },
@@ -1792,7 +1792,7 @@
   "@impactCardReduced": {
     "description": "Analytics, Impact on the day: label under the count of days the user did less, or less well."
   },
-  "impactCardAverage": "最近 3 个完整月份的平均/月：{unable} 次无法正常活动，{reduced} 次功能下降。",
+  "impactCardAverage": "最近 3 个完整月份的月平均：无法正常活动 {unable}，功能下降 {reduced}。",
   "@impactCardAverage": {
     "description": "Analytics, Impact on the day: monthly averages of 'unable' and 'reduced' days.",
     "placeholders": {
@@ -1822,7 +1822,7 @@
   "@awayTitle": {
     "description": "Analytics: title of the card about migraines logged away from the home location."
   },
-  "awayIntro": "记录位置距您的家庭位置超过 {km} 公里的记录。仅供描述——它显示您在哪里记录了偏头痛，而非出行导致偏头痛。",
+  "awayIntro": "记录位置距您的住所位置超过 {km} 公里的记录。仅为描述性统计——它显示的是您在哪里记录了偏头痛，并不表示出行导致了偏头痛。",
   "@awayIntro": {
     "description": "Analytics, Away from home: intro. 'km' = kilometres.",
     "placeholders": {
@@ -2068,7 +2068,7 @@
   "@reportChartPressure": {
     "description": "Report chart title: change in barometric pressure over 24 hours."
   },
-  "reportChartPressureOff": "天气增强已关闭，因此此处为空。",
+  "reportChartPressureOff": "天气数据补充已关闭，因此此处为空。",
   "@reportChartPressureOff": {
     "description": "Note under the pressure chart when the weather lookup is turned off."
   },
@@ -2152,7 +2152,7 @@
       }
     }
   },
-  "reportImpact": "影响，最近 30 天：{unable} 次无法正常活动，{reduced} 次功能下降（{migraineDays} 个偏头痛日中记录了 {recorded} 个的影响）。",
+  "reportImpact": "影响（最近 30 天）：{unable} 无法正常活动，{reduced} 功能下降（{migraineDays} 个偏头痛日中有 {recorded} 个记录了影响）。",
   "@reportImpact": {
     "description": "Report: days by impact on daily life. {unable} and {reduced} are '3 days' style counts.",
     "placeholders": {
@@ -2172,7 +2172,7 @@
       }
     }
   },
-  "reportImpactAverage": "最近 3 个完整月份的月平均值：{unable} 次无法正常活动，{reduced} 次功能下降。",
+  "reportImpactAverage": "最近 3 个完整月份的月平均：无法正常活动 {unable}，功能下降 {reduced}。",
   "@reportImpactAverage": {
     "description": "Report: follows the impact sentence.",
     "placeholders": {
@@ -2233,7 +2233,7 @@
   "@reportOther": {
     "description": "Bar label: attacks without headache of any other kind."
   },
-  "reportMedDaysSummary": "急性用药天数，最近 30 天：{days}。",
+  "reportMedDaysSummary": "使用急性期药物的天数（最近 30 天）：{days}。",
   "@reportMedDaysSummary": {
     "description": "[medical] Report: days on which an acute (as-needed) medication was taken.",
     "placeholders": {
@@ -2243,7 +2243,7 @@
       }
     }
   },
-  "reportMedDaysSummaryByClass": "急性用药天数，最近 30 天：{days}（{breakdown}）。",
+  "reportMedDaysSummaryByClass": "使用急性期药物的天数（最近 30 天）：{days}（{breakdown}）。",
   "@reportMedDaysSummaryByClass": {
     "description": "[medical] Report: as above, with days per medication class.",
     "placeholders": {
@@ -2274,7 +2274,7 @@
   "@reportColumnMonth": {
     "description": "Report table column header."
   },
-  "reportColumnAny": "任意",
+  "reportColumnAny": "任何药物",
   "@reportColumnAny": {
     "description": "[medical] Report table column header: days with any acute medication. Short. Referred to in reportMedUnclassified."
   },
@@ -2292,7 +2292,7 @@
       }
     }
   },
-  "reportMedUnclassified": "{medications} 未设置类别：已计入“任意”，但不与参考水平进行比较。",
+  "reportMedUnclassified": "{medications} 未设置类别：已计入“任何药物”，但不与参考水平进行比较。",
   "@reportMedUnclassified": {
     "description": "[medical] Report: medications without a class. \"Any\" is the column header reportColumnAny; use the same word.",
     "placeholders": {
@@ -2302,7 +2302,7 @@
       }
     }
   },
-  "reportPreventiveSince": "{medication}：自 {start}",
+  "reportPreventiveSince": "{medication}：自 {start} 起",
   "@reportPreventiveSince": {
     "description": "[medical] Report: a preventive medication still taken. {medication} is its name and dose as the user typed them.",
     "placeholders": {
@@ -2417,7 +2417,7 @@
       }
     }
   },
-  "reportFootnotePressure": "未显示气压因素：它需要您家庭位置的气压历史缓存，应用会在首次联网运行分析并开启天气增强时建立。此处缺失表示“不可用”，而非“无影响”。",
+  "reportFootnotePressure": "未显示气压因素：它需要您住所位置的气压历史缓存，应用会在开启天气数据补充后首次联网运行“分析”时建立该缓存。此处未显示表示“不可用”，而非“无影响”。",
   "@reportFootnotePressure": {
     "description": "Report footnote."
   },
@@ -2441,7 +2441,7 @@
       }
     }
   },
-  "reportMethods": "描述性图表是已记录条目的简单计数：柱体越高仅表示该处记录了更多偏头痛。疑似因素使用偏头痛日作为单位，首次与末次偏头痛之间的每一天都是基线日。对每个分桶构建 2x2 列联表，并计算经 Haldane-Anscombe 校正的比值比（每个单元格加 0.5）。只有当某因素的分桶覆盖至少 3 个偏头痛日且其比值比超过 1 时，才将其标记为标题行。月相和日照根据家庭位置进行天文计算；季节按半球校正。",
+  "reportMethods": "描述性图表是已记录条目的简单计数：柱体越高仅表示该处记录了更多偏头痛。疑似因素以偏头痛日为单位，首次与末次偏头痛之间的每一天都是基线日。对每个分组构建 2x2 列联表，并计算经 Haldane-Anscombe 校正的比值比（每个单元格加 0.5）。只有当某因素的分组至少包含 3 个偏头痛日且其比值比大于 1 时，才将其标记为重点行。月相和日照根据住所位置按天文方法计算；季节按半球校正。",
   "@reportMethods": {
     "description": "Report 'Methods' section. Statistics terms: 2x2 table, Haldane-Anscombe corrected odds ratio, baseline day."
   },
@@ -2449,7 +2449,7 @@
   "@reportNoData": {
     "description": "Report: shown in place of an empty chart."
   },
-  "reportColumnTaken": "已服用",
+  "reportColumnTaken": "使用次数",
   "@reportColumnTaken": {
     "description": "Report table column: times a medication or relief was used."
   },
@@ -2519,11 +2519,11 @@
   "@reportSymptomsNote": {
     "description": "Report note under 'Symptoms'."
   },
-  "reportHeadingMedDays": "急性用药天数",
+  "reportHeadingMedDays": "急性期用药天数",
   "@reportHeadingMedDays": {
     "description": "[medical] Report section heading: days with as-needed (acute) medication."
   },
-  "reportMedDaysNote": "每月至少服用一次剂量的不同天数；同一天使用两类药物在“任意”中只计一次。参考水平（ICHD-3 8.2）：曲普坦类、麦角胺类、阿片类和复方镇痛药为每月 10 天；单一镇痛药为 15 天；以上混合使用合计 10 天。吉帕净类、迪坦类和止吐药被计入但不检查。* 当月未结束。",
+  "reportMedDaysNote": "每月至少用药一次的天数（按不同日期计）；同一天使用两类药物，在“任何药物”中只计一次。参考水平（ICHD-3 8.2）：曲普坦类、麦角胺类、阿片类和复方镇痛药为每月 10 天；单一镇痛药为 15 天；以上药物混合使用时合计 10 天。吉泮类、地坦类和止吐药会计入天数，但不与参考水平比较。* 当月未结束。",
   "@reportMedDaysNote": {
     "description": "[medical] Report note under the medication-days table. \"Any\" is the column header reportColumnAny. ICHD-3 8.2 is the headache classification's section on medication overuse. Needs a second reviewer."
   },
@@ -2559,7 +2559,7 @@
   "@reportHeadingFactors": {
     "description": "Report section heading: factors more common on migraine days."
   },
-  "reportFactorsReadFirst": "请先阅读。这些是您个人记录中、基于偏头痛日计算的关联。关联不等于因果；小样本波动较大，且由于同时检验多个因素，某些因素会因偶然而显得偏高。请将它们视为待讨论的问题，而非结论。",
+  "reportFactorsReadFirst": "请先阅读。这些是同一个人自身记录中的关联，按偏头痛日计算。关联不等于因果；小样本波动较大，且由于同时检验多个因素，某些因素会因偶然而显得偏高。请将它们视为待讨论的问题，而非结论。",
   "@reportFactorsReadFirst": {
     "description": "[medical] Report box at the top of 'Suspected factors'."
   },
@@ -2567,7 +2567,7 @@
   "@reportNotEnoughData": {
     "description": "Report: shown when a section has too little data."
   },
-  "reportColumnBucket": "分桶",
+  "reportColumnBucket": "分组",
   "@reportColumnBucket": {
     "description": "Report table column: the value range or category of a factor."
   },
@@ -2587,7 +2587,7 @@
   "@reportColumnOddsRatio": {
     "description": "Report table column (statistics term)."
   },
-  "reportFactorsStarNote": "* 标记应用突出显示的行：分桶中至少有 3 个偏头痛日，且比值比大于 1。",
+  "reportFactorsStarNote": "* 标记应用突出显示的行：分组中至少有 3 个偏头痛日，且比值比大于 1。",
   "@reportFactorsStarNote": {
     "description": "Report note under the factor tables. Keep the '*'."
   },
@@ -2644,7 +2644,7 @@
   "@reportColumnAura": {
     "description": "[medical] Report entries table column. Very narrow."
   },
-  "reportColumnHead": "头部",
+  "reportColumnHead": "部位",
   "@reportColumnHead": {
     "description": "Report entries table column: where on the head the pain was. Narrow."
   },
@@ -2846,7 +2846,7 @@
   "@entryDeleteTitle": {
     "description": "Title of the confirmation before deleting a migraine entry."
   },
-  "entryDeleteBody": "这将永久删除该偏头痛及其计算出的因素。",
+  "entryDeleteBody": "这将永久删除这条偏头痛记录及其自动计算的因素。",
   "@entryDeleteBody": {
     "description": "Body of the confirmation before deleting a migraine entry. 'Computed factors' are the weather, moon phase etc. added automatically."
   },
@@ -3014,7 +3014,7 @@
   "@entryRemoveRelief": {
     "description": "Tooltip: take this relief method off the entry."
   },
-  "entryEnrichmentPending": "增强待处理",
+  "entryEnrichmentPending": "补充数据待添加",
   "@entryEnrichmentPending": {
     "description": "Card title: weather and astronomy for the entry haven't been added yet."
   },
@@ -3022,7 +3022,7 @@
   "@entryEnrichmentPendingBody": {
     "description": "Card text under 'Enrichment pending'."
   },
-  "entryEnrichment": "增强",
+  "entryEnrichment": "自动补充的数据",
   "@entryEnrichment": {
     "description": "Card title: data added automatically to the entry (weather, moon, daylight...)."
   },
@@ -3062,7 +3062,7 @@
   "@entryEnrichAqi": {
     "description": "Row label in the enrichment card: air quality index (use the local abbreviation)."
   },
-  "entryWeatherOff": "未获取天气——天气增强已关闭（设置）。",
+  "entryWeatherOff": "未获取天气——天气数据补充已关闭（设置）。",
   "@entryWeatherOff": {
     "description": "Shown in the enrichment card when the user turned weather off in Settings."
   },
@@ -3144,7 +3144,7 @@
   "@quickLogNotificationsOff": {
     "description": "Snack bar: the notification can't be shown because the phone blocks Megrim's notifications."
   },
-  "quickLogDiscardTitle": "放弃这次偏头痛？",
+  "quickLogDiscardTitle": "放弃这条偏头痛记录？",
   "@quickLogDiscardTitle": {
     "description": "Confirmation title before deleting the migraine that is in progress."
   },
@@ -3160,7 +3160,7 @@
   "@quickLogDiscard": {
     "description": "Button: delete the migraine in progress (started by mistake)."
   },
-  "quickLogDiscarded": "已放弃偏头痛",
+  "quickLogDiscarded": "已放弃该偏头痛记录",
   "@quickLogDiscarded": {
     "description": "Snack bar after the migraine in progress was discarded (with Undo)."
   },
@@ -3325,11 +3325,11 @@
   "@medsRename": {
     "description": "Dialog title and tooltip: rename a medication or a choice in a list."
   },
-  "medsAcuteTitle": "用于发作",
+  "medsAcuteTitle": "发作时服用的药物",
   "@medsAcuteTitle": {
     "description": "Section heading: acute medications, taken to treat a migraine attack."
   },
-  "medsAcuteHint": "从您的记录中学习。类别用于分析中的用药天数统计。",
+  "medsAcuteHint": "根据您的记录自动生成。类别用于在“分析”中统计用药天数。",
   "@medsAcuteHint": {
     "description": "[medical] Under 'Taken for an attack': the list is built from what was typed in entries; the class (triptan, etc.) is used to count medication days."
   },
@@ -3353,7 +3353,7 @@
   "@medsPreventiveDoseHint": {
     "description": "Example text in a preventive medication's dose field."
   },
-  "medsStarted": "开始",
+  "medsStarted": "开始日期",
   "@medsStarted": {
     "description": "The day a preventive medication was started."
   },
@@ -3361,7 +3361,7 @@
   "@medsStillTaking": {
     "description": "Switch: the preventive medication hasn't been stopped."
   },
-  "medsStopped": "已停止",
+  "medsStopped": "停止日期",
   "@medsStopped": {
     "description": "The day a preventive medication was stopped."
   },
@@ -3373,7 +3373,7 @@
   "@medsNotesHint": {
     "description": "Example text in a preventive medication's notes field."
   },
-  "medsSince": "自 {date}",
+  "medsSince": "自 {date} 起",
   "@medsSince": {
     "description": "When a preventive medication was started and is still taken: 'Since 1 Mar 2026'.",
     "placeholders": {
@@ -3431,11 +3431,11 @@
   "@medClassPickerHint": {
     "description": "[medical] Hint under the medication class picker's title. Keep the '›' between Settings and Medications."
   },
-  "locationSearchLabel": "城市搜索——或 GPS / Plus 代码",
+  "locationSearchLabel": "城市搜索——或 GPS / Plus Code",
   "@locationSearchLabel": {
     "description": "Label of the place search field. 'GPS' means coordinates typed in; 'Plus Code' is Google's open location code format (keep the name)."
   },
-  "locationSearchHelper": "例如：Boulder · 40.01, -105.27 · 849VCWC8+R9",
+  "locationSearchHelper": "例如：北京 · 40.01, -105.27 · 849VCWC8+R9",
   "@locationSearchHelper": {
     "description": "Examples under the place search field: a city, coordinates, a Plus Code. Use a city name familiar in your language; keep the coordinates and code as they are."
   },
@@ -3471,7 +3471,7 @@
       }
     }
   },
-  "entryEnrichNoLocation": "未设置位置——请设置家庭位置以启用增强。",
+  "entryEnrichNoLocation": "未设置位置——请设置住所位置以启用数据补充。",
   "@entryEnrichNoLocation": {
     "description": "Entry detail, under Weather: why this entry has no weather, moon or daylight data. 'Enrichment' = the weather, moon and daylight details Megrim adds to an entry."
   },
