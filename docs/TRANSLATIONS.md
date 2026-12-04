@@ -391,8 +391,8 @@ translation"), and links to `TRANSLATING.md`.
   tag, so translators can catch up. Just before the tag, whatever a shipped language still lacks
   is machine-translated, put through the same review as D8 and entered in Weblate, where
   translators can correct it. New `[medical]` or `[legal]` text never ships as an unreviewed
-  machine translation. If that still leaves gaps after a set time, the release goes out with
-  them in English; it doesn't wait on volunteers. The cut-off isn't fixed yet, and `tools/l10n.py
+  machine translation. If that still leaves gaps **one week** after the freeze, the release goes
+  out with them in English; it doesn't wait on volunteers. `tools/l10n.py
   check` would need its required list relaxed for that release, since it fails a shipped
   language that lacks a medical, legal, report or notification message.
 - **Release checklist** also gets: "check each shipped language still meets the bar".
@@ -436,5 +436,5 @@ translation"), and links to `TRANSLATING.md`.
 | **D5** | The bar for shipping a language | **100% of the report, notifications and `[medical]`/`[legal]` strings reviewed, and at least 90% of everything else** |
 | **D6** | Which release | **Phases 1 and 2 ship in `v1.0.9`** (still English only). Each language then ships in a later release once it meets D5. Phase 1 starts before #30/#31 |
 | **D7** | English dates | **Follow the phone's locale** (US: "Mon, Nov 9, 2026"). Store screenshots change slightly |
-| **D9** | New features before their translations exist (Steve, 2026-12-04) | **Freeze, then machine-translate and review the gaps before the tag; English gaps are acceptable as a last resort** (Phase 3) |
+| **D9** | New features before their translations exist (Steve, 2026-12-04) | **Freeze, then machine-translate and review the gaps before the tag; English gaps are acceptable as a last resort, one week after the freeze** (Phase 3) |
 | **D8** | The bar, revised (Steve, 2026-12-04) | **Replaces the "reviewed by a second person" part of D4 and D5.** A language ships when it is translated to the D5 shares and has passed a machine review: every message checked against the English and the glossary, fixes applied in Weblate, and every screen and the PDF rendered in that language (`tools/review_screens.sh`). Weblate's review workflow is off. First run 2026-12-04: 386 fixes across cs, pl, fr, de, uk, zh (PR #43). **Czech and Polish ship first**; fr, de and uk had medical and legal errors that are now fixed and wait for the next wave; zh waits on its drug names being checked against a source, and on the PDF font (D3) |
