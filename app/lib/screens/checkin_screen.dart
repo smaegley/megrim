@@ -52,7 +52,8 @@ class _CheckinScreenState extends State<CheckinScreen> {
       if (!_loaded && c != null) {
         _triggers.addAll(decodeStringList(c.triggersSuspected));
         _foods.addAll(decodeStringList(c.foodsNotable));
-        _sleep.text = c.sleepHoursPrior?.toString() ?? '';
+        final sleep = c.sleepHoursPrior;
+        _sleep.text = sleep == null ? '' : Formats.of(context).decimalInput(sleep);
         _stress = c.stressLevel;
       }
       _loaded = true;

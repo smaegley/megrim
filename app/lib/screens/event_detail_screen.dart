@@ -177,7 +177,8 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
       _impact = e.impact;
       _aura = e.auraPresent;
       _stress = e.stressLevel;
-      _sleep.text = e.sleepHoursPrior?.toString() ?? '';
+      final sleep = e.sleepHoursPrior;
+      _sleep.text = sleep == null ? '' : Formats.of(context).decimalInput(sleep);
       _notes.text = e.notes ?? '';
       _auraDescription.text = e.auraDescription ?? '';
       _locations

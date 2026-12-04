@@ -73,6 +73,11 @@ class Formats {
         decimalDigits: decimals,
       ).format(v);
 
+  /// A stored number as the user would type it, for an edit field: 5.2, or 5,2. No grouping and
+  /// no rounding; parseDecimalInput reads either form back.
+  String decimalInput(double v) =>
+      v.toString().replaceFirst('.', NumberFormat.decimalPattern(locale).symbols.DECIMAL_SEP);
+
   /// A whole number with the locale's grouping: 1,234 or 1 234.
   String integer(int v) => NumberFormat.decimalPattern(locale).format(v);
 
