@@ -111,7 +111,7 @@
   "@dataSymptomDizziness": {
     "description": "[medical] Default migraine symptom: feeling light-headed or unsteady. Different from vertigo."
   },
-  "dataSymptomVertigo": "Schwindel",
+  "dataSymptomVertigo": "Drehschwindel",
   "@dataSymptomVertigo": {
     "description": "[medical] Default migraine symptom: a false sense that you or the room is spinning or moving. Marks vestibular migraine; keep it distinct from dizziness."
   },
@@ -203,7 +203,7 @@
   "@dataMoonWaningCrescent": {
     "description": "Moon phase."
   },
-  "dataTimeMorning": "Vormittag",
+  "dataTimeMorning": "Morgen",
   "@dataTimeMorning": {
     "description": "Time of day an attack started; a chart label. Lowercase in English."
   },
@@ -243,7 +243,7 @@
   "@dataFactorPressure": {
     "description": "Name of a factor: the change in barometric pressure over 24 hours, in hectopascals. Keep 'Δ', '24h' and 'hPa' as symbols."
   },
-  "dataFactorSleep": "Die Nacht davor geschlafen",
+  "dataFactorSleep": "Schlaf in der Nacht davor",
   "@dataFactorSleep": {
     "description": "Name of a factor in Migraine days vs clear days: hours slept the night before."
   },
@@ -343,31 +343,31 @@
   "@impactReduced": {
     "description": "Impact on the day, short button label: reduced function, did less or less well."
   },
-  "impactUnable": "Unfähig",
+  "impactUnable": "Gar nicht",
   "@impactUnable": {
     "description": "Impact on the day, short button label: unable to do usual activities. Must not read as 'unable to stop me'."
   },
-  "impactNormalDescription": "Funktionierte normal",
+  "impactNormalDescription": "normal leistungsfähig",
   "@impactNormalDescription": {
     "description": "Impact on the day, read back in a sentence (lowercase in English)."
   },
-  "impactReducedDescription": "Eingeschränkte Funktion",
+  "impactReducedDescription": "eingeschränkt leistungsfähig",
   "@impactReducedDescription": {
     "description": "Impact on the day, read back in a sentence (lowercase in English)."
   },
-  "impactUnableDescription": "Unfähig etwas zu tun",
+  "impactUnableDescription": "nicht leistungsfähig",
   "@impactUnableDescription": {
     "description": "Impact on the day, read back in a sentence (lowercase in English)."
   },
-  "impactNormalExplanation": "Funktionierte normal: Tag wurde wie gewohnt bewältigt",
+  "impactNormalExplanation": "Normal leistungsfähig: den Tag wie gewohnt bewältigt",
   "@impactNormalExplanation": {
     "description": "Shown under the impact buttons once 'Normal' is chosen."
   },
-  "impactReducedExplanation": "Eingeschränkte Funktion: machte weniger, oder weniger gut",
+  "impactReducedExplanation": "Eingeschränkt leistungsfähig: weniger geschafft oder weniger gut",
   "@impactReducedExplanation": {
     "description": "Shown under the impact buttons once 'Reduced' is chosen."
   },
-  "impactUnableExplanation": "Unfähig etwas zu tun: konnte den gewohnten Tätigkeiten nicht nachgehen",
+  "impactUnableExplanation": "Nicht leistungsfähig: konnte den gewohnten Tätigkeiten nicht nachgehen",
   "@impactUnableExplanation": {
     "description": "Shown under the impact buttons once 'Unable' is chosen."
   },
@@ -375,15 +375,15 @@
   "@medClassTriptan": {
     "description": "[medical] Class of acute migraine medication."
   },
-  "medClassErgot": "Ergot",
+  "medClassErgot": "Ergotamin",
   "@medClassErgot": {
     "description": "[medical] Class of acute migraine medication (ergotamines)."
   },
-  "medClassOpioid": "Opiat",
+  "medClassOpioid": "Opioid",
   "@medClassOpioid": {
     "description": "[medical] Class of acute medication."
   },
-  "medClassCombination": "Kombiniertes Schmerzmittel",
+  "medClassCombination": "Kombinationsschmerzmittel",
   "@medClassCombination": {
     "description": "[medical] Class of acute medication: a pain reliever combined with codeine, caffeine or butalbital (ICHD-3 'combination-analgesic')."
   },
@@ -423,11 +423,11 @@
   "@medClassOpioidExamples": {
     "description": "[medical] Examples under the class name. Generic drug names."
   },
-  "medClassCombinationExamples": "Ein Schmerzmittel kombiniert mir Codein, Koffein oder Butalbital",
+  "medClassCombinationExamples": "ein Schmerzmittel, kombiniert mit Codein, Koffein oder Butalbital",
   "@medClassCombinationExamples": {
     "description": "[medical] Examples under the class name."
   },
-  "medClassSimpleExamples": "Paracetamol (Acetaminophen), Ibuprofen, Naproxen, Aspirin (Aspro)…",
+  "medClassSimpleExamples": "Paracetamol (Acetaminophen), Ibuprofen, Naproxen, Acetylsalicylsäure (ASS)…",
   "@medClassSimpleExamples": {
     "description": "[medical] Examples under the class name. Generic drug names; use the local names (paracetamol / acetaminophen)."
   },
@@ -443,7 +443,7 @@
   "@medClassAntiemeticExamples": {
     "description": "[medical] Examples under the class name. Generic drug names."
   },
-  "medClassOtherExamples": "etwas Anderes",
+  "medClassOtherExamples": "alles andere",
   "@medClassOtherExamples": {
     "description": "Under 'Other' in the medication class picker."
   },
@@ -463,7 +463,7 @@
   "@homeTabLog": {
     "description": "Bottom navigation tab: the screen for logging a migraine."
   },
-  "overuseLevelClass": "{medClass} an {days} Tagen (Schwellenwert {level})",
+  "overuseLevelClass": "{medClass} an {days} Tagen (Referenzwert {level})",
   "@overuseLevelClass": {
     "description": "[medical] One month's reason for the notice: a class's medication days and the ICHD-3 reference level, e.g. 'Triptan on 11 days (level 10)'.",
     "placeholders": {
@@ -488,7 +488,7 @@
       }
     }
   },
-  "overuseLevelMixed": "Kombination verschiedener Wirkstoffklassen an insgesamt {days} Tagen (Schwellenwert: {level})",
+  "overuseLevelMixed": "Eine Mischung von Klassen an insgesamt {days} Tagen (Referenzwert {level})",
   "@overuseLevelMixed": {
     "description": "[medical] One month's reason for the notice when several classes together reached the level (ICHD-3 8.2.6).",
     "placeholders": {
@@ -500,15 +500,15 @@
       }
     }
   },
-  "overuseNoticeTitle": "Medikationstage im Bereich eines Schwellenwerts",
+  "overuseNoticeTitle": "Medikamententage haben einen Referenzwert erreicht",
   "@overuseNoticeTitle": {
     "description": "[medical] Title of the notice shown when acute-medication days reached the ICHD-3 medication-overuse reference level in each of the last 3 months. Calm and factual; not a warning or a diagnosis."
   },
-  "overuseNoticeBody": "In jedem der letzten 3 vollen Monate hat die Anzahl deiner Tage mit Akutmedikation einen Schwellenwert erreicht, der in den Kopfschmerz-Leitlinien (ICHD-3) für Medikamentenübergebrauch-Kopfschmerz herangezogen wird. Ein Zustand, bei dem die häufige Einnahme von Akutmedikamenten dazu führen kann, dass Kopfschmerzen noch häufiger auftreten. Dies ist lediglich eine Auswertung deiner erfassten Daten und keine Diagnose. Ändere deine Medikamenteneinnahme deswegen nicht eigenmächtig; es empfiehlt sich, dies mit deiner Ärztin oder deinem Arzt zu besprechen.",
+  "overuseNoticeBody": "In jedem der letzten 3 vollständigen Monate haben deine Tage mit Akutmedikation einen Wert erreicht, den Kopfschmerz-Leitlinien (ICHD-3) bei der Betrachtung des Kopfschmerzes bei Medikamentenübergebrauch heranziehen, bei dem die häufige Einnahme von Akutmedikation dazu führen kann, dass Kopfschmerzen häufiger auftreten. Dies ist eine Zählung dessen, was du erfasst hast, keine Diagnose. Ändere deswegen nicht, wie du ein Medikament einnimmst; es kann sich lohnen, das mit deiner Ärztin oder deinem Arzt zu besprechen.",
   "@overuseNoticeBody": {
     "description": "[medical] Body of the medication-overuse notice. It must not say the user has medication-overuse headache, and must not tell them to stop or change a medication. Needs a second reviewer."
   },
-  "correlationsCaveatSample": "Basierend auf {migraineDays} Migränetage über {days} Tage – kleine Stichprobe, Ergebnisse sind ungenau.",
+  "correlationsCaveatSample": "Basiert auf {migraineDays} Migränetagen in {days} Tagen – kleine Stichprobe, Ergebnisse sind ungenau.",
   "@correlationsCaveatSample": {
     "description": "Caveat under Suspected Factors.",
     "placeholders": {
@@ -541,11 +541,11 @@
   "@legalAppTitle": {
     "description": "Store-style title shown in About. Keep 'Megrim' untranslated."
   },
-  "legalAppSubtitle": "Offline Migräne-Tagebuch",
+  "legalAppSubtitle": "Offline-Migränetagebuch",
   "@legalAppSubtitle": {
     "description": "Store-style subtitle shown in About and on the Log screen."
   },
-  "legalMedicalDisclaimer": "Megrim ist ein persönliches Tagebuch und kein Medizinprodukt. Es dient nicht dazu, Erkrankungen zu diagnostizieren, zu behandeln, zu heilen oder ihnen vorzubeugen. „Vermutete Faktoren“ sind lediglich statistische Zusammenhänge in deinen eigenen Aufzeichnungen – ein Zusammenhang bedeutet nicht automatisch eine Ursache. Wende dich bei Fragen zu deiner Migräne und vor jeglichen Behandlungsentscheidungen immer an qualifiziertes medizinisches Fachpersonal.",
+  "legalMedicalDisclaimer": "Megrim ist ein persönliches Tagebuch und kein Medizinprodukt. Es diagnostiziert, behandelt, heilt oder verhindert keine Erkrankung. „Vermutete Faktoren“ sind statistische Zusammenhänge in deinen eigenen Aufzeichnungen – ein Zusammenhang ist keine Kausalität. Sprich wegen deiner Migräne und vor jeder Behandlungsentscheidung immer mit qualifiziertem medizinischem Fachpersonal.",
   "@legalMedicalDisclaimer": {
     "description": "[legal] [medical] The medical disclaimer, accepted during onboarding and shown in About and the PDF report. Needs a second reviewer. Keep 'Megrim' untranslated; 'Suspected factors' is the name of an Analytics card."
   },
@@ -561,7 +561,7 @@
   "@caveatNotCausation": {
     "description": "Caveat under Suspected Factors and Migraine days vs clear days."
   },
-  "trackedNeedsDays": "Erfordert {needDays} erfasste Tage mit mindestens {needMigraine} Migränetagen und {needClear} beschwerdefreien Tagen. Bisher: {tracked} erfasst, {migraine} mit Migräne, {clear} beschwerdefrei (seit deinem ersten Check-in).",
+  "trackedNeedsDays": "Erfordert {needDays} erfasste Tage mit mindestens {needMigraine} Migränetagen und {needClear} migränefreien Tagen. Bisher: {tracked} erfasst, {migraine} mit Migräne, {clear} migränefrei (seit deinem ersten Check-in).",
   "@trackedNeedsDays": {
     "description": "Why Migraine days vs clear days isn't shown yet. A 'clear day' is a day logged as migraine-free with a check-in.",
     "placeholders": {
@@ -585,7 +585,7 @@
       }
     }
   },
-  "trackedCaveatSample": "Basiert auf {migraineDays} Migränetagen und {clearDays} beschwerdefreien Tagen seit deinem ersten Check-in – kleine Stichprobe, Ergebnisse sind ungenau.",
+  "trackedCaveatSample": "Basiert auf {migraineDays} Migränetagen und {clearDays} migränefreien Tagen seit deinem ersten Check-in – kleine Stichprobe, Ergebnisse sind ungenau.",
   "@trackedCaveatSample": {
     "description": "Caveat under Migraine days vs clear days.",
     "placeholders": {
@@ -605,15 +605,15 @@
   "@trackedCaveatRecallBias": {
     "description": "Caveat under Migraine days vs clear days. 'Recall bias' is the statistics term."
   },
-  "legalPrivacySummary": "Alle Daten bleiben auf deinem Gerät. Wir betreiben keine Server und erfassen nichts – keine Benutzerkonten, keine Analysedaten, keine Identifikatoren, keine Absturzberichte. Die Wetter-Erweiterung ist standardmäßig deaktiviert. Erst wenn du sie einschaltest, besteht der einzige automatische Datenverkehr der App zu Open-Meteo.com, um das Wetter für den ungefähren (auf ca. 1 km gerundeten) Standort und das Datum deiner Einträge abzurufen. Backups erfolgen über die systemeigene Sicherung deines Smartphones (Google auf Android, iCloud oder dein Computer auf dem iPhone), die du in den Geräteeinstellungen verwaltest; exportierte Dateien werden genau dort gespeichert, wo du es festlegst.",
+  "legalPrivacySummary": "Alle Daten bleiben auf deinem Gerät. Wir betreiben keine Server und erfassen nichts – keine Benutzerkonten, keine Analysedaten, keine Identifikatoren, keine Absturzberichte. Die Wetter-Erweiterung ist ausgeschaltet, solange du sie nicht einschaltest; dann geht der einzige automatische Netzwerkverkehr der App an Open-Meteo.com, um das Wetter für den ungefähren (auf ca. 1 km gerundeten) Standort und das Datum der von dir erstellten Einträge abzurufen. Backups erfolgen über die systemeigene Sicherung deines Smartphones (Google auf Android, iCloud oder dein Computer auf dem iPhone), die du in den Geräteeinstellungen verwaltest; exportierte Dateien werden genau dort gespeichert, wo du es festlegst.",
   "@legalPrivacySummary": {
     "description": "[legal] Privacy summary in About. Must stay as precise as the English: what is sent, to whom, and when. Keep 'Open-Meteo.com' as is."
   },
-  "legalShortDescription": "Privates, offline Migräne-Tagebuch mit automatischer Musteranalyse direkt auf dem Gerät.",
+  "legalShortDescription": "Privates Offline-Migränetagebuch mit automatischer Musteranalyse direkt auf dem Gerät.",
   "@legalShortDescription": {
     "description": "One-line description shown in About."
   },
-  "legalFullDescription": "Megrim ist ein open-source, offline-first Migränetagebuch, das dir dabei hilft, deine persönlichen Auslöser zu finden. Die App ergänzt deine Einträge automatisch um Tageszeit, Jahreszeit, Tageslicht und Mondphasen (sowie auf Wunsch um lokales Wetter und Luftdruck) und berechnet Korrelationen vollständig lokal auf deinem Smartphone. Ohne Benutzerkonto, ohne Cloud-Server und mit null Tracking bleiben deine Gesundheitsdaten vollkommen privat und unter deiner Kontrolle.",
+  "legalFullDescription": "Megrim ist ein quelloffenes Offline-first-Migränetagebuch, das dir dabei hilft, deine persönlichen Auslöser zu finden. Die App ergänzt deine Einträge automatisch um Tageszeit, Jahreszeit, Tageslicht und Mondphasen (sowie auf Wunsch um lokales Wetter und Luftdruck) und berechnet Korrelationen vollständig lokal auf deinem Smartphone. Ohne Benutzerkonto, ohne Cloud-Server und mit null Tracking bleiben deine Gesundheitsdaten vollkommen privat und unter deiner Kontrolle.",
   "@legalFullDescription": {
     "description": "Full description shown in About. Keep 'Megrim' untranslated."
   },
@@ -687,7 +687,7 @@
       }
     }
   },
-  "settingsAppLock": "App Sperre",
+  "settingsAppLock": "App-Sperre",
   "@settingsAppLock": {
     "description": "Settings switch: ask for the phone's unlock when opening the app."
   },
@@ -739,7 +739,7 @@
   "@backupNever": {
     "description": "Last backup: the user has never exported a backup."
   },
-  "settingsExportReport": "Exportieren Bericht (PDF)",
+  "settingsExportReport": "Bericht exportieren (PDF)",
   "@settingsExportReport": {
     "description": "Settings row: make a printable PDF report."
   },
@@ -747,7 +747,7 @@
   "@settingsExportCsv": {
     "description": "Settings row: export entries as a spreadsheet file."
   },
-  "settingsExportJson": "Exportieren (JSON Backup)",
+  "settingsExportJson": "Exportieren (JSON-Backup)",
   "@settingsExportJson": {
     "description": "Settings row: export everything as a JSON file, which can be imported back."
   },
@@ -797,7 +797,7 @@
       }
     }
   },
-  "settingsChangeHomeTitle": "Ändere Wohnort",
+  "settingsChangeHomeTitle": "Wohnort ändern",
   "@settingsChangeHomeTitle": {
     "description": "Dialog title."
   },
@@ -809,11 +809,11 @@
   "@monthlyTitle": {
     "description": "Title of the Analytics card and chart counting days with a migraine in each calendar month."
   },
-  "monthlyLast30": "Letzten 30 Tage",
+  "monthlyLast30": "Letzte 30 Tage",
   "@monthlyLast30": {
     "description": "Monthly migraine days card: label under the count for the last 30 days."
   },
-  "monthlyLast30Including": "Letzten 30 Tage\neinschließlich {count} ohne Kopfschmerzen",
+  "monthlyLast30Including": "Letzte 30 Tage\neinschließlich {count} ohne Kopfschmerzen",
   "@monthlyLast30Including": {
     "description": "Monthly migraine days card: label under the count for the last 30 days, when some of those days had only attacks without headache. Keep the line break.",
     "placeholders": {
@@ -831,7 +831,7 @@
       }
     }
   },
-  "onboardingHomeBody": "Wird direkt auf dem Gerät für Tageslicht- und Jahreszeiten-Analysen genutzt – und nur, falls du im nächsten Schritt die Wetter-Erweiterung aktivierst, um Wetterdaten für deine Einträge abzurufen. Eine Suche an dieser Stelle sendet den eingegebenen Ortsnamen an den Geocoder von Open-Meteo, um die Koordinaten zu ermitteln. Danach werden ausschließlich gerundete Koordinaten (~1 km) übertragen, und das auch nur für die Wetterabfrage. Du möchtest nicht online suchen? Gib stattdessen einfach GPS-Koordinaten oder einen Plus Code ein – beides wird vollständig lokal auf deinem Gerät aufgelöst.",
+  "onboardingHomeBody": "Wird direkt auf dem Gerät für Tageslicht- und Jahreszeiten-Analysen genutzt – und nur, falls du im nächsten Schritt die Wetter-Erweiterung aktivierst, um Wetterdaten für deine Einträge abzurufen. Eine Suche an dieser Stelle sendet den eingegebenen Ortsnamen an den Geocoder von Open-Meteo, um die Koordinaten zu ermitteln. Danach würden, wenn überhaupt, nur gerundete Koordinaten (~1 km) gesendet, und nur für das Wetter. Du möchtest nicht online suchen? Gib stattdessen einfach GPS-Koordinaten oder einen Plus Code ein – beides wird vollständig lokal auf deinem Gerät aufgelöst.",
   "@onboardingHomeBody": {
     "description": "[legal] Explains what the home location is used for and what is sent over the network. Keep it as precise as the English. 'Plus Code' is the name of Google's open location code format."
   },
@@ -839,7 +839,7 @@
   "@onboardingWeatherTitle": {
     "description": "Title of the onboarding step that asks whether to fetch weather. 'Enrichment' means adding weather data to entries."
   },
-  "onboardingWeatherBody": "Megrim kann das Wetter rund um jede Migräne abrufen – Temperatur, Luftfeuchtigkeit, Luftdruck und Luftqualität – , damit die Analyse nach Mustern wie Luftdruckschwankungen vor einer Attacke suchen kann.\n\nWenn du diese Funktion aktivierst, werden das Datum des Eintrags und gerundete Koordinaten (~1 km) an Open-Meteo.com übertragen, einen nicht-kommerziellen Wetterdienst. Nichts anderes verlässt jemals dein Gerät: kein Benutzerkonto, keine Telemetriedaten und keine Server unsererseits.\n\nLässt du die Option deaktiviert, bleibt Megrim komplett offline. Du kannst dies jederzeit in den Einstellungen ändern.",
+  "onboardingWeatherBody": "Megrim kann das Wetter rund um jede Migräne abrufen – Temperatur, Luftfeuchtigkeit, Luftdruck und Luftqualität –, damit die Analyse nach Mustern wie Luftdruckschwankungen vor einer Attacke suchen kann.\n\nWenn du diese Funktion aktivierst, werden das Datum des Eintrags und gerundete Koordinaten (~1 km) an Open-Meteo.com übertragen, einen nicht-kommerziellen Wetterdienst. Nichts anderes verlässt jemals dein Gerät: kein Benutzerkonto, keine Telemetriedaten und keine Server unsererseits.\n\nLässt du die Option deaktiviert, bleibt Megrim komplett offline. Du kannst dies jederzeit in den Einstellungen ändern.",
   "@onboardingWeatherBody": {
     "description": "[legal] Explains the weather opt-in and what is sent. Keep the blank lines between paragraphs. Keep it as precise as the English."
   },
@@ -909,7 +909,7 @@
       }
     }
   },
-  "settingsExportReportSubtitle": "Eine ausdruckbare Zusammenfassung zur Vorlage an einen Arzt",
+  "settingsExportReportSubtitle": "Eine druckbare Zusammenfassung zur Vorlage bei deiner Ärztin oder deinem Arzt",
   "@settingsExportReportSubtitle": {
     "description": "Under 'Export report (PDF)'."
   },
@@ -951,7 +951,7 @@
   "@settingsRemindMeAt": {
     "description": "Title of the time picker for the daily reminder."
   },
-  "settingsReminderAtTime": "Um {time} (ändern...)",
+  "settingsReminderAtTime": "Um {time} (ändern…)",
   "@settingsReminderAtTime": {
     "description": "Daily reminder dialog option when the reminder is on: tap to change the time.",
     "placeholders": {
@@ -1052,7 +1052,7 @@
   "@settingsSaveReenrich": {
     "description": "Button: save the new home location and recompute weather and daylight for all entries."
   },
-  "settingsReenriching": "Einträge werden neu abgerufen…",
+  "settingsReenriching": "Daten für Einträge werden neu abgerufen…",
   "@settingsReenriching": {
     "description": "Brief message while weather and daylight are recomputed for all entries."
   },
@@ -1068,7 +1068,7 @@
   "@settingsImportReplace": {
     "description": "Import dialog button: delete all current entries, then import."
   },
-  "settingsImported": "Importiert {imported}, übersprungen {skipped}.",
+  "settingsImported": "{imported} importiert, {skipped} übersprungen.",
   "@settingsImported": {
     "description": "After an import: how many entries were imported, and how many were skipped (already present or invalid).",
     "placeholders": {
@@ -1162,7 +1162,7 @@
       }
     }
   },
-  "monthlyAvg3Months": "Ø/Monat, letzten 3 Monate",
+  "monthlyAvg3Months": "Ø/Monat, letzte 3 Monate",
   "@monthlyAvg3Months": {
     "description": "Monthly migraine days card: label under the average migraine days per month over the last 3 complete months."
   },
@@ -1210,7 +1210,7 @@
       }
     }
   },
-  "monthlyPreventives": "Prophylaktika (▲ begonnen, ▼ beendet): {list}.",
+  "monthlyPreventives": "Vorbeugende Medikamente (▲ begonnen, ▼ beendet): {list}.",
   "@monthlyPreventives": {
     "description": "Monthly chart note listing preventive medications; ▲ and ▼ are the markers drawn above the chart. {list} is a '; '-separated list.",
     "placeholders": {
@@ -1321,7 +1321,7 @@
   "@medCardFootnote": {
     "description": "Note under the medication days chart. '*' marks the current, unfinished month."
   },
-  "medCardUnclassified": "{count, plural, =1{1 Medikament hat keine Klasse ({names}) und wird daher nicht gegen die Referenzwerte geprüft.} other{{count} Medikamente haben keine Klasse ({names}) und werden daher nicht gegen die Referenzwerte geprüft.}}",
+  "medCardUnclassified": "{count, plural, =1{1 Medikament hat keine Klasse ({names}) und wird daher nicht mit den Referenzwerten abgeglichen.} other{{count} Medikamente haben keine Klasse ({names}) und werden daher nicht mit den Referenzwerten abgeglichen.}}",
   "@medCardUnclassified": {
     "description": "[medical] Acute medication days card: medications without a class are not compared with the ICHD-3 medication-overuse reference levels. {names} is a comma-separated list of names the user typed.",
     "placeholders": {
@@ -1521,7 +1521,7 @@
   "@analyticsTriggersNote": {
     "description": "Analytics: note under the expanded trigger list when the user has no 'No migraine today' check-ins. 'Log › No migraine today' names the tab and the button; keep it matching their translations."
   },
-  "analyticsTriggersNoteWithCheckins": "Dies ist eine Häufigkeitszählung deiner Notizen, keine Korrelation. „Migränetage vs. beschwerdefreie Tage“ vergleicht sie mit den Tagen, die du als beschwerdefrei eingecheckt hast.",
+  "analyticsTriggersNoteWithCheckins": "Dies ist eine Häufigkeitszählung deiner Notizen, keine Korrelation. „Migränetage vs. migränefreie Tage“ vergleicht sie mit den Tagen, die du per Check-in als migränefrei erfasst hast.",
   "@analyticsTriggersNoteWithCheckins": {
     "description": "Analytics: note under the expanded trigger list once the user has check-ins. \"Migraine days vs clear days\" is the title of another card; keep it matching that translation."
   },
@@ -1584,7 +1584,7 @@
   "@analyticsByTimeOfDay": {
     "description": "Analytics: title of a chart of migraines by the time of day they started."
   },
-  "analyticsByDaylight": "Nach Tageslicht",
+  "analyticsByDaylight": "Nach Tageslänge",
   "@analyticsByDaylight": {
     "description": "Analytics: title of a chart of migraines by how many hours of daylight the day had."
   },
@@ -1604,7 +1604,7 @@
   "@analyticsNoData": {
     "description": "Analytics: shown on a chart with nothing to show."
   },
-  "analyticsMost": "Am meisten: {label} ({count})",
+  "analyticsMost": "Am häufigsten: {label} ({count})",
   "@analyticsMost": {
     "description": "Analytics: under a collapsed chart's title, the bucket with the most migraines and its count, e.g. 'Most: Mon (5)'.",
     "placeholders": {
@@ -1617,7 +1617,7 @@
       }
     }
   },
-  "analyticsFactorsTitle": "Top vermutete Faktoren",
+  "analyticsFactorsTitle": "Wichtigste vermutete Faktoren",
   "@analyticsFactorsTitle": {
     "description": "Analytics: title of the card listing conditions more common on migraine days than on other days (odds ratios)."
   },
@@ -1637,7 +1637,7 @@
       }
     }
   },
-  "analyticsNoFactors": "Noch hebt sich kein Faktor über das Zufallsmaß hinaus.",
+  "analyticsNoFactors": "Bisher fällt kein Faktor stärker auf, als durch Zufall zu erwarten wäre.",
   "@analyticsNoFactors": {
     "description": "Analytics, Top suspected factors: nothing is more common on migraine days than chance would explain."
   },
@@ -1735,15 +1735,15 @@
       }
     }
   },
-  "trackedFactorsTitle": "Migränetage vs. beschwerdefreie Tage",
+  "trackedFactorsTitle": "Migränetage vs. migränefreie Tage",
   "@trackedFactorsTitle": {
     "description": "Analytics: title of the card comparing what was recorded on migraine days with days checked in as migraine-free ('clear')."
   },
-  "trackedFactorsIntro": "Was du an Tagen mit Migränebeginn erfasst hast, im Vergleich zu Tagen, die du als beschwerdefrei eingecheckt hast: Schlaf, Stress, Auslöser und Essen.",
+  "trackedFactorsIntro": "Was du an Tagen mit Migränebeginn erfasst hast, im Vergleich zu Tagen, die du per Check-in als migränefrei erfasst hast: Schlaf, Stress, Auslöser und Essen.",
   "@trackedFactorsIntro": {
     "description": "Analytics, Migraine days vs clear days: intro."
   },
-  "trackedFactorsCounts": "{migraineDays} Migränetage und {clearDays} beschwerdefreie Tage seit deinem ersten Check-in.",
+  "trackedFactorsCounts": "{migraineDays} Migränetage und {clearDays} migränefreie Tage seit deinem ersten Check-in.",
   "@trackedFactorsCounts": {
     "description": "Analytics, Migraine days vs clear days: the counts compared.",
     "placeholders": {
@@ -1755,7 +1755,7 @@
       }
     }
   },
-  "trackedFactorsNone": "Noch hebt sich nichts von dem, was du erfasst hast, über das Zufallsmaß hinaus.",
+  "trackedFactorsNone": "Bisher fällt nichts von dem, was du erfasst hast, stärker auf, als durch Zufall zu erwarten wäre.",
   "@trackedFactorsNone": {
     "description": "Analytics, Migraine days vs clear days: nothing is more common on migraine days than chance would explain."
   },
@@ -1780,19 +1780,19 @@
   "@impactCardTitle": {
     "description": "Analytics: title of the card counting migraine days by how much they affected usual activities."
   },
-  "impactCardIntro": "Migränetage der letzten 30 Tage, nach dem Grad ihrer Behinderung.",
+  "impactCardIntro": "Migränetage der letzten 30 Tage, geordnet danach, wie stark sie dich eingeschränkt haben.",
   "@impactCardIntro": {
     "description": "Analytics, Impact on the day: intro."
   },
-  "impactCardUnable": "Unfähig zu funktionieren",
+  "impactCardUnable": "Nicht leistungsfähig",
   "@impactCardUnable": {
     "description": "Analytics, Impact on the day: label under the count of days the user couldn't do usual activities."
   },
-  "impactCardReduced": "Eingeschränkte Funktion",
+  "impactCardReduced": "Eingeschränkt leistungsfähig",
   "@impactCardReduced": {
     "description": "Analytics, Impact on the day: label under the count of days the user did less, or less well."
   },
-  "impactCardAverage": "Ø/Monat über die letzten 3 vollständigen Monate: {unable} unfähig, {reduced} eingeschränkt.",
+  "impactCardAverage": "Ø/Monat über die letzten 3 vollständigen Monate: {unable} nicht leistungsfähig, {reduced} eingeschränkt.",
   "@impactCardAverage": {
     "description": "Analytics, Impact on the day: monthly averages of 'unable' and 'reduced' days.",
     "placeholders": {
@@ -1818,7 +1818,7 @@
       }
     }
   },
-  "awayTitle": "Weg von zu Hause",
+  "awayTitle": "Nicht zu Hause",
   "@awayTitle": {
     "description": "Analytics: title of the card about migraines logged away from the home location."
   },
@@ -1831,7 +1831,7 @@
       }
     }
   },
-  "awayNone": "{count, plural, =1{Alle 1 lokalisierten Einträge lagen innerhalb von {km} km von zu Hause.} other{Alle {count} lokalisierten Einträge lagen innerhalb von {km} km von zu Hause.}}",
+  "awayNone": "{count, plural, =1{Der einzige lokalisierte Eintrag lag innerhalb von {km} km von zu Hause.} other{Alle {count} lokalisierten Einträge lagen innerhalb von {km} km von zu Hause.}}",
   "@awayNone": {
     "description": "Analytics, Away from home: every entry with a location was near home. 'Located' = has a recorded location.",
     "placeholders": {
@@ -1997,7 +1997,7 @@
   "@reportChartMonthly": {
     "description": "Report chart title."
   },
-  "reportMonthlyNote": "Tage mit Migräne, nicht Einträge; eine mehrtägige Migräne zählt jeden Tag.",
+  "reportMonthlyNote": "Tage mit Migräne, nicht Einträge; bei einer mehrtägigen Migräne zählt jeder Tag.",
   "@reportMonthlyNote": {
     "description": "Note under the monthly chart."
   },
@@ -2050,7 +2050,7 @@
   "@reportChartByTimeOfDay": {
     "description": "Report chart title."
   },
-  "reportChartByDaylight": "Nach Tageslicht",
+  "reportChartByDaylight": "Nach Tageslänge",
   "@reportChartByDaylight": {
     "description": "Report chart title: hours of daylight on the day."
   },
@@ -2066,7 +2066,7 @@
   "@reportChartByMoon": {
     "description": "Report chart title."
   },
-  "reportAwayAllHome": "{count, plural, =1{Alle 1 lokalisierten Einträge lagen innerhalb von {km} km von zu Hause.} other{Alle {count} lokalisierten Einträge lagen innerhalb von {km} km von zu Hause.}}",
+  "reportAwayAllHome": "{count, plural, =1{Der einzige lokalisierte Eintrag lag innerhalb von {km} km von zu Hause.} other{Alle {count} lokalisierten Einträge lagen innerhalb von {km} km von zu Hause.}}",
   "@reportAwayAllHome": {
     "description": "Report: none of the entries with a location was far from home.",
     "placeholders": {
@@ -2142,7 +2142,7 @@
       }
     }
   },
-  "reportImpact": "Auswirkung, letzte 30 Tage: {unable} unfähig zu funktionieren, {reduced} mit eingeschränkter Funktion (Auswirkung erfasst an {recorded} von {migraineDays} Migränetagen).",
+  "reportImpact": "Auswirkung, letzte 30 Tage: {unable} nicht leistungsfähig, {reduced} eingeschränkt leistungsfähig (Auswirkung erfasst an {recorded} von {migraineDays} Migränetagen).",
   "@reportImpact": {
     "description": "Report: days by impact on daily life. {unable} and {reduced} are '3 days' style counts.",
     "placeholders": {
@@ -2162,7 +2162,7 @@
       }
     }
   },
-  "reportImpactAverage": "Monatlicher Durchschnitt über die letzten 3 vollständigen Monate: {unable} unfähig, {reduced} eingeschränkt.",
+  "reportImpactAverage": "Monatlicher Durchschnitt über die letzten 3 vollständigen Monate: {unable} nicht leistungsfähig, {reduced} eingeschränkt.",
   "@reportImpactAverage": {
     "description": "Report: follows the impact sentence.",
     "placeholders": {
@@ -2176,7 +2176,7 @@
       }
     }
   },
-  "reportWithoutHeadacheSummary": "{events} von {total} Einträgen ({pct} %) wurden ohne Kopfschmerzen erfasst: {aura} mit Aura, {vertigo} mit Schwindel oder Benommenheit, {other} andere.",
+  "reportWithoutHeadacheSummary": "{events} von {total} Einträgen ({pct} %) wurden ohne Kopfschmerzen erfasst: {aura} mit Aura, {vertigo} mit Drehschwindel oder Benommenheit, {other} andere.",
   "@reportWithoutHeadacheSummary": {
     "description": "[medical] Report: attacks recorded with no headache, by kind.",
     "placeholders": {
@@ -2215,7 +2215,7 @@
   "@reportWithAura": {
     "description": "[medical] Bar label: attacks without headache that had an aura."
   },
-  "reportWithVertigo": "Mit Schwindel oder Benommenheit",
+  "reportWithVertigo": "Mit Drehschwindel oder Benommenheit",
   "@reportWithVertigo": {
     "description": "[medical] Bar label: attacks without headache with vertigo or dizziness."
   },
@@ -2260,7 +2260,7 @@
       }
     }
   },
-  "reportColumnAny": "Beliebig",
+  "reportColumnAny": "Gesamt",
   "@reportColumnAny": {
     "description": "[medical] Report table column header: days with any acute medication. Short. Referred to in reportMedUnclassified."
   },
@@ -2278,7 +2278,7 @@
       }
     }
   },
-  "reportMedUnclassified": "Keine Klasse festgelegt für {medications}: wird unter „Beliebig“ gezählt, aber nicht gegen die Referenzwerte geprüft.",
+  "reportMedUnclassified": "Keine Klasse festgelegt für {medications}: wird unter „Gesamt“ gezählt, aber nicht mit den Referenzwerten abgeglichen.",
   "@reportMedUnclassified": {
     "description": "[medical] Report: medications without a class. \"Any\" is the column header reportColumnAny; use the same word.",
     "placeholders": {
@@ -2334,7 +2334,7 @@
       }
     }
   },
-  "reportTracked": "Erfasste Tage, letzte 30 Tage: {tracked} ({migraine} mit Migräne, {clear} als beschwerdefrei eingecheckt, {notRecorded} nicht erfasst). Seit dem ersten Check-in am {firstCheckin}: {since} von {total} Tagen.",
+  "reportTracked": "Erfasste Tage, letzte 30 Tage: {tracked} ({migraine} mit Migräne, {clear} per Check-in als migränefrei erfasst, {notRecorded} nicht erfasst). Seit dem ersten Check-in am {firstCheckin}: {since} von {total} Tagen.",
   "@reportTracked": {
     "description": "Report: how many days were recorded. A 'check-in' is logging a day as migraine-free ('clear').",
     "placeholders": {
@@ -2362,7 +2362,7 @@
       }
     }
   },
-  "reportTrackedWindow": "{migraine} Migränetage und {clear} beschwerdefreie Tage seit dem ersten Check-in ({tracked} erfasste Tage).",
+  "reportTrackedWindow": "{migraine} Migränetage und {clear} migränefreie Tage seit dem ersten Check-in ({tracked} erfasste Tage).",
   "@reportTrackedWindow": {
     "description": "Report: what Migraine days vs clear days is based on.",
     "placeholders": {
@@ -2411,7 +2411,7 @@
   "@reportFootnoteFont": {
     "description": "Report footnote. Keep the '?'."
   },
-  "reportFactorsWindow": "{migraineDays} Migränetage über {days} Tage ({pct} % der Tage).",
+  "reportFactorsWindow": "{migraineDays} Migränetage in {days} Tagen ({pct} % der Tage).",
   "@reportFactorsWindow": {
     "description": "Report: what Suspected Factors is based on.",
     "placeholders": {
@@ -2427,7 +2427,7 @@
       }
     }
   },
-  "reportMethods": "Beschriftete Diagramme sind reine Zählungen erfasster Einträge: ein hoher Balken bedeutet nur, dass dort mehr Migräne erfasst wurde. Vermutete Faktoren verwenden die Einheit des Migränetags, und jeder Tag zwischen der ersten und der letzten Migräne ist ein Basistag. Für jede Gruppe wird eine 2x2-Tabelle erstellt und ein Haldane-Anscombe-korrigiertes Odds Ratio berechnet (0,5 zu jeder Zelle addiert). Ein Faktor wird nur dann als hervorgehobene Zeile markiert, wenn seine Gruppe mindestens 3 Migränetage umfasst und sein Odds Ratio über 1 liegt. Mondphase und Tageslicht werden astronomisch aus dem Wohnort berechnet; die Jahreszeit wird hemisphärenkorrigiert.",
+  "reportMethods": "Deskriptive Diagramme sind reine Zählungen erfasster Einträge: Ein hoher Balken bedeutet nur, dass dort mehr Migräne erfasst wurde. Vermutete Faktoren verwenden die Einheit des Migränetags, und jeder Tag zwischen der ersten und der letzten Migräne ist ein Basistag. Für jede Gruppe wird eine 2x2-Tabelle erstellt und ein Haldane-Anscombe-korrigiertes Odds Ratio berechnet (0,5 zu jeder Zelle addiert). Ein Faktor wird nur dann als hervorgehobene Zeile markiert, wenn seine Gruppe mindestens 3 Migränetage umfasst und sein Odds Ratio über 1 liegt. Mondphase und Tageslänge werden astronomisch aus dem Wohnort berechnet; die Jahreszeit wird hemisphärenkorrigiert.",
   "@reportMethods": {
     "description": "Report 'Methods' section. Statistics terms: 2x2 table, Haldane-Anscombe corrected odds ratio, baseline day."
   },
@@ -2509,7 +2509,7 @@
   "@reportHeadingMedDays": {
     "description": "[medical] Report section heading: days with as-needed (acute) medication."
   },
-  "reportMedDaysNote": "Unterschiedliche Tage pro Monat mit mindestens einer Dosis; ein Tag mit zwei Klassen zählt einmal unter „Beliebig“. Referenzwerte (ICHD-3 8.2): 10 Tage im Monat für Triptane, Ergotamine, Opiate und kombinierte Schmerzmittel; 15 für einfache Schmerzmittel; insgesamt 10 für eine Mischung daraus. Gepants, Ditans und Mittel gegen Übelkeit werden gezählt, aber nicht geprüft. * laufender Monat.",
+  "reportMedDaysNote": "Kalendertage pro Monat mit mindestens einer Dosis; ein Tag mit zwei Klassen zählt unter „Gesamt“ einmal. Referenzwerte (ICHD-3 8.2): 10 Tage im Monat für Triptane, Ergotamine, Opioide und Kombinationsschmerzmittel; 15 für einfache Schmerzmittel; insgesamt 10 für eine Mischung daraus. Gepante, Ditane und Mittel gegen Übelkeit werden gezählt, aber nicht geprüft. * laufender Monat.",
   "@reportMedDaysNote": {
     "description": "[medical] Report note under the medication-days table. \"Any\" is the column header reportColumnAny. ICHD-3 8.2 is the headache classification's section on medication overuse. Needs a second reviewer."
   },
@@ -2586,11 +2586,11 @@
       }
     }
   },
-  "reportHeadingTracked": "Migränetage vs. beschwerdefreie Tage",
+  "reportHeadingTracked": "Migränetage vs. migränefreie Tage",
   "@reportHeadingTracked": {
     "description": "Report section heading: comparing days a migraine started with days checked in as migraine-free."
   },
-  "reportTrackedNote": "Schlaf, Stress, Auslöser und Essen, wie sie an Tagen mit Migränebeginn erfasst wurden, im Vergleich zu Tagen, die als ohne Migräne eingecheckt wurden. Nur erfasste Tage zählen, und jeder Faktor nur die Tage, an denen er erfasst wurde. Es gilt derselbe Vorbehalt wie oben.",
+  "reportTrackedNote": "Schlaf, Stress, Auslöser und Essen, wie sie an Tagen mit Migränebeginn erfasst wurden, im Vergleich zu Tagen, die per Check-in als migränefrei erfasst wurden. Nur erfasste Tage zählen, und jeder Faktor nur die Tage, an denen er erfasst wurde. Es gilt derselbe Vorbehalt wie oben.",
   "@reportTrackedNote": {
     "description": "Report note under 'Migraine days vs clear days'."
   },
@@ -2606,7 +2606,7 @@
   "@reportHeadingEntries": {
     "description": "Report section heading: the list of logged attacks."
   },
-  "reportEntriesNote": "Neueste zuerst. Zeiten werden in der Zone angezeigt, in der jeder Eintrag erfasst wurde. Schwere „keine“: eine Attacke ohne Kopfschmerzen.",
+  "reportEntriesNote": "Neueste zuerst. Zeiten werden in der Zeitzone angezeigt, in der jeder Eintrag erfasst wurde. Schwere „keine“: eine Attacke ohne Kopfschmerzen.",
   "@reportEntriesNote": {
     "description": "Report note above the entries table. \"none\" is reportSeverityNone; 'Sev' is reportColumnSev."
   },
@@ -2938,7 +2938,7 @@
   "@entryTriggers": {
     "description": "Section heading: what the user thinks may have set off the migraine."
   },
-  "entryFoods": "Bemerkenswertes Essen",
+  "entryFoods": "Auffällige Lebensmittel",
   "@entryFoods": {
     "description": "Section heading: foods the user wants to note for this migraine."
   },
@@ -3102,7 +3102,7 @@
   "@entryReliefHint": {
     "description": "Example text in the relief field."
   },
-  "quickLogTodayHasEntry": "Für heute gibt es bereits einen Migräneeintrag, daher wurde er nicht als beschwerdefrei markiert.",
+  "quickLogTodayHasEntry": "Für heute gibt es bereits einen Migräneeintrag, daher wurde der Tag nicht als migränefrei markiert.",
   "@quickLogTodayHasEntry": {
     "description": "Snack bar: the 'No migraine today' notification button was tapped, but today already has a migraine entry."
   },
@@ -3110,7 +3110,7 @@
   "@quickLogCheckinRemoved": {
     "description": "Snack bar after starting a migraine on a day already checked in as migraine-free."
   },
-  "quickLogOfferOngoingTitle": "Während sie dauert eine Benachrichtigung anzeigen?",
+  "quickLogOfferOngoingTitle": "Benachrichtigung anzeigen, solange sie andauert?",
   "@quickLogOfferOngoingTitle": {
     "description": "Dialog title, asked once on the first migraine started (Android): show a notification while the migraine is in progress?"
   },
@@ -3204,7 +3204,7 @@
   "@checkinRemove": {
     "description": "Tooltip: remove this day's 'No migraine' check-in."
   },
-  "checkinIntro": "Alles optional. Dass du an beschwerdefreien Tagen dasselbe erfasst wie an Migränetagen, ermöglicht der Analyse, beides zu vergleichen.",
+  "checkinIntro": "Alles optional. Dass du an migränefreien Tagen dasselbe erfasst wie an Migränetagen, ermöglicht der Analyse, beides zu vergleichen.",
   "@checkinIntro": {
     "description": "Hint at the top of the check-in screen. A 'clear day' is a migraine-free day."
   },
@@ -3295,7 +3295,7 @@
   "@historyMarkedClear": {
     "description": "Snack bar after a calendar day was checked in as migraine-free."
   },
-  "historyCalendarEmpty": "Noch keine Migräne erfasst, tippe unten auf ein Datum, um einen hinzuzufügen.",
+  "historyCalendarEmpty": "Noch keine Migräne erfasst – tippe unten auf ein Datum, um eine hinzuzufügen.",
   "@historyCalendarEmpty": {
     "description": "Shown above the calendar when nothing has been logged."
   },
@@ -3315,7 +3315,7 @@
   "@medsAcuteTitle": {
     "description": "Section heading: acute medications, taken to treat a migraine attack."
   },
-  "medsAcuteHint": "Aus deinen Einträgen übernommen. Die Klasse zählt die Medikamentstage in der Analyse.",
+  "medsAcuteHint": "Aus deinen Einträgen übernommen. Anhand der Klasse werden die Medikamententage in der Analyse gezählt.",
   "@medsAcuteHint": {
     "description": "[medical] Under 'Taken for an attack': the list is built from what was typed in entries; the class (triptan, etc.) is used to count medication days."
   },
@@ -3413,7 +3413,7 @@
       }
     }
   },
-  "medClassPickerHint": "Wird verwendet, um Medikamentstage nach Klasse zu zählen. Optional, du kannst es später unter Einstellungen › Medikamente ändern.",
+  "medClassPickerHint": "Wird verwendet, um Medikamententage nach Klasse zu zählen. Optional; du kannst es später unter Einstellungen › Medikamente ändern.",
   "@medClassPickerHint": {
     "description": "[medical] Hint under the medication class picker's title. Keep the '›' between Settings and Medications."
   },
