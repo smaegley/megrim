@@ -111,7 +111,7 @@
   "@dataSymptomDizziness": {
     "description": "[medical] Default migraine symptom: feeling light-headed or unsteady. Different from vertigo."
   },
-  "dataSymptomVertigo": "Vertigo (točivá závrať)",
+  "dataSymptomVertigo": "Závrať (vertigo)",
   "@dataSymptomVertigo": {
     "description": "[medical] Default migraine symptom: a false sense that you or the room is spinning or moving. Marks vestibular migraine; keep it distinct from dizziness."
   },
@@ -525,7 +525,7 @@
   "@caveatNotCausation": {
     "description": "Caveat under Suspected Factors and Migraine days vs clear days."
   },
-  "trackedNeedsDays": "Potřebný počet sledovaných dnů: {needDays}, z toho alespoň {needMigraine} s migrénou a {needClear} bez migrény. Zatím: sledováno {tracked}, s migrénou {migraine}, bez migrény {clear} (od prvního záznamu „Bez migrény“).",
+  "trackedNeedsDays": "Potřebný počet sledovaných dnů: {needDays}, z toho alespoň {needMigraine} s migrénou a {needClear} bez migrény. Zatím: sledováno {tracked}, s migrénou {migraine}, bez migrény {clear} (od první evidence).",
   "@trackedNeedsDays": {
     "description": "Why Migraine days vs clear days isn't shown yet. A 'clear day' is a day logged as migraine-free with a check-in.",
     "placeholders": {
@@ -549,7 +549,7 @@
       }
     }
   },
-  "trackedCaveatSample": "Vychází z {migraineDays} dnů s migrénou a {clearDays} dnů bez migrény od prvního záznamu „Bez migrény“ — vzorek je malý, výsledky jsou nepřesné.",
+  "trackedCaveatSample": "Vychází z {migraineDays} dnů s migrénou a {clearDays} dnů bez migrény od první evidence — vzorek je malý, výsledky jsou nepřesné.",
   "@trackedCaveatSample": {
     "description": "Caveat under Migraine days vs clear days.",
     "placeholders": {
@@ -661,7 +661,7 @@
   "@onboardingWeatherTitle": {
     "description": "Title of the onboarding step that asks whether to fetch weather. 'Enrichment' means adding weather data to entries."
   },
-  "onboardingWeatherBody": "Megrim může získávat údaje o počasí z doby kolem každého záchvatu migrény — teplotu, vlhkost, atmosférický tlak a kvalitu ovzduší — aby bylo možné v Analýzách hledat vzorce, například výkyvy tlaku před záchvatem.\n\nPokud tuto možnost zapnete, datum zápisu a souřadnice zaokrouhlené na cca 1 km se odešlou nekomerční meteorologické službě Open-Meteo.com. Nic jiného vaše zařízení neopustí. Žádný účet, žádná telemetrie a žádný náš server.\n\nPokud tuto možnost ponecháte vypnutou, Megrim bude fungovat zcela offline. Tuto volbu můžete kdykoli změnit v Nastavení.",
+  "onboardingWeatherBody": "Megrim může získávat údaje o počasí z doby kolem každého záchvatu migrény — teplotu, vlhkost, atmosférický tlak a kvalitu ovzduší — aby bylo možné v Analýzách hledat vzorce, například výkyvy tlaku před záchvatem.\n\nPokud tuto možnost zapnete, datum zápisu a souřadnice zaokrouhlené na cca 1 km se odešlou nekomerční meteorologické službě Open-Meteo.com. Nic jiného vaše zařízení neopustí. Žádný účet, žádná telemetrie ani žádný vlastní server.\n\nPokud tuto možnost ponecháte vypnutou, Megrim bude fungovat zcela offline. Tuto volbu můžete kdykoli změnit v Nastavení.",
   "@onboardingWeatherBody": {
     "description": "[legal] Explains the weather opt-in and what is sent. Keep the blank lines between paragraphs. Keep it as precise as the English."
   },
@@ -1517,7 +1517,7 @@
       }
     }
   },
-  "analyticsTriggersNote": "Jde o četnost zaznamenaných spouštěčů — nikoli o korelaci. Vámi uváděné spouštěče se zaznamenávají pouze ve dnech s migrénou, takže chybí srovnávací údaje ze dnů bez migrény. Považujte je za osobní poznámky, nikoli za důkaz příčiny. Zaznamenávání dnů bez migrény (Záznam › Dnes bez migrény) takové srovnání umožní.",
+  "analyticsTriggersNote": "Jde o četnost zaznamenaných spouštěčů — nikoli o korelaci. Vámi uváděné spouštěče se zaznamenávají pouze ve dnech s migrénou, takže chybí srovnávací údaje ze dnů bez migrény. Považujte je za osobní poznámky, nikoli za důkaz příčiny. Evidence dnů bez migrény (Záznam › Dnes bez migrény) takové srovnání umožní.",
   "@analyticsTriggersNote": {
     "description": "Analytics: note under the expanded trigger list when the user has no 'No migraine today' check-ins. 'Log › No migraine today' names the tab and the button; keep it matching their translations."
   },
@@ -1696,7 +1696,7 @@
   "@trackedDaysTitle": {
     "description": "Analytics: title of the card counting days with an entry or a check-in."
   },
-  "trackedDaysIntro": "Dny se zápisem nebo se záznamem „Bez migrény“.",
+  "trackedDaysIntro": "Dny se zápisem nebo s evidencí „Bez migrény“.",
   "@trackedDaysIntro": {
     "description": "Analytics, Days tracked: intro. \"No migraine\" refers to the 'No migraine today' check-in button."
   },
@@ -1719,7 +1719,7 @@
       }
     }
   },
-  "trackedDaysSinceFirst": "Od prvního záznamu „Bez migrény“ ({date}) je sledováno {tracked} z {days} dnů. Den bez záznamu mohl být s migrénou i bez ní, takže čím více dnů je sledováno, tím spolehlivější jsou zde uvedené údaje.",
+  "trackedDaysSinceFirst": "Od první evidence ({date}) je sledováno {tracked} z {days} dnů. Den bez záznamu mohl být s migrénou i bez ní, takže čím více dnů je sledováno, tím spolehlivější jsou zde uvedené údaje.",
   "@trackedDaysSinceFirst": {
     "description": "Analytics, Days tracked: days tracked since the first 'No migraine today' check-in.",
     "placeholders": {
@@ -1743,7 +1743,7 @@
   "@trackedFactorsIntro": {
     "description": "Analytics, Migraine days vs clear days: intro."
   },
-  "trackedFactorsCounts": "Dny od prvního záznamu „Bez migrény“: {migraineDays} s migrénou a {clearDays} bez migrény.",
+  "trackedFactorsCounts": "Dny od první evidence: {migraineDays} s migrénou a {clearDays} bez migrény.",
   "@trackedFactorsCounts": {
     "description": "Analytics, Migraine days vs clear days: the counts compared.",
     "placeholders": {
@@ -2348,7 +2348,7 @@
       }
     }
   },
-  "reportTracked": "Sledované dny, posledních 30 dnů: {tracked} ({migraine} s migrénou, {clear} evidováno bez migrény, {notRecorded} bez záznamu). Od prvního záznamu „Bez migrény“ ({firstCheckin}): {since} z {total} dnů.",
+  "reportTracked": "Sledované dny, posledních 30 dnů: {tracked} ({migraine} s migrénou, {clear} evidováno bez migrény, {notRecorded} bez záznamu). Od první evidence ({firstCheckin}): {since} z {total} dnů.",
   "@reportTracked": {
     "description": "Report: how many days were recorded. A 'check-in' is logging a day as migraine-free ('clear').",
     "placeholders": {
@@ -2376,7 +2376,7 @@
       }
     }
   },
-  "reportTrackedWindow": "Od prvního záznamu „Bez migrény“: dny s migrénou – {migraine}, dny bez migrény – {clear} (sledované dny: {tracked}).",
+  "reportTrackedWindow": "Od první evidence: dny s migrénou – {migraine}, dny bez migrény – {clear} (sledované dny: {tracked}).",
   "@reportTrackedWindow": {
     "description": "Report: what Migraine days vs clear days is based on.",
     "placeholders": {
@@ -2801,7 +2801,7 @@
       }
     }
   },
-  "commonUndo": "Vrátit zpět",
+  "commonUndo": "Zpět",
   "@commonUndo": {
     "description": "Snack bar action that reverses what was just done (a delete, a removed check-in)."
   },
@@ -2833,7 +2833,7 @@
   "@entryEndBeforeStart": {
     "description": "Error when saving an entry whose end is before its start."
   },
-  "entryCheckinsRemoved": "{count, plural, =1{Záznam „Bez migrény“ pro tento den byl odstraněn.} few{Byly odstraněny {count} záznamy „Bez migrény“ pro tyto dny.} other{Bylo odstraněno {count} záznamů „Bez migrény“ pro tyto dny.}}",
+  "entryCheckinsRemoved": "{count, plural, =1{Evidence „Bez migrény“ pro tento den byla odstraněna.} few{Byly odstraněny {count} evidence „Bez migrény“ pro tyto dny.} other{Bylo odstraněno {count} evidencí „Bez migrény“ pro tyto dny.}}",
   "@entryCheckinsRemoved": {
     "description": "Snack bar after saving an entry: check-ins (days logged as migraine-free) on the days the entry covers were removed, since an entry wins. 'No migraine' is the check-in's name.",
     "placeholders": {
@@ -2948,7 +2948,7 @@
   "@entrySymptoms": {
     "description": "[medical] Section heading for the symptom choices."
   },
-  "entryTriggers": "Předpokládané spouštěče",
+  "entryTriggers": "Hypotetické spouštěče",
   "@entryTriggers": {
     "description": "Section heading: what the user thinks may have set off the migraine."
   },
@@ -3002,15 +3002,15 @@
   "@entryRemoveMedication": {
     "description": "Tooltip: take this medication off the entry."
   },
-  "entryAddRelief": "Přidat způsob úlevy",
+  "entryAddRelief": "Přidat úlevu",
   "@entryAddRelief": {
     "description": "Button and dialog title: add a relief method tried."
   },
-  "entryEditRelief": "Upravit způsob úlevy",
+  "entryEditRelief": "Upravit úlevu",
   "@entryEditRelief": {
     "description": "Dialog title when changing a relief method already on the entry."
   },
-  "entryRemoveRelief": "Odstranit způsob úlevy",
+  "entryRemoveRelief": "Odstranit úlevu",
   "@entryRemoveRelief": {
     "description": "Tooltip: take this relief method off the entry."
   },
@@ -3120,7 +3120,7 @@
   "@quickLogTodayHasEntry": {
     "description": "Snack bar: the 'No migraine today' notification button was tapped, but today already has a migraine entry."
   },
-  "quickLogCheckinRemoved": "Dnešní záznam „Bez migrény“ byl odstraněn.",
+  "quickLogCheckinRemoved": "Dnešní evidence „Bez migrény“ byla odstraněna.",
   "@quickLogCheckinRemoved": {
     "description": "Snack bar after starting a migraine on a day already checked in as migraine-free."
   },
@@ -3206,7 +3206,7 @@
   "@quickLogMoreDetails": {
     "description": "Button: open the full entry to add details."
   },
-  "checkinRemoved": "Záznam „Bez migrény“ odstraněn",
+  "checkinRemoved": "Evidence odstraněna",
   "@checkinRemoved": {
     "description": "Snack bar after a day's 'No migraine' check-in was removed (with Undo)."
   },
@@ -3214,7 +3214,7 @@
   "@checkinTitle": {
     "description": "Screen title: a day checked in as migraine-free, with optional details."
   },
-  "checkinRemove": "Odstranit záznam „Bez migrény“",
+  "checkinRemove": "Odstranit evidenci",
   "@checkinRemove": {
     "description": "Tooltip: remove this day's 'No migraine' check-in."
   },
@@ -3297,7 +3297,7 @@
   "@historyCheckinDetailsHint": {
     "description": "Under 'No migraine: details': what can be added."
   },
-  "historyRemoveCheckin": "Odstranit záznam „Bez migrény“",
+  "historyRemoveCheckin": "Odstranit evidenci",
   "@historyRemoveCheckin": {
     "description": "Choice for a checked-in day: remove the 'No migraine' check-in."
   },
