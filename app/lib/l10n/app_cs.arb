@@ -2495,6 +2495,32 @@
   "@reportTheirSymptoms": {
     "description": "Report sub-heading: symptoms of the attacks without headache."
   },
+  "reportHeadingCalendar": "Kalendář: posledních 12 měsíců",
+  "@reportHeadingCalendar": {
+    "description": "Report section heading: a page with a calendar of the last 12 months, each day shaded by how severe the migraine was."
+  },
+  "reportCalendarNote": "Barva každého dne odpovídá nejsilnější migréně toho dne. Migréna trvající více dní je vyznačena ve všech dnech, které zasáhla.",
+  "@reportCalendarNote": {
+    "description": "Report: small note under the calendar heading. 'Shaded' means the day's square is filled with a colour from pale to dark."
+  },
+  "reportCalendarLegendSeverity": "Intenzita {range}",
+  "@reportCalendarLegendSeverity": {
+    "description": "[medical] Report: calendar legend, beside a colour sample. {range} is a severity range on the 1-10 scale, like '4–5'. Use the same word for severity as the rest of the report.",
+    "placeholders": {
+      "range": {
+        "type": "String",
+        "example": "4–5"
+      }
+    }
+  },
+  "reportCalendarLegendUnrated": "Záchvat bez bolesti hlavy nebo nezaznamenaná intenzita",
+  "@reportCalendarLegendUnrated": {
+    "description": "[medical] Report: calendar legend, beside an empty outlined square: a day with a migraine that has no severity, either an attack without headache or one where severity was not recorded."
+  },
+  "reportCalendarLegendBlank": "Bez záznamu (neznamená den bez migrény)",
+  "@reportCalendarLegendBlank": {
+    "description": "[medical] Report: calendar legend, beside a white square: no entry for that day. It must not read as 'a day without migraine': the person may simply not have logged."
+  },
   "reportHeadingPatterns": "Vzorce",
   "@reportHeadingPatterns": {
     "description": "Report section heading: the descriptive charts."

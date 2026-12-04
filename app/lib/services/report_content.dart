@@ -18,6 +18,7 @@ import '../l10n/data_labels.dart';
 import '../l10n/formats.dart';
 import '../l10n/l10n.dart';
 import '../models/attack_details.dart';
+import '../models/calendar_days.dart';
 import '../models/event_time.dart';
 import '../models/json_fields.dart';
 import '../models/medications.dart';
@@ -168,6 +169,45 @@ class ReportEventRow {
   });
 }
 
+/// How one day of the report calendar is drawn (backlog #32).
+enum ReportCalendarMark {
+  /// Nothing logged: white. Not proof of a clear day.
+  blank,
+
+  /// After the day the report was made: left empty, without a number.
+  future,
+
+  /// A migraine with no severity: an attack without headache, or severity not recorded. Outlined.
+  unrated,
+
+  /// Severity 1–3, 4–5, 6–7 and 8–10: the four purples, pale to deep.
+  band0,
+  band1,
+  band2,
+  band3,
+}
+
+class ReportCalendarMonth {
+  /// "November 2026".
+  final String title;
+
+  /// Empty cells before the 1st, so the days line up under [ReportCalendar.weekdays].
+  final int leadingBlanks;
+
+  /// One per day of the month, the 1st first.
+  final List<ReportCalendarMark> days;
+  const ReportCalendarMonth({required this.title, required this.leadingBlanks, required this.days});
+}
+
+/// The last 12 months as a calendar, newest first, each day shaded by its most severe migraine.
+/// The same days and severities as the History calendar ([severityByLocalDay]).
+class ReportCalendar {
+  /// Seven one-letter weekday names, starting on the region's first day of the week.
+  final List<String> weekdays;
+  final List<ReportCalendarMonth> months;
+  const ReportCalendar({required this.weekdays, required this.months});
+}
+
 class ReportContent {
   final String title;
   final String subtitle;
@@ -182,6 +222,9 @@ class ReportContent {
 
   /// One line of days tracked (backlog #16); null until there is a check-in.
   final String? tracked;
+
+  /// The 12-month calendar page (backlog #32); null when there are no entries.
+  final ReportCalendar? calendar;
 
   /// Backlog #16; null until there is a check-in.
   final ReportTrackedFactors? trackedFactors;
@@ -226,6 +269,7 @@ class ReportContent {
     required this.awayFromHome,
     this.impact,
     this.tracked,
+    this.calendar,
     this.trackedFactors,
     this.withoutHeadache,
     required this.triggerFrequency,
@@ -595,6 +639,47 @@ ReportContent buildReportContent({
       ),
   ];
 
+  // The calendar page (backlog #32): the last 12 months, newest first. The window matches the two
+  // other 12-month sections; days after [now] stay empty.
+  ReportCalendar? calendar;
+  if (events.isNotEmpty) {
+    final severity = severityByLocalDay(events);
+    final firstDow = fmt.firstDayOfWeekIndex;
+    final today = DateTime(now.year, now.month, now.day);
+    calendar = ReportCalendar(
+      weekdays: [for (var i = 0; i < 7; i++) clean(fmt.narrowWeekdays[(firstDow + i) % 7])],
+      months: [
+        for (var back = 0; back < 12; back++)
+          () {
+            final first = DateTime(now.year, now.month - back);
+            final length = DateTime(first.year, first.month + 1, 0).day;
+            return ReportCalendarMonth(
+              title: clean(fmt.monthYear(first)),
+              // Dart's weekday is 1 = Monday … 7 = Sunday; `% 7` re-bases it to Sunday-first.
+              leadingBlanks: (first.weekday % 7 - firstDow + 7) % 7,
+              days: [
+                for (var d = 1; d <= length; d++)
+                  () {
+                    final day = DateTime(first.year, first.month, d);
+                    if (day.isAfter(today)) return ReportCalendarMark.future;
+                    final key = calendarDayKey(day);
+                    if (!severity.containsKey(key)) return ReportCalendarMark.blank;
+                    final sev = severity[key];
+                    if (sev == null) return ReportCalendarMark.unrated;
+                    return const [
+                      ReportCalendarMark.band0,
+                      ReportCalendarMark.band1,
+                      ReportCalendarMark.band2,
+                      ReportCalendarMark.band3,
+                    ][severityBand(sev)];
+                  }(),
+              ],
+            );
+          }(),
+      ],
+    );
+  }
+
   final footnotes = <String>[
     if (!corr.factors.containsKey('Pressure Δ 24h (hPa)')) l.reportFootnotePressure,
     l.legalWeatherAttribution,
@@ -611,6 +696,7 @@ ReportContent buildReportContent({
     awayFromHome: away,
     impact: impact,
     tracked: tracked,
+    calendar: calendar,
     trackedFactors: trackedFactors,
     withoutHeadache: withoutHeadache,
     triggerFrequency: bars(dash.triggerFrequency),

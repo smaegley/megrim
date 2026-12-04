@@ -26,6 +26,20 @@ const PdfColor _rule = PdfColor.fromInt(0xFFBFC7D1);
 const PdfColor _bar = PdfColor.fromInt(0xFF8E9BB3);
 const PdfColor _panel = PdfColor.fromInt(0xFFF1F3F6);
 
+/// The calendar page's severity bands (backlog #32), mild to severe: one purple hue in four even
+/// lightness steps (L* about 85, 65, 45, 25), so the order survives a black-and-white print and
+/// colour blindness, which the app's green → red does not. The last three are steps of the
+/// Analytics sequential purple; the first is a paler tint of it, to keep the steps even.
+const List<PdfColor> kCalendarBandColors = [
+  PdfColor.fromInt(0xFFD9D0F3),
+  PdfColor.fromInt(0xFFA594DE),
+  PdfColor.fromInt(0xFF6F58C4),
+  PdfColor.fromInt(0xFF3E2E7E),
+];
+
+/// The severity range each band covers, as printed in the legend.
+const List<String> kCalendarBandRanges = ['1–3', '4–5', '6–7', '8–10'];
+
 /// Width of a bar as integer flex out of 1000 — the PDF widget set has no fractional sizing.
 int filledFlex(int count, int max) =>
     max <= 0 ? 0 : (count / max * 1000).round().clamp(0, 1000);
@@ -180,6 +194,138 @@ Future<Uint8List> renderReportPdf(
         rightAlign: const [false, true, true, true, true, true],
       );
 
+
+  // ── the calendar page (backlog #32) ───────────────────────────────────────
+  // Three months across and four down. Sizes are in points: a 21 pt week row is about 7.5 mm,
+  // which is what lets twelve months, the heading and the legend share one A4 page.
+  const calCellHeight = 21.0;
+  PdfColor? calFill(ReportCalendarMark m) => switch (m) {
+        ReportCalendarMark.band0 => kCalendarBandColors[0],
+        ReportCalendarMark.band1 => kCalendarBandColors[1],
+        ReportCalendarMark.band2 => kCalendarBandColors[2],
+        ReportCalendarMark.band3 => kCalendarBandColors[3],
+        _ => null,
+      };
+  pw.Widget calSquare(ReportCalendarMark m, {String text = '', double? size}) => pw.Container(
+        width: size,
+        height: size,
+        alignment: pw.Alignment.center,
+        decoration: pw.BoxDecoration(
+          color: calFill(m),
+          // A migraine with no severity is a heavier grey outline; every other day a hairline,
+          // so the palest purple and a blank day both keep their edges on white paper.
+          border: m == ReportCalendarMark.unrated
+              ? pw.Border.all(color: _muted, width: 1.4)
+              : pw.Border.all(color: _rule, width: 0.4),
+        ),
+        child: pw.Text(
+          text,
+          style: pw.TextStyle(
+            font: m == ReportCalendarMark.blank ? fontRegular : fontBold,
+            fontSize: 7.5,
+            // White on the two dark bands, ink on the pale ones and on white.
+            color: m == ReportCalendarMark.band2 || m == ReportCalendarMark.band3
+                ? PdfColors.white
+                : (m == ReportCalendarMark.blank ? _muted : _ink),
+          ),
+        ),
+      );
+  pw.Widget calMonth(ReportCalendarMonth month, List<String> weekdays) {
+    final cells = <pw.Widget>[
+      for (var i = 0; i < month.leadingBlanks; i++) pw.SizedBox(),
+      for (var d = 0; d < month.days.length; d++)
+        // Days after the report's date: no square at all, so the month visibly stops at today.
+        month.days[d] == ReportCalendarMark.future
+            ? pw.SizedBox()
+            : pw.Padding(
+                padding: const pw.EdgeInsets.all(1),
+                child: calSquare(month.days[d], text: '${d + 1}'),
+              ),
+    ];
+    while (cells.length % 7 != 0) {
+      cells.add(pw.SizedBox());
+    }
+    return pw.Column(
+      crossAxisAlignment: pw.CrossAxisAlignment.start,
+      children: [
+        pw.Text(month.title, style: pw.TextStyle(font: fontBold, fontSize: 9)),
+        pw.SizedBox(height: 2),
+        pw.Row(children: [
+          for (final w in weekdays)
+            pw.Expanded(
+              child: pw.Text(w,
+                  textAlign: pw.TextAlign.center,
+                  style: const pw.TextStyle(fontSize: 6.5, color: _muted)),
+            ),
+        ]),
+        // Always six week rows, so the four rows of months line up whatever the month's shape.
+        for (var row = 0; row < 6; row++)
+          pw.SizedBox(
+            height: calCellHeight,
+            child: pw.Row(
+              crossAxisAlignment: pw.CrossAxisAlignment.stretch,
+              children: [
+                for (var col = 0; col < 7; col++)
+                  pw.Expanded(
+                    child: row * 7 + col < cells.length ? cells[row * 7 + col] : pw.SizedBox(),
+                  ),
+              ],
+            ),
+          ),
+      ],
+    );
+  }
+
+  pw.Widget calLegendItem(ReportCalendarMark m, String text) => pw.Padding(
+        padding: const pw.EdgeInsets.only(right: 12, bottom: 3),
+        child: pw.Row(
+          mainAxisSize: pw.MainAxisSize.min,
+          children: [
+            calSquare(m, size: 10),
+            pw.SizedBox(width: 4),
+            pw.Text(text, style: const pw.TextStyle(fontSize: 8)),
+          ],
+        ),
+      );
+  List<pw.Widget> calendarPage(ReportCalendar cal) => [
+        heading(l.reportHeadingCalendar),
+        note(l.reportCalendarNote),
+        pw.SizedBox(height: 2),
+        for (var r = 0; r < cal.months.length; r += 3)
+          pw.Padding(
+            padding: const pw.EdgeInsets.only(bottom: 8),
+            child: pw.Row(
+              crossAxisAlignment: pw.CrossAxisAlignment.start,
+              children: [
+                for (var i = r; i < r + 3; i++) ...[
+                  if (i > r) pw.SizedBox(width: 14),
+                  pw.Expanded(
+                    child: i < cal.months.length
+                        ? calMonth(cal.months[i], cal.weekdays)
+                        : pw.SizedBox(),
+                  ),
+                ],
+              ],
+            ),
+          ),
+        pw.Wrap(
+          children: [
+            for (var b = 0; b < kCalendarBandRanges.length; b++)
+              calLegendItem(
+                const [
+                  ReportCalendarMark.band0,
+                  ReportCalendarMark.band1,
+                  ReportCalendarMark.band2,
+                  ReportCalendarMark.band3,
+                ][b],
+                l.reportCalendarLegendSeverity(kCalendarBandRanges[b]),
+              ),
+            calLegendItem(ReportCalendarMark.unrated, l.reportCalendarLegendUnrated),
+            calLegendItem(ReportCalendarMark.blank, l.reportCalendarLegendBlank),
+          ],
+        ),
+      ];
+
   final pages = <pw.Widget>[
     // ── header ──────────────────────────────────────────────────────────────
     pw.Text(c.title, style: pw.TextStyle(font: fontBold, fontSize: 20)),
@@ -225,6 +371,14 @@ Future<Uint8List> renderReportPdf(
     if (c.tracked != null) ...[
       pw.SizedBox(height: 6),
       pw.Text(c.tracked!, style: const pw.TextStyle(fontSize: 8.5)),
+    ],
+
+    // The calendar has a page to itself right after the summary: the quickest picture for a
+    // doctor (backlog #32).
+    if (c.calendar != null) ...[
+      pw.NewPage(),
+      ...calendarPage(c.calendar!),
+      pw.NewPage(),
     ],
 
     // ── attacks without headache (backlog #26) ──────────────────────────────
