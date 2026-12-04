@@ -992,7 +992,21 @@ else for 10–24 hours. #22(a)'s Impact (Normal / Reduced / Unable) has two gaps
 of an unknown value still dropped cleanly. (b) migration, per-day fallback to the entry value,
 monthly impact counts, export/import round-trip.
 
-### 32. PDF report: a calendar page of the last 12 months, shaded by severity — **PLANNED for the next release** *(2026-11-10, from GitHub issue #23)*
+### 32. PDF report: a calendar page of the last 12 months, shaded by severity — **BUILT on `feat/pdf-calendar`, awaiting Steve's test** *(2026-11-10, from GitHub issue #23; built 2026-12-04)*
+
+> **As built (2026-12-04).** One page right after the Summary, 3 × 4 months, newest first, with
+> the legend. It fitted one A4 page with room to spare, so the two-pages-of-six fallback wasn't
+> needed. Three differences from the notes below:
+> - **The purples.** Four even lightness steps (L* about 85, 65, 45, 25): the last three are
+>   steps of the Analytics purple, the first is a paler tint of it. Four neighbouring steps of
+>   the Analytics ramp were only about 10 L* apart, too close to tell apart on a grey printout.
+> - **The first band is 1–3, not 0–3**: the severity slider starts at 1.
+> - **The outline** means "attack without headache, or no severity recorded". The app stores no
+>   severity for either, and its own calendar shows both in grey.
+>
+> The day rules moved to `app/lib/models/calendar_days.dart`, shared with the History calendar.
+> Tests: `app/test/report_calendar_test.dart`. Czech and Polish text for the five new messages was
+> machine-translated and reviewed (TRANSLATIONS.md D9); the other languages get it in Weblate.
 
 **Want:** GitHub issue #23 (Krackmou, 2026-11-09/10): doctors want the calendar, the fastest way to
 see how headaches are evolving. The report lists every entry, but "it's pretty hard to digest".
