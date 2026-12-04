@@ -5,12 +5,16 @@ import '../database/database.dart';
 import '../l10n/formats.dart';
 import '../l10n/l10n.dart';
 import '../models/attack_details.dart';
+import '../models/calendar_days.dart';
 import '../models/event_time.dart';
 import '../models/medications.dart' show isoDay;
 import '../repositories/megrim_repository.dart';
 import '../widgets/severity_badge.dart';
 import 'checkin_screen.dart';
 import 'event_detail_screen.dart';
+
+// Moved to models/ so the PDF report shares them (backlog #32); re-exported for the tests.
+export '../models/calendar_days.dart' show localDaysSpanned, severityByLocalDay;
 
 /// History (SPEC §4.3): a persistent List | Calendar segmented picker, a severity badge on each
 /// row, swipe-to-delete with Snackbar undo, and a manual "add past entry" action so a migraine
@@ -380,36 +384,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
   }
 }
 
-/// Every local calendar day [e] covers — see [daysCovered], which Analytics' monthly migraine-day
-/// counts share (backlog #17) so the two can't disagree.
-@visibleForTesting
-List<DateTime> localDaysSpanned(MigraineEvent e) =>
-    daysCovered(e.startedAt, e.startedAtOffsetMin, e.endedAt, e.endedAtOffsetMin);
-
-String _dayKey(DateTime localDay) =>
-    '${DateFormat('yyyy-MM').format(localDay)}-${localDay.day}';
-
-/// Max recorded severity per local day, keyed 'yyyy-MM-d' (matches _CalendarView's grouping key).
-/// A day with multiple events keeps its most severe entry rather than whichever event was
-/// iterated last (which could overwrite a real severity with null and grey out the day). A
-/// multi-day event applies its severity to every day it spans.
-@visibleForTesting
-Map<String, int?> severityByLocalDay(Iterable<MigraineEvent> events) {
-  final out = <String, int?>{};
-  for (final e in events) {
-    for (final day in localDaysSpanned(e)) {
-      final key = _dayKey(day);
-      final sev = e.severity;
-      final prev = out[key];
-      if (sev != null && (prev == null || sev > prev)) {
-        out[key] = sev;
-      } else {
-        out.putIfAbsent(key, () => null);
-      }
-    }
-  }
-  return out;
-}
+String _dayKey(DateTime localDay) => calendarDayKey(localDay);
 
 /// Every event on each local day it spans, keyed 'yyyy-MM-d' (same key shape as
 /// [severityByLocalDay]) — lets a Calendar day tap resolve back to the actual entry/entries
