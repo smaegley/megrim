@@ -521,6 +521,9 @@ please keep that precision if editing the privacy copy.
   generates the per-ABI files F-Droid reads (see *Done: F-Droid inclusion* above). Don't hand-write
   files under `fastlane/.../changelogs/`.
 - **Release checklist (every release; written down 2026-10-30):**
+  0. Translations (since 2026-12-04, `docs/TRANSLATIONS.md` D9): freeze the English text 3–5 days
+     before the tag; then for each shipped language (`tools/l10n.py stats`) machine-translate and
+     review what is still missing, enter it in Weblate, and wait for Weblate's PR to merge.
   1. README features and release history, the F-Droid description
      (`fastlane/.../full_description.txt`), `docs/release-notes/<version>.txt` (F-Droid's
      changelog, 500 characters at most) and `docs/release-notes/<version>.md` (the GitHub release

@@ -31,7 +31,9 @@ A second translator is no longer required (changed 2026-12-04: for most language
 one). Corrections stay welcome after a language ships, in Weblate or as a GitHub issue.
 
 Missing messages show in English until someone translates them. New features add new messages
-over time; the release checklist gives translators a few days before each release to catch up.
+over time. The English text is frozen a few days before each release so translators can catch
+up; anything still missing is then machine-translated and reviewed by the maintainer, and stays
+open for you to correct in Weblate.
 
 ## Guidelines
 
