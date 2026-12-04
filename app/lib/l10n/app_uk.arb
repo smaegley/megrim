@@ -11,11 +11,11 @@
   "@dataTriggerBrightLight": {
     "description": "Default trigger."
   },
-  "dataTriggerExercise": "Вправа",
+  "dataTriggerExercise": "Фізичне навантаження",
   "@dataTriggerExercise": {
     "description": "Default trigger."
   },
-  "dataTriggerWeather": "Погода / Атмосферний тиск",
+  "dataTriggerWeather": "Погода / тиск",
   "@dataTriggerWeather": {
     "description": "Default trigger: a change in the weather or barometric pressure."
   },
@@ -87,11 +87,11 @@
   "@dataSymptomVomiting": {
     "description": "[medical] Default migraine symptom."
   },
-  "dataSymptomLight": "Чуттливість до світла",
+  "dataSymptomLight": "Чутливість до світла",
   "@dataSymptomLight": {
     "description": "[medical] Default migraine symptom (photophobia)."
   },
-  "dataSymptomSound": "Чутливість до шуму",
+  "dataSymptomSound": "Чутливість до звуків",
   "@dataSymptomSound": {
     "description": "[medical] Default migraine symptom (phonophobia)."
   },
@@ -111,7 +111,7 @@
   "@dataHeadBack": {
     "description": "Default place on the head where the pain is."
   },
-  "dataSymptomVertigo": "Сильне запаморочення",
+  "dataSymptomVertigo": "Вертиго",
   "@dataSymptomVertigo": {
     "description": "[medical] Default migraine symptom: a false sense that you or the room is spinning or moving. Marks vestibular migraine; keep it distinct from dizziness."
   },
@@ -175,7 +175,7 @@
   "@dataMoonNew": {
     "description": "Moon phase."
   },
-  "dataMoonWaxingCrescent": "Зростаючий місяць",
+  "dataMoonWaxingCrescent": "Молодий місяць",
   "@dataMoonWaxingCrescent": {
     "description": "Moon phase."
   },
@@ -203,19 +203,19 @@
   "@dataMoonWaningCrescent": {
     "description": "Moon phase."
   },
-  "dataTimeMorning": "Ранок",
+  "dataTimeMorning": "ранок",
   "@dataTimeMorning": {
     "description": "Time of day an attack started; a chart label. Lowercase in English."
   },
-  "dataTimeAfternoon": "День",
+  "dataTimeAfternoon": "день",
   "@dataTimeAfternoon": {
     "description": "Time of day an attack started; a chart label. Lowercase in English."
   },
-  "dataTimeEvening": "Вечір",
+  "dataTimeEvening": "вечір",
   "@dataTimeEvening": {
     "description": "Time of day an attack started; a chart label. Lowercase in English."
   },
-  "dataTimeNight": "Ніч",
+  "dataTimeNight": "ніч",
   "@dataTimeNight": {
     "description": "Time of day an attack started; a chart label. Lowercase in English."
   },
@@ -235,7 +235,7 @@
   "@dataFactorDaylight": {
     "description": "Name of a factor: how many hours of daylight the day had."
   },
-  "dataFactorPressure": "Перепад тиску Δ 24 год, (гПа)",
+  "dataFactorPressure": "Тиск Δ 24 год (гПа)",
   "@dataFactorPressure": {
     "description": "Name of a factor: the change in barometric pressure over 24 hours, in hectopascals. Keep 'Δ', '24h' and 'hPa' as symbols."
   },
@@ -251,7 +251,7 @@
   "@dataFactorTrigger": {
     "description": "Name of a factor in Migraine days vs clear days: a trigger written down for that day."
   },
-  "dataFactorFood": "Прийом їжі записано",
+  "dataFactorFood": "Продукт зафіксовано",
   "@dataFactorFood": {
     "description": "Name of a factor in Migraine days vs clear days: a food written down for that day."
   },
@@ -265,7 +265,7 @@
       }
     }
   },
-  "dataBucketBelow": "менше {value}",
+  "dataBucketBelow": "< {value}",
   "@dataBucketBelow": {
     "description": "Chart bucket: values below a bound.",
     "placeholders": {
@@ -275,7 +275,7 @@
       }
     }
   },
-  "dataBucketAbove": "Більше {value}",
+  "dataBucketAbove": "> {value}",
   "@dataBucketAbove": {
     "description": "Chart bucket: values above a bound.",
     "placeholders": {
@@ -323,39 +323,39 @@
       }
     }
   },
-  "noHeadache": "Немає головного болю",
+  "noHeadache": "Без головного болю",
   "@noHeadache": {
     "description": "Label on an attack recorded without headache (History, entry detail, report)."
   },
-  "noHeadacheWithAura": "Немає головного болю · з аурою",
+  "noHeadacheWithAura": "Без головного болю · з аурою",
   "@noHeadacheWithAura": {
     "description": "[medical] Label on an attack without headache that had an aura (ICHD-3 'typical aura without headache'). Keep the '·' separator."
   },
-  "noHeadacheWithVertigo": "Без головного болю · із запамороченням",
+  "noHeadacheWithVertigo": "Без головного болю · з вертиго",
   "@noHeadacheWithVertigo": {
     "description": "[medical] Label on an attack without headache that had vertigo or dizziness (as in vestibular migraine). Keep the '·' separator."
   },
-  "impactNormal": "Нормативно",
+  "impactNormal": "Нормально",
   "@impactNormal": {
     "description": "Impact on the day, short button label: functioned normally. Answers 'How well could you do your usual things?'"
   },
-  "impactReduced": "Зниження",
+  "impactReduced": "Знижено",
   "@impactReduced": {
     "description": "Impact on the day, short button label: reduced function, did less or less well."
   },
-  "impactUnable": "Вимкнено",
+  "impactUnable": "Не в змозі",
   "@impactUnable": {
     "description": "Impact on the day, short button label: unable to do usual activities. Must not read as 'unable to stop me'."
   },
-  "impactNormalDescription": "Функціонував(-ла) нормально",
+  "impactNormalDescription": "функціонував(-ла) нормально",
   "@impactNormalDescription": {
     "description": "Impact on the day, read back in a sentence (lowercase in English)."
   },
-  "impactReducedDescription": "знижена функція",
+  "impactReducedDescription": "знижена працездатність",
   "@impactReducedDescription": {
     "description": "Impact on the day, read back in a sentence (lowercase in English)."
   },
-  "impactUnableDescription": "не може функціонувати",
+  "impactUnableDescription": "не в змозі функціонувати",
   "@impactUnableDescription": {
     "description": "Impact on the day, read back in a sentence (lowercase in English)."
   },
@@ -395,7 +395,7 @@
   "@medClassGepant": {
     "description": "[medical] Class of acute migraine medication (CGRP receptor antagonists)."
   },
-  "medClassDitan": "Дітан",
+  "medClassDitan": "Дитан",
   "@medClassDitan": {
     "description": "[medical] Class of acute migraine medication (lasmiditan)."
   },
@@ -423,7 +423,7 @@
   "@medClassOpioidExamples": {
     "description": "[medical] Examples under the class name. Generic drug names."
   },
-  "medClassCombinationExamples": "Знеболювальне в комбінації з кодеїном, кофеїном або бутальбіталом",
+  "medClassCombinationExamples": "знеболювальне в комбінації з кодеїном, кофеїном або бутальбіталом",
   "@medClassCombinationExamples": {
     "description": "[medical] Examples under the class name."
   },
@@ -443,7 +443,7 @@
   "@medClassAntiemeticExamples": {
     "description": "[medical] Examples under the class name. Generic drug names."
   },
-  "medClassOtherExamples": "Інший варіант",
+  "medClassOtherExamples": "усе інше",
   "@medClassOtherExamples": {
     "description": "Under 'Other' in the medication class picker."
   },
@@ -451,7 +451,7 @@
   "@overuseNoticeTitle": {
     "description": "[medical] Title of the notice shown when acute-medication days reached the ICHD-3 medication-overuse reference level in each of the last 3 months. Calm and factual; not a warning or a diagnosis."
   },
-  "overuseNoticeBody": "У кожному з останніх 3 повних місяців кількість днів із прийомом препаратів для купірування нападу досягла рівня, який у клінічних настановах щодо головного болю (ICHD-3) враховують при оцінці ризику головного болю, спричиненого надмірним застосуванням лікарських засобів (коли часте вживання знеболювальних робить напади частішими). Це лише підрахунок ваших записів, а не діагноз. Не змінюйте схему прийому ліків на основі цих даних, але варто обговорити це з лікарем.",
+  "overuseNoticeBody": "У кожному з останніх 3 повних місяців кількість ваших днів із прийомом ліків для зняття нападу досягла рівня, який настанови щодо головного болю (ICHD-3) використовують, коли розглядають головний біль, пов'язаний із надмірним застосуванням лікарських засобів, за якого часте застосування ліків для зняття нападу може робити головний біль частішим. Це підрахунок ваших записів, а не діагноз. Не змінюйте через це прийом ліків; можливо, це варто обговорити з лікарем.",
   "@overuseNoticeBody": {
     "description": "[medical] Body of the medication-overuse notice. It must not say the user has medication-overuse headache, and must not tell them to stop or change a medication. Needs a second reviewer."
   },
@@ -569,7 +569,7 @@
   "@trackedCaveatRecallBias": {
     "description": "Caveat under Migraine days vs clear days. 'Recall bias' is the statistics term."
   },
-  "homeTabLog": "Журнал",
+  "homeTabLog": "Запис",
   "@homeTabLog": {
     "description": "Bottom navigation tab: the screen for logging a migraine."
   },
@@ -585,11 +585,11 @@
   "@homeTabSettings": {
     "description": "Bottom navigation tab."
   },
-  "legalMedicalDisclaimer": "Megrim – це особистий щоденник, який не є медичним виробом. Він не призначений для діагностики, лікування, виліковування чи профілактики будь-яких захворювань. «Імовірні чинники» – це лише статистичні асоціації у ваших власних записах, а асоціація не означає причинно-наслідковий зв'язок. Завжди консультуйтеся з кваліфікованим медичним фахівцем щодо перебігу вашої мігрені та перед прийняттям будь-яких рішень стосовно лікування.",
+  "legalMedicalDisclaimer": "Megrim – це особистий щоденник, який не є медичним виробом. Він не діагностує, не лікує, не виліковує жодних захворювань чи станів і не запобігає їм. «Імовірні чинники» – це статистичні асоціації у ваших власних записах; асоціація не означає причинно-наслідкового зв'язку. Завжди консультуйтеся з кваліфікованим медичним працівником щодо вашої мігрені та перед прийняттям будь-яких рішень про лікування.",
   "@legalMedicalDisclaimer": {
     "description": "[legal] [medical] The medical disclaimer, accepted during onboarding and shown in About and the PDF report. Needs a second reviewer. Keep 'Megrim' untranslated; 'Suspected factors' is the name of an Analytics card."
   },
-  "legalPrivacySummary": "Усі дані залишаються виключно на вашому пристрої. У нас немає серверів, і ми нічого не збираємо – жодних облікових записів, аналітики, ідентифікаторів чи звітів про збої. Додавання погодних даних вимкнено, доки ви самі його не ввімкнете; у такому разі єдиний автоматичний мережевий трафік застосунку спрямовується на Open-Meteo.com для отримання погоди за приблизним розташуванням (округленим до ~1 км) і датою створених вами записів. Резервне копіювання використовує стандартні засоби вашого телефона (Google на Android, iCloud або комп’ютер на iPhone), якими ви керуєте в його налаштуваннях; експортовані файли зберігаються лише туди, куди ви вкажете.",
+  "legalPrivacySummary": "Усі дані залишаються на вашому пристрої. У нас немає серверів, і ми нічого не збираємо – жодних облікових записів, аналітики, ідентифікаторів чи звітів про збої. Збагачення погодними даними вимкнено, доки ви його не ввімкнете; тоді єдиний автоматичний мережевий трафік застосунку – це запити до Open-Meteo.com для отримання погоди за приблизним (округленим до ~1 км) розташуванням і датою створених вами записів. Для резервних копій використовується власне резервне копіювання вашого телефона (Google на Android, iCloud або комп'ютер на iPhone), яким ви керуєте в його налаштуваннях; файли експорту потрапляють туди, де ви вирішите їх зберегти.",
   "@legalPrivacySummary": {
     "description": "[legal] Privacy summary in About. Must stay as precise as the English: what is sent, to whom, and when. Keep 'Open-Meteo.com' as is."
   },
@@ -597,7 +597,7 @@
   "@legalWeatherAttribution": {
     "description": "[legal] Attribution required by Open-Meteo's CC-BY 4.0 licence. Keep 'Open-Meteo.com' as is."
   },
-  "legalAppTitle": "Megrim: Журнал мігрені",
+  "legalAppTitle": "Megrim: щоденник мігрені",
   "@legalAppTitle": {
     "description": "Store-style title shown in About. Keep 'Megrim' untranslated."
   },
@@ -609,7 +609,7 @@
   "@legalShortDescription": {
     "description": "One-line description shown in About."
   },
-  "legalFullDescription": "Megrim – це відкритий офлайн-щоденник мігрені, створений з акцентом на приватність, який допомагає виявити особисті тригери. Застосунок автоматично додає до ваших записів інформацію про час доби, сезон, світловий день і фазу місяця (а за бажанням – місцеву погоду та атмосферний тиск), повністю на пристрої обчислюючи кореляції. Жодних облікових записів, хмарних серверів чи трекінгу – ваші дані залишаються повністю конфіденційними та під вашим контролем.",
+  "legalFullDescription": "Megrim – це офлайн-щоденник мігрені з відкритим кодом, який допомагає виявити ваші особисті тригери. Застосунок автоматично додає до ваших записів інформацію про час доби, пору року, світловий день і фазу Місяця (а за вашим бажанням – місцеву погоду та атмосферний тиск) і обчислює кореляції повністю на вашому телефоні. Жодних облікових записів, хмарних серверів чи відстеження – дані про ваше здоров'я залишаються повністю приватними та під вашим контролем.",
   "@legalFullDescription": {
     "description": "Full description shown in About. Keep 'Megrim' untranslated."
   },
@@ -621,7 +621,7 @@
   "@legalCaveatSmallSample": {
     "description": "Caveat on the Suspected Factors card."
   },
-  "legalTranslationNote": "Цей переклад зроблено волонтерами. У разі розбіжностей із англійським текстом медичного дисклеймера чи короткого витягу про конфіденційність пріоритетну силу має англійський текст.",
+  "legalTranslationNote": "Цей переклад зроблено волонтерами. Якщо він відрізняється від англійського тексту медичного застереження чи стислого опису конфіденційності, чинним вважається англійський текст.",
   "@legalTranslationNote": {
     "description": "[legal] Shown in About for every language except English. 'Volunteers' means community translators."
   },
@@ -649,15 +649,15 @@
   "@onboardingContinue": {
     "description": "Button to the next onboarding step."
   },
-  "onboardingHomeTitle": "Головна",
+  "onboardingHomeTitle": "Ваше місце проживання",
   "@onboardingHomeTitle": {
     "description": "Title of the onboarding step that asks for a home location."
   },
-  "onboardingHomeBody": "Використовується на пристрої для аналізу світлового дня та сезонності, а також – лише якщо ви ввімкнете додавання погодних даних на наступному кроці – для отримання погоди до ваших записів. Пошук тут надсилає введену вами назву місця до геокодера Open-Meteo для визначення координат; після цього надсилатимуться лише округлені (~1 км) координати й виключно для отримання погоди. Не хочете шукати онлайн? Введіть натомість GPS-координати або Plus Code – обидва формати розшифровуються безпосередньо на пристрої.",
+  "onboardingHomeBody": "Використовується на пристрої для аналізу світлового дня та сезонності, а також – лише якщо ви ввімкнете збагачення погодними даними на наступному кроці – для отримання погоди для ваших записів. Пошук тут надсилає введену вами назву місця до геокодера Open-Meteo для визначення координат; після цього надсилатися можуть лише округлені (~1 км) координати, і лише для отримання погоди. Не хочете шукати онлайн? Введіть натомість GPS-координати або Plus Code – обидва розшифровуються на пристрої.",
   "@onboardingHomeBody": {
     "description": "[legal] Explains what the home location is used for and what is sent over the network. Keep it as precise as the English. 'Plus Code' is the name of Google's open location code format."
   },
-  "onboardingWeatherTitle": "Дані про погоду",
+  "onboardingWeatherTitle": "Збагачення погодними даними",
   "@onboardingWeatherTitle": {
     "description": "Title of the onboarding step that asks whether to fetch weather. 'Enrichment' means adding weather data to entries."
   },
@@ -665,15 +665,15 @@
   "@onboardingWeatherBody": {
     "description": "[legal] Explains the weather opt-in and what is sent. Keep the blank lines between paragraphs. Keep it as precise as the English."
   },
-  "onboardingWeatherSwitch": "Отримати погоду для моїх записів",
+  "onboardingWeatherSwitch": "Отримувати погоду для моїх записів",
   "@onboardingWeatherSwitch": {
     "description": "Switch on the weather onboarding step."
   },
-  "onboardingWeatherSwitchSubtitle": "Рекомендовано, якщо ви хочете перекриття тиску",
+  "onboardingWeatherSwitchSubtitle": "Рекомендовано, якщо вас цікавлять кореляції з тиском",
   "@onboardingWeatherSwitchSubtitle": {
     "description": "Under the weather switch during onboarding."
   },
-  "onboardingFinish": "Кінець",
+  "onboardingFinish": "Завершити",
   "@onboardingFinish": {
     "description": "Button that ends onboarding."
   },
@@ -681,7 +681,7 @@
   "@settingsTitle": {
     "description": "Title of the Settings screen."
   },
-  "settingsOff": "Відправити",
+  "settingsOff": "Вимкнено",
   "@settingsOff": {
     "description": "A setting that is turned off: the daily reminder, or the backup reminder interval."
   },
@@ -689,7 +689,7 @@
   "@settingsHomeLocation": {
     "description": "Settings row: the home location used for daylight, season and weather."
   },
-  "settingsWeather": "Погода",
+  "settingsWeather": "Збагачення погодними даними",
   "@settingsWeather": {
     "description": "Settings switch: fetch weather for entries. 'Enrichment' means adding weather data to entries."
   },
@@ -697,19 +697,19 @@
   "@settingsWeatherOnSubtitle": {
     "description": "[legal] Under the weather switch when it's on: what is sent."
   },
-  "settingsWeatherOffSubtitle": "Вимкнено – без автоматичного використання мережі (лише введені вручну запити) або Вимкнено – без автоматичного доступу до мережі (лише пошук, який ви вводите)",
+  "settingsWeatherOffSubtitle": "Вимкнено – без автоматичного використання мережі (лише пошук, який ви вводите)",
   "@settingsWeatherOffSubtitle": {
     "description": "Under the weather switch when it's off."
   },
-  "settingsWeatherOnSnack": "Погодні дані увімкнено – завантаження погоди для ваших записів…",
+  "settingsWeatherOnSnack": "Збагачення погодними даними ввімкнено – завантаження погоди для ваших записів…",
   "@settingsWeatherOnSnack": {
     "description": "Brief message after turning weather on."
   },
-  "settingsWeatherOffSnack": "Додавання погоди вимкнено – більше жодних автоматичних запитів до мережі.",
+  "settingsWeatherOffSnack": "Збагачення погодними даними вимкнено – більше жодних автоматичних запитів до мережі.",
   "@settingsWeatherOffSnack": {
     "description": "Brief message after turning weather off."
   },
-  "settingsTriggersTitle": "Провокуючі фактори",
+  "settingsTriggersTitle": "Тригери",
   "@settingsTriggersTitle": {
     "description": "Title of the screen that edits the list of trigger names."
   },
@@ -721,7 +721,7 @@
   "@settingsManageTriggers": {
     "description": "Settings row that opens the trigger list editor."
   },
-  "settingsManageHeadLocations": "Керування зонами голови",
+  "settingsManageHeadLocations": "Керувати ділянками голови",
   "@settingsManageHeadLocations": {
     "description": "Settings row that opens the head-location list editor."
   },
@@ -729,7 +729,7 @@
   "@settingsManageMedications": {
     "description": "Settings row that opens medication classes and preventive medications."
   },
-  "settingsManageMedicationsSubtitle": "Групи препаратів і профілактичні препарати",
+  "settingsManageMedicationsSubtitle": "Класи та профілактичні препарати",
   "@settingsManageMedicationsSubtitle": {
     "description": "Under 'Manage Medications'."
   },
@@ -751,7 +751,7 @@
       }
     }
   },
-  "settingsBackupSubtitleDue": "{age} · {reminder} · через",
+  "settingsBackupSubtitleDue": "{age} · {reminder} · настав час",
   "@settingsBackupSubtitleDue": {
     "description": "Under 'Last backup' when a backup is overdue: how long ago, the reminder interval, and 'due'.",
     "placeholders": {
@@ -777,7 +777,7 @@
   "@backupYesterday": {
     "description": "Last backup: yesterday."
   },
-  "backupDaysAgo": "{count, plural, =1{1 день тому} one{{count} днів тому} few{{count} дні тому} many{{count} днів тому} other{{count} днів тому}}",
+  "backupDaysAgo": "{count, plural, =1{1 день тому} one{{count} день тому} few{{count} дні тому} many{{count} днів тому} other{{count} днів тому}}",
   "@backupDaysAgo": {
     "description": "Last backup: this many days ago (2 or more in practice).",
     "placeholders": {
@@ -799,7 +799,7 @@
   "@settingsBackupReminderTitle": {
     "description": "Title of the dialog choosing the backup reminder interval."
   },
-  "settingsExportJson": "Експортувати (JSON-бекап)",
+  "settingsExportJson": "Експорт (резервна копія JSON)",
   "@settingsExportJson": {
     "description": "Settings row: export everything as a JSON file, which can be imported back."
   },
@@ -819,7 +819,7 @@
   "@settingsImport": {
     "description": "Settings row: import a JSON export."
   },
-  "settingsImportGuide": "Інструкція щодо формату",
+  "settingsImportGuide": "Посібник із формату імпорту",
   "@settingsImportGuide": {
     "description": "Settings row: opens the import format documentation on the web."
   },
@@ -835,7 +835,7 @@
   "@settingsDonateSubtitle": {
     "description": "Under 'Donate'."
   },
-  "settingsSourceCode": "Код джерела",
+  "settingsSourceCode": "Вихідний код",
   "@settingsSourceCode": {
     "description": "Settings row: opens the source code on the web."
   },
@@ -976,7 +976,7 @@
   "@settingsChangeHomeTitle": {
     "description": "Dialog title."
   },
-  "settingsSaveReenrich": "Зберегти та повторно збагажити",
+  "settingsSaveReenrich": "Зберегти та повторно збагатити",
   "@settingsSaveReenrich": {
     "description": "Button: save the new home location and recompute weather and daylight for all entries."
   },
@@ -1077,7 +1077,7 @@
   "@daysSinceNoHistory": {
     "description": "Days-since-last-migraine card (Log and Analytics): shown until there are enough attacks to compare the current gap with the usual one."
   },
-  "daysSinceWellWithin": "Значно у межах вашого звичного інтервалу (сер. {avg} дн).",
+  "daysSinceWellWithin": "Цілком у межах вашого звичного інтервалу (сер. {avg} дн.).",
   "@daysSinceWellWithin": {
     "description": "Days-since-last-migraine card: the gap since the last migraine is well below the usual gap between migraines. 'd' = days.",
     "placeholders": {
@@ -1087,7 +1087,7 @@
       }
     }
   },
-  "daysSinceApproaching": "Наближається до вашого середнього інтервалу (сер. {avg} дн).",
+  "daysSinceApproaching": "Наближається до вашого середнього інтервалу (сер. {avg} дн.).",
   "@daysSinceApproaching": {
     "description": "Days-since-last-migraine card: the gap is getting close to the average gap between migraines. 'd' = days.",
     "placeholders": {
@@ -1097,7 +1097,7 @@
       }
     }
   },
-  "daysSincePast": "Понад ваш середній інтервал (сер. {avg} дн).",
+  "daysSincePast": "Понад ваш середній інтервал (сер. {avg} дн.).",
   "@daysSincePast": {
     "description": "Days-since-last-migraine card: the gap is longer than the average gap between migraines. 'd' = days.",
     "placeholders": {
@@ -1107,7 +1107,7 @@
       }
     }
   },
-  "daysSinceWellPast": "Значно понад ваш середній інтервал (сер. {avg} дн).",
+  "daysSinceWellPast": "Значно понад ваш середній інтервал (сер. {avg} дн.).",
   "@daysSinceWellPast": {
     "description": "Days-since-last-migraine card: the gap is much longer than usual. 'd' = days.",
     "placeholders": {
@@ -1117,7 +1117,7 @@
       }
     }
   },
-  "daysSinceLabel": "{count, plural, =1{день від останнього нападу} one{дні від останнього нападу} few{дні від останнього нападу} many{днів від останнього нападу} other{днів від останнього нападу}}",
+  "daysSinceLabel": "{count, plural, =1{день від останнього нападу} one{день від останнього нападу} few{дні від останнього нападу} many{днів від останнього нападу} other{днів від останнього нападу}}",
   "@daysSinceLabel": {
     "description": "Days-since-last-migraine card: shown next to a big number (the count is displayed separately, so the text has no number).",
     "placeholders": {
@@ -1220,7 +1220,7 @@
       }
     }
   },
-  "chartMonthDays": "{month}: {count, plural, =1{1 день} one{{count} дні} few{{count} дні} many{{count} днів} other{{count} днів}}",
+  "chartMonthDays": "{month}: {count, plural, =1{1 день} one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
   "@chartMonthDays": {
     "description": "Month chart, read by screen readers: one month and its count of days.",
     "placeholders": {
@@ -1233,7 +1233,7 @@
       }
     }
   },
-  "chartMonthDaysSoFar": "{month} поки що: {count, plural, =1{1 день} one{{count} дні} few{{count} дні} many{{count} днів} other{{count} днів}}",
+  "chartMonthDaysSoFar": "{month} поки що: {count, plural, =1{1 день} one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
   "@chartMonthDaysSoFar": {
     "description": "Month chart, read by screen readers: the current, unfinished month and its count of days so far.",
     "placeholders": {
@@ -1288,11 +1288,11 @@
       }
     }
   },
-  "medCardTitle": "Дні прийому препаратів для купірування нападу",
+  "medCardTitle": "Дні прийому ліків для зняття нападу",
   "@medCardTitle": {
     "description": "Title of the Analytics card counting days on which medication was taken for an attack."
   },
-  "medCardIntro": "Дні, коли ви приймали препарат для нападу. Дві дози в один день враховуються один раз.",
+  "medCardIntro": "Дні, коли ви приймали ліки для зняття нападу. Дві дози в один день враховуються один раз.",
   "@medCardIntro": {
     "description": "Intro text of the Acute medication days card."
   },
@@ -1304,7 +1304,7 @@
   "@medCardNoneLast30": {
     "description": "Acute medication days card: no medication days in the last 30 days."
   },
-  "medCardClassDays": "{count, plural, =1{1 день} one{{count} дні} few{{count} дні} many{{count} днів} other{{count} днів}}",
+  "medCardClassDays": "{count, plural, =1{1 день} one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
   "@medCardClassDays": {
     "description": "Acute medication days card: days for one medication class, shown next to the class name.",
     "placeholders": {
@@ -1313,7 +1313,7 @@
       }
     }
   },
-  "medCardChartTitle": "Дні прийому препаратів для купірування нападу за місяць",
+  "medCardChartTitle": "Дні прийому ліків для зняття нападу за місяць",
   "@medCardChartTitle": {
     "description": "Title of the per-month bar chart on the Acute medication days card (read by screen readers)."
   },
@@ -1321,7 +1321,7 @@
   "@medCardFootnote": {
     "description": "Note under the medication days chart. '*' marks the current, unfinished month."
   },
-  "medCardUnclassified": "{count, plural, =1{1 препарат не має класу ({names}), тому не перевіряється за довідковими рівнями.} one{{count} препарати не мають класу ({names}), тому не перевіряються за довідковими рівнями.} few{{count} препарати не мають класу ({names}), тому не перевіряються за довідковими рівнями.} many{{count} препаратів не мають класу ({names}), тому не перевіряються за довідковими рівнями.} other{{count} препаратів не мають класу ({names}), тому не перевіряються за довідковими рівнями.}}",
+  "medCardUnclassified": "{count, plural, =1{1 препарат не має класу ({names}), тому не перевіряється за довідковими рівнями.} one{{count} препарат не має класу ({names}), тому не перевіряється за довідковими рівнями.} few{{count} препарати не мають класу ({names}), тому не перевіряються за довідковими рівнями.} many{{count} препаратів не мають класу ({names}), тому не перевіряються за довідковими рівнями.} other{{count} препаратів не мають класу ({names}), тому не перевіряються за довідковими рівнями.}}",
   "@medCardUnclassified": {
     "description": "[medical] Acute medication days card: medications without a class are not compared with the ICHD-3 medication-overuse reference levels. {names} is a comma-separated list of names the user typed.",
     "placeholders": {
@@ -1360,7 +1360,7 @@
   "@helpedTitle": {
     "description": "Title of the Analytics card showing how often each medication or relief method helped."
   },
-  "helpedIntro": "Як часто кожен препарат або засіб полегшення допомагав, серед випадків, коли ви відповіли «Допомогло?». Невідомі відповіді не враховуються у частці.",
+  "helpedIntro": "Як часто кожен препарат або засіб полегшення допомагав – серед випадків, коли ви відповіли на запитання «Допомогло?». Відповіді «Невідомо» не враховуються в частці.",
   "@helpedIntro": {
     "description": "Intro text of the What helped card. \"Helped?\" is the question asked for each medication or relief on an entry."
   },
@@ -1372,7 +1372,7 @@
   "@helpedRelief": {
     "description": "What helped card: heading of the non-drug relief section (dark room, cold pack…)."
   },
-  "helpedFootnote": "Те, що ви відзначили після кожного нападу, а не порівняння лікувань: наскільки добре щось працює, залежить від того, коли і як це приймали.",
+  "helpedFootnote": "Це те, що ви відзначили після кожного нападу, а не порівняння методів лікування: наскільки добре щось діє, залежить від того, коли і як його застосовували.",
   "@helpedFootnote": {
     "description": "[medical] Note at the end of the What helped card."
   },
@@ -1385,7 +1385,7 @@
       }
     }
   },
-  "helpedShare": "допомогло {percent} ({answered} відповіли)",
+  "helpedShare": "допомогло {percent} (відповідей: {answered})",
   "@helpedShare": {
     "description": "What helped card: the share of answered tries that helped, e.g. 'helped 75% (4 answered)'.",
     "placeholders": {
@@ -1398,7 +1398,7 @@
       }
     }
   },
-  "helpedShareWithUnknown": "допомогло {percent} ({answered} відповіли, {unknown} невідомо)",
+  "helpedShareWithUnknown": "допомогло {percent} (відповідей: {answered}, невідомо: {unknown})",
   "@helpedShareWithUnknown": {
     "description": "What helped card: the share of answered tries that helped, and how many tries had 'Unknown' as the answer.",
     "placeholders": {
@@ -1414,7 +1414,7 @@
       }
     }
   },
-  "helpedMore": "і ще {count} (у експорті).",
+  "helpedMore": "і ще {count} (в експорті).",
   "@helpedMore": {
     "description": "What helped card: more rows than shown; the full list is in the data export.",
     "placeholders": {
@@ -1475,7 +1475,7 @@
   "@analyticsStatPerYear": {
     "description": "Analytics summary: label under the average number of attacks per year."
   },
-  "analyticsHoursShort": "{value} г",
+  "analyticsHoursShort": "{value} год",
   "@analyticsHoursShort": {
     "description": "Analytics summary: a number of hours in a stat tile, very short: '5.5h'.",
     "placeholders": {
@@ -1499,7 +1499,7 @@
   "@analyticsTriggersTitle": {
     "description": "Analytics: title of the card listing how often each trigger was tagged."
   },
-  "analyticsTriggersDescription": "{count, plural, =1{Як часто ви позначали кожен тригер – за 1 напад.} one{Як часто ви позначали кожен тригер – за {count} напади.} few{Як часто ви позначали кожен тригер – за {count} напади.} many{Як часто ви позначали кожен тригер – за {count} нападів.} other{Як часто ви позначали кожен тригер – за {count} нападів.}}",
+  "analyticsTriggersDescription": "{count, plural, =1{Як часто ви позначали кожен тригер – за 1 напад.} one{Як часто ви позначали кожен тригер – за {count} напад.} few{Як часто ви позначали кожен тригер – за {count} напади.} many{Як часто ви позначали кожен тригер – за {count} нападів.} other{Як часто ви позначали кожен тригер – за {count} нападів.}}",
   "@analyticsTriggersDescription": {
     "description": "Analytics: intro of the Most-tagged triggers card.",
     "placeholders": {
@@ -1521,7 +1521,7 @@
   "@analyticsTriggersNote": {
     "description": "Analytics: note under the expanded trigger list when the user has no 'No migraine today' check-ins. 'Log › No migraine today' names the tab and the button; keep it matching their translations."
   },
-  "analyticsTriggersNoteWithCheckins": "Це підрахунок частотності того, що ви відмічали, – не кореляція. «Дні із мігренню проти днів без мігрені» порівнює їх із днями, які ви відмітили як дні без мігрені.",
+  "analyticsTriggersNoteWithCheckins": "Це підрахунок частотності того, що ви відмічали, – не кореляція. «Дні з мігренню проти днів без мігрені» порівнює їх із днями, які ви відмітили як дні без мігрені.",
   "@analyticsTriggersNoteWithCheckins": {
     "description": "Analytics: note under the expanded trigger list once the user has check-ins. \"Migraine days vs clear days\" is the title of another card; keep it matching that translation."
   },
@@ -1529,7 +1529,7 @@
   "@analyticsSymptomsTitle": {
     "description": "Analytics: title of the card listing how often each symptom was ticked."
   },
-  "analyticsSymptomsDescription": "{count, plural, =1{Як часто ви відмічали кожен симптом – за 1 напад.} one{Як часто ви відмічали кожен симптом – за {count} напади.} few{Як часто ви відмічали кожен симптом – за {count} напади.} many{Як часто ви відмічали кожен симптом – за {count} нападів.} other{Як часто ви відмічали кожен симптом – за {count} нападів.}}",
+  "analyticsSymptomsDescription": "{count, plural, =1{Як часто ви відмічали кожен симптом – за 1 напад.} one{Як часто ви відмічали кожен симптом – за {count} напад.} few{Як часто ви відмічали кожен симптом – за {count} напади.} many{Як часто ви відмічали кожен симптом – за {count} нападів.} other{Як часто ви відмічали кожен симптом – за {count} нападів.}}",
   "@analyticsSymptomsDescription": {
     "description": "Analytics: intro of the Most common symptoms card.",
     "placeholders": {
@@ -1568,7 +1568,7 @@
       }
     }
   },
-  "analyticsByYear": "За роком",
+  "analyticsByYear": "За роками",
   "@analyticsByYear": {
     "description": "Analytics: title of a chart of migraines per year."
   },
@@ -1735,7 +1735,7 @@
       }
     }
   },
-  "trackedFactorsTitle": "Дні із мігренню проти днів без мігрені",
+  "trackedFactorsTitle": "Дні з мігренню проти днів без мігрені",
   "@trackedFactorsTitle": {
     "description": "Analytics: title of the card comparing what was recorded on migraine days with days checked in as migraine-free ('clear')."
   },
@@ -1780,19 +1780,19 @@
   "@impactCardTitle": {
     "description": "Analytics: title of the card counting migraine days by how much they affected usual activities."
   },
-  "impactCardIntro": "Дні з мігренню за останні 30 днів за тим, наскільки вони вас зупинили.",
+  "impactCardIntro": "Дні з мігренню за останні 30 днів – за тим, наскільки вони вас обмежили.",
   "@impactCardIntro": {
     "description": "Analytics, Impact on the day: intro."
   },
-  "impactCardUnable": "Не може функціонувати",
+  "impactCardUnable": "Не в змозі функціонувати",
   "@impactCardUnable": {
     "description": "Analytics, Impact on the day: label under the count of days the user couldn't do usual activities."
   },
-  "impactCardReduced": "Знижена функція",
+  "impactCardReduced": "Знижена працездатність",
   "@impactCardReduced": {
     "description": "Analytics, Impact on the day: label under the count of days the user did less, or less well."
   },
-  "impactCardAverage": "У середньому на місяць за останні 3 повні місяці: {unable} – не може функціонувати, {reduced} – знижена функція.",
+  "impactCardAverage": "У середньому на місяць за останні 3 повні місяці: {unable} – не в змозі функціонувати, {reduced} – знижена працездатність.",
   "@impactCardAverage": {
     "description": "Analytics, Impact on the day: monthly averages of 'unable' and 'reduced' days.",
     "placeholders": {
@@ -1831,7 +1831,7 @@
       }
     }
   },
-  "awayNone": "{count, plural, =1{Єдиний запис із місцезнаходженням був у межах {km} км від дому.} one{Усі {count} записи із місцезнаходженням були у межах {km} км від дому.} few{Усі {count} записи із місцезнаходженням були у межах {km} км від дому.} many{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.} other{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.}}",
+  "awayNone": "{count, plural, =1{Єдиний запис із місцезнаходженням був у межах {km} км від дому.} one{Усі {count} запис із місцезнаходженням були у межах {km} км від дому.} few{Усі {count} записи із місцезнаходженням були у межах {km} км від дому.} many{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.} other{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.}}",
   "@awayNone": {
     "description": "Analytics, Away from home: every entry with a location was near home. 'Located' = has a recorded location.",
     "placeholders": {
@@ -1859,7 +1859,7 @@
       }
     }
   },
-  "awayFarthest": "Найдальша: {km} км від дому.",
+  "awayFarthest": "Найдальше: {km} км від дому.",
   "@awayFarthest": {
     "description": "Analytics, Away from home: the greatest distance from home of a logged migraine.",
     "placeholders": {
@@ -1868,7 +1868,7 @@
       }
     }
   },
-  "awayUnlocated": "{count, plural, =1{1 запис не має місцезнаходження й тут не враховується.} one{{count} записи не мають місцезнаходження й тут не враховуються.} few{{count} записи не мають місцезнаходження й тут не враховуються.} many{{count} записів не мають місцезнаходження й тут не враховуються.} other{{count} записів не мають місцезнаходження й тут не враховуються.}}",
+  "awayUnlocated": "{count, plural, =1{1 запис не має місцезнаходження й тут не враховується.} one{{count} запис не має місцезнаходження й тут не враховується.} few{{count} записи не мають місцезнаходження й тут не враховуються.} many{{count} записів не мають місцезнаходження й тут не враховуються.} other{{count} записів не мають місцезнаходження й тут не враховуються.}}",
   "@awayUnlocated": {
     "description": "Analytics, Away from home: entries without a location.",
     "placeholders": {
@@ -1881,7 +1881,7 @@
   "@reportTitle": {
     "description": "Title of the printable PDF report a patient can give their doctor."
   },
-  "reportEntryCount": "{count, plural, =1{1 запис} one{{count} записи} few{{count} записи} many{{count} записів} other{{count} записів}}",
+  "reportEntryCount": "{count, plural, =1{1 запис} one{{count} запис} few{{count} записи} many{{count} записів} other{{count} записів}}",
   "@reportEntryCount": {
     "description": "Report subtitle: how many entries (logged migraine attacks) the report covers.",
     "placeholders": {
@@ -1962,7 +1962,7 @@
       }
     }
   },
-  "reportHoursShort": "{value} г",
+  "reportHoursShort": "{value} год",
   "@reportHoursShort": {
     "description": "A length in hours, very short form: '3.5h'.",
     "placeholders": {
@@ -2007,7 +2007,7 @@
   "@reportChartMonthly": {
     "description": "Report chart title."
   },
-  "reportMonthlyNote": "Дні з мігренню, а не записи; багатоденна мігрень враховує кожен день.",
+  "reportMonthlyNote": "Дні з мігренню, а не записи; у багатоденній мігрені враховується кожен день.",
   "@reportMonthlyNote": {
     "description": "Note under the monthly chart."
   },
@@ -2021,7 +2021,7 @@
       }
     }
   },
-  "reportMonthlyWithoutHeadache": "{count, plural, =1{Включно 1 день лише з нападами без головного болю.} one{Включно {count} дні лише з нападами без головного болю.} few{Включно {count} дні лише з нападами без головного болю.} many{Включно {count} днів лише з нападами без головного болю.} other{Включно {count} днів лише з нападами без головного болю.}}",
+  "reportMonthlyWithoutHeadache": "{count, plural, =1{Включає 1 день лише з нападами без головного болю.} one{Включає {count} день лише з нападами без головного болю.} few{Включає {count} дні лише з нападами без головного болю.} many{Включає {count} днів лише з нападами без головного болю.} other{Включає {count} днів лише з нападами без головного болю.}}",
   "@reportMonthlyWithoutHeadache": {
     "description": "Note under the monthly chart: days whose only attacks had no headache (aura only, vertigo).",
     "placeholders": {
@@ -2044,7 +2044,7 @@
       }
     }
   },
-  "reportChartByYear": "За роком",
+  "reportChartByYear": "За роками",
   "@reportChartByYear": {
     "description": "Report chart title: attacks per year."
   },
@@ -2076,7 +2076,7 @@
   "@reportChartByMoon": {
     "description": "Report chart title."
   },
-  "reportAwayAllHome": "{count, plural, =1{Єдиний запис із місцезнаходженням був у межах {km} км від дому.} one{Усі {count} записи із місцезнаходженням були у межах {km} км від дому.} few{Усі {count} записи із місцезнаходженням були у межах {km} км від дому.} many{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.} other{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.}}",
+  "reportAwayAllHome": "{count, plural, =1{Єдиний запис із місцезнаходженням був у межах {km} км від дому.} one{Усі {count} запис із місцезнаходженням були у межах {km} км від дому.} few{Усі {count} записи із місцезнаходженням були у межах {km} км від дому.} many{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.} other{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.}}",
   "@reportAwayAllHome": {
     "description": "Report: none of the entries with a location was far from home.",
     "placeholders": {
@@ -2143,7 +2143,7 @@
       }
     }
   },
-  "reportDayCount": "{count, plural, =1{1 день} one{{count} дні} few{{count} дні} many{{count} днів} other{{count} днів}}",
+  "reportDayCount": "{count, plural, =1{1 день} one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
   "@reportDayCount": {
     "description": "A number of days, used inside other report sentences.",
     "placeholders": {
@@ -2152,7 +2152,7 @@
       }
     }
   },
-  "reportImpact": "Вплив за останні 30 днів: {unable} – не може функціонувати, {reduced} – знижена функція (вплив записано на {recorded} з {migraineDays} днів із мігренню).",
+  "reportImpact": "Вплив за останні 30 днів: {unable} – не в змозі функціонувати, {reduced} – знижена працездатність (вплив записано на {recorded} з {migraineDays} днів із мігренню).",
   "@reportImpact": {
     "description": "Report: days by impact on daily life. {unable} and {reduced} are '3 days' style counts.",
     "placeholders": {
@@ -2172,7 +2172,7 @@
       }
     }
   },
-  "reportImpactAverage": "У середньому на місяць за останні 3 повні місяці: {unable} – не може функціонувати, {reduced} – знижена функція.",
+  "reportImpactAverage": "У середньому на місяць за останні 3 повні місяці: {unable} – не в змозі функціонувати, {reduced} – знижена працездатність.",
   "@reportImpactAverage": {
     "description": "Report: follows the impact sentence.",
     "placeholders": {
@@ -2186,7 +2186,7 @@
       }
     }
   },
-  "reportWithoutHeadacheSummary": "{events} з {total} записів ({pct}%) було зроблено без головного болю: {aura} – з аурою, {vertigo} – із запамороченням, {other} – інші.",
+  "reportWithoutHeadacheSummary": "{events} з {total} записів ({pct}%) записано без головного болю: {aura} – з аурою, {vertigo} – з вертиго або запамороченням, {other} – інші.",
   "@reportWithoutHeadacheSummary": {
     "description": "[medical] Report: attacks recorded with no headache, by kind.",
     "placeholders": {
@@ -2225,7 +2225,7 @@
   "@reportWithAura": {
     "description": "[medical] Bar label: attacks without headache that had an aura."
   },
-  "reportWithVertigo": "Із запамороченням",
+  "reportWithVertigo": "З вертиго або запамороченням",
   "@reportWithVertigo": {
     "description": "[medical] Bar label: attacks without headache with vertigo or dizziness."
   },
@@ -2233,7 +2233,7 @@
   "@reportOther": {
     "description": "Bar label: attacks without headache of any other kind."
   },
-  "reportMedDaysSummary": "Дні з прийомом препаратів для купірування нападу за останні 30 днів: {days}.",
+  "reportMedDaysSummary": "Дні з прийомом ліків для зняття нападу за останні 30 днів: {days}.",
   "@reportMedDaysSummary": {
     "description": "[medical] Report: days on which an acute (as-needed) medication was taken.",
     "placeholders": {
@@ -2243,7 +2243,7 @@
       }
     }
   },
-  "reportMedDaysSummaryByClass": "Дні з прийомом препаратів для купірування нападу за останні 30 днів: {days} ({breakdown}).",
+  "reportMedDaysSummaryByClass": "Дні з прийомом ліків для зняття нападу за останні 30 днів: {days} ({breakdown}).",
   "@reportMedDaysSummaryByClass": {
     "description": "[medical] Report: as above, with days per medication class.",
     "placeholders": {
@@ -2407,7 +2407,7 @@
   "@reportNo": {
     "description": "Report entries table, Aura column. Short."
   },
-  "reportReliefLine": "Полегшення: {relief}",
+  "reportReliefLine": "Засоби полегшення: {relief}",
   "@reportReliefLine": {
     "description": "Report entries table, Meds column: the non-drug relief tried, on its own line.",
     "placeholders": {
@@ -2441,7 +2441,7 @@
       }
     }
   },
-  "reportMethods": "Описові графіки – це прості підрахунки записів: високий стовпчик означає лише те, що там було записано більше нападів. Імовірні чинники використовують одиницю «день з мігренню», і кожен день між першим та останнім нападом є базовим. Для кожної групи будується таблиця 2x2 і обчислюється співвідношення шансів з поправкою Холдена-Енскомба (0.5 додається до кожної клітинки). Чинник позначається рядком у заголовку, лише якщо його група охоплює щонайменше 3 дні з мігренню та його співвідношення шансів перевищує 1. Фаза Місяця та світловий день обчислюються астрономічно за місцем проживання; пора року – з поправкою на півкулю.",
+  "reportMethods": "Описові графіки – це прості підрахунки записів: високий стовпчик означає лише те, що там було записано більше нападів мігрені. Для імовірних чинників одиницею є день із мігренню, і кожен день між першою та останньою мігренню є базовим днем. Для кожної групи будується таблиця 2x2 і обчислюється співвідношення шансів із поправкою Холдейна–Енскомба (до кожної клітинки додається 0.5). Чинник позначається як виділений рядок, лише якщо його група охоплює щонайменше 3 дні з мігренню, а його співвідношення шансів перевищує 1. Фаза Місяця та світловий день обчислюються астрономічно за місцем проживання; пора року – з поправкою на півкулю.",
   "@reportMethods": {
     "description": "Report 'Methods' section. Statistics terms: 2x2 table, Haldane-Anscombe corrected odds ratio, baseline day."
   },
@@ -2457,7 +2457,7 @@
   "@reportColumnHelped": {
     "description": "Report table column: times it helped."
   },
-  "reportColumnDidnt": "Не дп",
+  "reportColumnDidnt": "Ні",
   "@reportColumnDidnt": {
     "description": "Report table column: times it didn't help. Short."
   },
@@ -2465,7 +2465,7 @@
   "@reportColumnUnknown": {
     "description": "Report table column: times the outcome wasn't recorded."
   },
-  "reportColumnHelpedPct": "% допомоги",
+  "reportColumnHelpedPct": "Допомогло, %",
   "@reportColumnHelpedPct": {
     "description": "Report table column: share of recorded outcomes where it helped."
   },
@@ -2487,7 +2487,7 @@
   "@reportHeadingWithoutHeadache": {
     "description": "[medical] Report section heading: migraine attacks with no headache (aura only, vertigo, other)."
   },
-  "reportWithoutHeadacheNote": "Записи, позначені як такі, без головного болю: лише аура, запаморочення або інші симптоми без болю. Вони враховуються як дні з мігренню вище. Для них не оцінюється інтенсивність, тому середня інтенсивність охоплює лише напади з головним більом. Якщо записано і аурю, і запаморочення, запис вважається «з аурою».",
+  "reportWithoutHeadacheNote": "Записи, позначені як напади без головного болю: лише аура, вертиго або інші симптоми без болю. Вище вони враховуються як дні з мігренню. Інтенсивність для них не оцінюється, тому середня інтенсивність охоплює лише напади з головним болем. Якщо записано і ауру, і вертиго, запис зараховується до «з аурою».",
   "@reportWithoutHeadacheNote": {
     "description": "[medical] Report note under 'Attacks without headache'."
   },
@@ -2507,7 +2507,7 @@
   "@reportHeadingTriggers": {
     "description": "Report section heading: triggers recorded most often."
   },
-  "reportTriggersNote": "Самостійно повідомлені та фіксуються лише в дні з мігренню – немає порівняння з днями, коли ви почувалися добре, тому це підрахунки, а не кореляції.",
+  "reportTriggersNote": "Зазначені вами самостійно й фіксуються лише в дні з мігренню – порівняння з днями, коли ви почувалися добре, немає, тому це підрахунки, а не кореляції.",
   "@reportTriggersNote": {
     "description": "Report note under 'Most-tagged triggers'."
   },
@@ -2519,11 +2519,11 @@
   "@reportSymptomsNote": {
     "description": "Report note under 'Symptoms'."
   },
-  "reportHeadingMedDays": "Дні прийому препаратів для купірування нападу",
+  "reportHeadingMedDays": "Дні прийому ліків для зняття нападу",
   "@reportHeadingMedDays": {
     "description": "[medical] Report section heading: days with as-needed (acute) medication."
   },
-  "reportMedDaysNote": "Окремі дні на місяць із щонайменше однією дозою; день із двома класами враховується один раз у колонці «Будь-які». Довідкові рівні (ICHD-3 8.2): 10 днів на місяць для триптанів, ерготів, опіоїдів та комбінованих знеболювальних; 15 – для простих знеболювальних; 10 – усього для суміші цих. Гепанти, дитани та протиблювотні препарати враховуються, але не перевіряються. * місяць ще триває.",
+  "reportMedDaysNote": "Окремі дні за місяць із щонайменше однією дозою; день із двома класами враховується один раз у колонці «Будь-які». Довідкові рівні (ICHD-3 8.2): 10 днів на місяць для триптанів, ерготамінів, опіоїдів і комбінованих знеболювальних засобів; 15 – для простих знеболювальних засобів; 10 загалом – для комбінації цих класів. Гепанти, дитани та протинудотні засоби враховуються, але не перевіряються. * місяць ще триває.",
   "@reportMedDaysNote": {
     "description": "[medical] Report note under the medication-days table. \"Any\" is the column header reportColumnAny. ICHD-3 8.2 is the headache classification's section on medication overuse. Needs a second reviewer."
   },
@@ -2539,7 +2539,7 @@
   "@reportColumnMedication": {
     "description": "Report table column header."
   },
-  "reportMedicationsNote": "«% допомоги» не враховує невідомі відповіді. Особисті спостереження, а не клінічне дослідження.",
+  "reportMedicationsNote": "«Допомогло, %» не враховує невідомі відповіді. Особисті спостереження, а не клінічне дослідження.",
   "@reportMedicationsNote": {
     "description": "Report note under 'Medications'. \"Helped %\" is the column reportColumnHelpedPct."
   },
@@ -2547,11 +2547,11 @@
   "@reportHeadingRelief": {
     "description": "Report section heading: non-drug relief (dark room, cold pack…)."
   },
-  "reportColumnRelief": "Полегшення",
+  "reportColumnRelief": "Засіб полегшення",
   "@reportColumnRelief": {
     "description": "Report table column header: a non-drug relief method."
   },
-  "reportReliefNote": "Немедикаментозні засоби полегшення, записані у записах. «% допомоги» не враховує невідомі відповіді.",
+  "reportReliefNote": "Немедикаментозні засоби полегшення, зазначені в записах. «Допомогло, %» не враховує невідомі відповіді.",
   "@reportReliefNote": {
     "description": "Report note under 'Relief tried'."
   },
@@ -2559,7 +2559,7 @@
   "@reportHeadingFactors": {
     "description": "Report section heading: factors more common on migraine days."
   },
-  "reportFactorsReadFirst": "Прочитайте це перш за все. Це асоціації у межах журналу однієї людини, обчислені за днями з мігренню. Асоціація – це не причинно-наслідковий зв'язок; малі вибірки шумні, а оскільки перевіряється багато чинників одночасно, деякі виглядатимуть підвищеними випадково. Сприймайте їх як питання для обговорення, а не як результати.",
+  "reportFactorsReadFirst": "Спочатку прочитайте це. Це асоціації в межах записів однієї людини, обчислені за днями з мігренню. Асоціація – це не причинно-наслідковий зв'язок; результати для малих вибірок мають високу похибку, а оскільки одночасно перевіряється багато чинників, деякі здаватимуться підвищеними випадково. Сприймайте їх як питання для обговорення, а не як висновки.",
   "@reportFactorsReadFirst": {
     "description": "[medical] Report box at the top of 'Suspected factors'."
   },
@@ -2688,7 +2688,7 @@
   "@notifReminderTitle": {
     "description": "Title of the daily reminder notification: the app's name."
   },
-  "notifReminderBody": "Як пройшов сьогодні день?",
+  "notifReminderBody": "Як минув сьогоднішній день?",
   "@notifReminderBody": {
     "description": "Text of the daily reminder notification. Kept generic on purpose: it may be seen by others."
   },
@@ -2833,7 +2833,7 @@
   "@entryEndBeforeStart": {
     "description": "Error when saving an entry whose end is before its start."
   },
-  "entryCheckinsRemoved": "{count, plural, =1{Видалено відмітку «Без мігрені» за той день.} one{Видалено {count} відмітки «Без мігрені» за ті дні.} few{Видалено {count} відмітки «Без мігрені» за ті дні.} many{Видалено {count} відміток «Без мігрені» за ті дні.} other{Видалено {count} відміток «Без мігрені» за ті дні.}}",
+  "entryCheckinsRemoved": "{count, plural, =1{Видалено відмітку «Без мігрені» за той день.} one{Видалено {count} відмітку «Без мігрені» за ті дні.} few{Видалено {count} відмітки «Без мігрені» за ті дні.} many{Видалено {count} відміток «Без мігрені» за ті дні.} other{Видалено {count} відміток «Без мігрені» за ті дні.}}",
   "@entryCheckinsRemoved": {
     "description": "Snack bar after saving an entry: check-ins (days logged as migraine-free) on the days the entry covers were removed, since an entry wins. 'No migraine' is the check-in's name.",
     "placeholders": {
@@ -2870,7 +2870,7 @@
   "@entryTitleEdit": {
     "description": "Screen title when viewing or editing an existing migraine entry."
   },
-  "entryDiscard": "Відхилити",
+  "entryDiscard": "Не зберігати",
   "@entryDiscard": {
     "description": "Tooltip: leave a new entry without saving it."
   },
@@ -2890,7 +2890,7 @@
   "@entryOngoingHint": {
     "description": "Shown under 'Ended' while the migraine has no end yet. Lowercase in English."
   },
-  "entryClearEnd": "Очистити (позначити як триває)",
+  "entryClearEnd": "Очистити (позначити, що триває)",
   "@entryClearEnd": {
     "description": "Tooltip: remove the end time, so the migraine is still going on."
   },
@@ -2902,7 +2902,7 @@
   "@entryHeadacheQuestion": {
     "description": "Question above Yes / No / Not sure: did this attack have a headache? (Some migraine attacks have none.)"
   },
-  "entryHeadacheNotSure": "Не впевнений",
+  "entryHeadacheNotSure": "Не впевнений(-а)",
   "@entryHeadacheNotSure": {
     "description": "Answer to 'Headache?': the user isn't sure."
   },
@@ -3014,7 +3014,7 @@
   "@entryRemoveRelief": {
     "description": "Tooltip: take this relief method off the entry."
   },
-  "entryEnrichmentPending": "Збагачення очікує",
+  "entryEnrichmentPending": "Очікується збагачення",
   "@entryEnrichmentPending": {
     "description": "Card title: weather and astronomy for the entry haven't been added yet."
   },
@@ -3144,7 +3144,7 @@
   "@quickLogNotificationsOff": {
     "description": "Snack bar: the notification can't be shown because the phone blocks Megrim's notifications."
   },
-  "quickLogDiscardTitle": "Відхилити цей напад мігрені?",
+  "quickLogDiscardTitle": "Видалити цей напад мігрені?",
   "@quickLogDiscardTitle": {
     "description": "Confirmation title before deleting the migraine that is in progress."
   },
@@ -3152,15 +3152,15 @@
   "@quickLogDiscardBody": {
     "description": "Confirmation body before deleting the migraine that is in progress."
   },
-  "quickLogKeep": "Зберегти",
+  "quickLogKeep": "Залишити",
   "@quickLogKeep": {
     "description": "Dialog button: don't discard, keep the migraine."
   },
-  "quickLogDiscard": "Відхилити",
+  "quickLogDiscard": "Видалити",
   "@quickLogDiscard": {
     "description": "Button: delete the migraine in progress (started by mistake)."
   },
-  "quickLogDiscarded": "Мігрень відхилено",
+  "quickLogDiscarded": "Напад мігрені видалено",
   "@quickLogDiscarded": {
     "description": "Snack bar after the migraine in progress was discarded (with Undo)."
   },
@@ -3246,7 +3246,7 @@
   "@historyViewCalendar": {
     "description": "Toggle between the list and calendar views: the calendar."
   },
-  "historyEmpty": "Мігрень ще не записано.",
+  "historyEmpty": "Ще не записано жодної мігрені.",
   "@historyEmpty": {
     "description": "Shown in the list view when nothing has been logged."
   },
@@ -3259,7 +3259,7 @@
       }
     }
   },
-  "historySpanDays": "{count, plural, =1{1 день} one{{count} дні} few{{count} дні} many{{count} днів} other{{count} днів}}",
+  "historySpanDays": "{count, plural, =1{1 день} one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
   "@historySpanDays": {
     "description": "How many calendar days a migraine covered, in a list row (only shown for 2 or more).",
     "placeholders": {
@@ -3272,7 +3272,7 @@
   "@historyOngoing": {
     "description": "A migraine with no end time yet, in a list row. Lowercase in English."
   },
-  "historyEntriesOn": "{count, plural, =1{1 запис за {date}} one{{count} записи за {date}} few{{count} записи за {date}} many{{count} записів за {date}} other{{count} записів за {date}}}",
+  "historyEntriesOn": "{count, plural, =1{1 запис за {date}} one{{count} запис за {date}} few{{count} записи за {date}} many{{count} записів за {date}} other{{count} записів за {date}}}",
   "@historyEntriesOn": {
     "description": "Heading of the sheet listing a day's entries when it has several.",
     "placeholders": {
@@ -3309,7 +3309,7 @@
   "@historyMarkedClear": {
     "description": "Snack bar after a calendar day was checked in as migraine-free."
   },
-  "historyCalendarEmpty": "Мігрень ще не записано – торкніться дати нижче, щоб додати.",
+  "historyCalendarEmpty": "Ще не записано жодної мігрені – торкніться дати нижче, щоб додати.",
   "@historyCalendarEmpty": {
     "description": "Shown above the calendar when nothing has been logged."
   },
@@ -3325,15 +3325,15 @@
   "@medsRename": {
     "description": "Dialog title and tooltip: rename a medication or a choice in a list."
   },
-  "medsAcuteTitle": "Приймається для нападу",
+  "medsAcuteTitle": "Для зняття нападу",
   "@medsAcuteTitle": {
     "description": "Section heading: acute medications, taken to treat a migraine attack."
   },
-  "medsAcuteHint": "Визначається з ваших записів. Клас враховується в підрахунку днів прийому на Аналітиці.",
+  "medsAcuteHint": "Формується з ваших записів. За класом підраховуються дні прийому ліків в Аналітиці.",
   "@medsAcuteHint": {
     "description": "[medical] Under 'Taken for an attack': the list is built from what was typed in entries; the class (triptan, etc.) is used to count medication days."
   },
-  "medsPreventiveTitle": "Профілактичний препарат",
+  "medsPreventiveTitle": "Профілактичні",
   "@medsPreventiveTitle": {
     "description": "[medical] Section heading: preventive medications, taken daily to reduce attacks."
   },
@@ -3357,7 +3357,7 @@
   "@medsStarted": {
     "description": "The day a preventive medication was started."
   },
-  "medsStillTaking": "Ще приймаєте",
+  "medsStillTaking": "Досі приймаю",
   "@medsStillTaking": {
     "description": "Switch: the preventive medication hasn't been stopped."
   },
@@ -3417,7 +3417,7 @@
       }
     }
   },
-  "medClassPickerTitle": "До якого виду належить препарат {name}?",
+  "medClassPickerTitle": "До якого класу належить препарат {name}?",
   "@medClassPickerTitle": {
     "description": "Title of the medication class picker; {name} is the medication's name as the user typed it.",
     "placeholders": {
@@ -3435,7 +3435,7 @@
   "@locationSearchLabel": {
     "description": "Label of the place search field. 'GPS' means coordinates typed in; 'Plus Code' is Google's open location code format (keep the name)."
   },
-  "locationSearchHelper": "наприклад, Boulder · 40.01, -105.27 · 849VCWC8+R9",
+  "locationSearchHelper": "наприклад, Київ · 40.01, -105.27 · 849VCWC8+R9",
   "@locationSearchHelper": {
     "description": "Examples under the place search field: a city, coordinates, a Plus Code. Use a city name familiar in your language; keep the coordinates and code as they are."
   },
