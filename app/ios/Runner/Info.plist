@@ -9,6 +9,8 @@
 	<key>CFBundleLocalizations</key>
 	<array>
 		<string>en</string>
+		<string>cs</string>
+		<string>pl</string>
 	</array>
 	<key>CFBundleDisplayName</key>
 	<string>Megrim</string>

@@ -12,4 +12,6 @@ import 'package:flutter/widgets.dart' show Locale;
 /// (res/xml/locales_config.xml) and iOS's CFBundleLocalizations match.
 const List<Locale> kShippedLocales = [
   Locale('en'),
+  Locale('cs'),
+  Locale('pl'),
 ];
