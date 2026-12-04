@@ -8,6 +8,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:megrim/database/database.dart';
 import 'package:megrim/l10n/l10n.dart';
+import 'package:megrim/l10n/shipped_locales.dart';
 import 'package:megrim/repositories/megrim_repository.dart';
 import 'package:megrim/services/report_pdf.dart';
 import 'package:pdf/pdf.dart' show TtfParser;
@@ -73,6 +74,8 @@ const _configs = [
   _Config('en-US', [Locale('en', 'US')]),
   _Config('en-GB', [Locale('en', 'GB')], full: false),
   _Config('de-DE', [Locale('de', 'DE')], full: false),
+  _Config('cs-CZ', [Locale('cs', 'CZ')]),
+  _Config('pl-PL', [Locale('pl', 'PL')]),
   _Config('pseudo', [_pseudo]),
   _Config('large-text', [Locale('en', 'US')], textScale: 1.5),
   _Config('narrow', [Locale('en', 'US')], size: Size(320, 640)),
@@ -133,7 +136,7 @@ class _Review {
   Future<void> _pumpApp(MegrimRepository repo) async {
     await tester.pumpWidget(RepaintBoundary(
       key: const Key('review'),
-      child: demoApp(repo, supportedLocales: const [Locale('en'), _pseudo]),
+      child: demoApp(repo, supportedLocales: const [...kShippedLocales, _pseudo]),
     ));
     await settle(tester);
   }
@@ -237,7 +240,7 @@ class _Review {
   }
 
   Future<void> _back() async {
-    await tester.pageBack();
+    await pageBackLocalized(tester);
     await settle(tester);
   }
 
@@ -352,7 +355,7 @@ class _Review {
   /// The PDF report, as Settings › Export report builds it.
   Future<void> _report(MegrimRepository repo) => _try('report', () async {
         final l10n = lookupAppLocalizations(basicLocaleListResolution(
-            c.locales, const [Locale('en'), _pseudo]));
+            c.locales, const [...kShippedLocales, _pseudo]));
         final bytes = await tester.runAsync(() async {
           final regular = await rootBundle.load('assets/fonts/NotoSans-Regular.ttf');
           final bold = await rootBundle.load('assets/fonts/NotoSans-Bold.ttf');

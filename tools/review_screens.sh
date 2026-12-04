@@ -2,7 +2,7 @@
 # Render the app's screens for a visual review (app/review_test/review_screens_test.dart).
 #
 #   tools/review_screens.sh                 every configuration
-#   tools/review_screens.sh en-US,pseudo    only these (en-US en-GB de-DE pseudo large-text narrow)
+#   tools/review_screens.sh en-US,pseudo    only these (en-US en-GB de-DE cs-CZ pl-PL pseudo large-text narrow)
 #
 # Writes app/build/review/<config>/: one PNG per screen, report.pdf, and problems.txt (layout
 # overflows and steps that failed). Then app/build/review/sheets/<config>-NN.png: the screens four

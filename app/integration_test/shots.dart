@@ -308,7 +308,7 @@ Future<void> runShots(
   // Start at the triggers so triggers, sleep and medications are all in frame.
   await _bringToTop(tester, find.text(l.entryTriggers));
   await capture(kShotNames[6]);
-  await tester.pageBack();
+  await pageBackLocalized(tester);
   await settle(tester);
 
   // 08 — Settings › Privacy (app lock).
@@ -327,4 +327,10 @@ Future<void> runShots(
 
   setBrightness(null);
   await settle(tester);
+}
+
+/// [WidgetTester.pageBack] looks for the English "Back" tooltip; this one works in any language.
+Future<void> pageBackLocalized(WidgetTester tester) async {
+  final context = tester.element(find.byType(Scaffold).last);
+  await tester.tap(find.byTooltip(MaterialLocalizations.of(context).backButtonTooltip));
 }
