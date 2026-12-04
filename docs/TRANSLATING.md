@@ -20,8 +20,15 @@ Flutter.
 ## The bar for a language to ship
 
 - Every message marked **[medical]** or **[legal]**, and everything in the PDF report and the
-  notifications, is translated **and approved by a second person**.
+  notifications, is translated.
 - At least 90% of all other messages are translated.
+- It has passed the **maintainer's review**: before a language is switched on, every message is
+  checked against the English text and the glossary with automated tools, every screen and the
+  PDF report are looked at in that language, and corrections are made in Weblate, where you can
+  see them and change them back if one is wrong.
+
+A second translator is no longer required (changed 2026-12-04: for most languages there isn't
+one). Corrections stay welcome after a language ships, in Weblate or as a GitHub issue.
 
 Missing messages show in English until someone translates them. New features add new messages
 over time; the release checklist gives translators a few days before each release to catch up.
@@ -30,8 +37,8 @@ over time; the release checklist gives translators a few days before each releas
 
 - **[medical] and [legal] messages** are where a loose translation can do real harm: symptom
   names, medication classes, the medication-overuse notice, and the "personal diary, not a
-  medical device" disclaimer. Translate them carefully and literally, and leave them for a second
-  person to approve. If you're unsure of the medical term, leave a comment instead of guessing.
+  medical device" disclaimer. Translate them carefully and literally. If you're unsure of the medical term, leave a comment
+  instead of guessing.
 - **Use the glossary** (shown beside each message) for terms that must stay consistent: migraine,
   aura, attack, preventive, relief, check-in, migraine day, clear day.
 - **Machine translation** suggestions are available in Weblate. Treat them as a starting point:

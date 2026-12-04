@@ -12,7 +12,8 @@
 
 The bar (D5): every message marked [medical] or [legal] in its description, and every report and
 notification message (keys starting with "report" or "notif"), is translated; and at least 90% of
-all messages are. Whether Weblate reviewers approved them is checked in Weblate, not here.
+all messages are. The machine review a language also needs (docs/TRANSLATIONS.md, D8) is not
+checked here.
 """
 import json
 import re

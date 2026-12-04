@@ -44,9 +44,10 @@ is no longer "1 migraines". Store screenshots need retaking at the release.
   font and the report's font fallback once there is a Chinese translation, not in 1.0.9, so the app
   doesn't grow by 10–18 MB for a language that isn't offered yet.
 - **iOS `InfoPlist.strings`** (the purpose strings and the shortcut title in other languages)
-  needs the Xcode project on the Mac; only matters once a second language ships.
-- **Sleep hours in the edit field** show as stored ("5.2"), not in the locale's form ("5,2");
-  either is accepted when saving. Format it when a comma-decimal language ships.
+  needs the Xcode project on the Mac. Czech and Polish ship without it: the Face ID prompt's
+  reason and the shortcut title stay English on iOS until it's done.
+- ~~Sleep hours in the edit field~~: done with Czech and Polish (`Formats.decimalInput`): the
+  field shows "5,2" where the language writes a comma; either form is accepted when saving.
 - **Place names** from the geocoder are requested in English (`language: 'en'`); changing that
   changes a network request, so it's left for a language that needs it.
 
@@ -276,8 +277,10 @@ Weblate's public API: `https://hosted.weblate.org/api/components/megrim/app/`).
 4. **[done] Cleanup add-on.** App › Manage › Add-ons › **Cleanup translation files**. Removes a message
    from every language when it's removed from English; without it CI rejects Weblate's PRs (no
    keys the English file lacks).
-5. **[done] Reviews.** Project › Manage › Settings › Workflow: **Enable reviews** on (`[medical]` and
-   `[legal]` messages need a second person, D4/D5); source reviews off. Translation quality
+5. **[done] Reviews: off since 2026-12-04** (D8). Project › Manage › Settings › Workflow: **Enable
+   reviews** was on until then (`[medical]` and `[legal]` messages needed a second person); no
+   reviewer came forward in three weeks, and the empty "Approved" column made finished languages
+   look untouched. Source reviews off. Translation quality
    filter: **Skip translations marked as needing editing** (not "approved only", which would hold
    back everything until a language has a reviewer). Then App › Manage › Settings › Translation
    › **Enforced checks**: the placeholder and ICU MessageFormat checks, so a translation that
@@ -426,3 +429,4 @@ translation"), and links to `TRANSLATING.md`.
 | **D5** | The bar for shipping a language | **100% of the report, notifications and `[medical]`/`[legal]` strings reviewed, and at least 90% of everything else** |
 | **D6** | Which release | **Phases 1 and 2 ship in `v1.0.9`** (still English only). Each language then ships in a later release once it meets D5. Phase 1 starts before #30/#31 |
 | **D7** | English dates | **Follow the phone's locale** (US: "Mon, Nov 9, 2026"). Store screenshots change slightly |
+| **D8** | The bar, revised (Steve, 2026-12-04) | **Replaces the "reviewed by a second person" part of D4 and D5.** A language ships when it is translated to the D5 shares and has passed a machine review: every message checked against the English and the glossary, fixes applied in Weblate, and every screen and the PDF rendered in that language (`tools/review_screens.sh`). Weblate's review workflow is off. First run 2026-12-04: 386 fixes across cs, pl, fr, de, uk, zh (PR #43). **Czech and Polish ship first**; fr, de and uk had medical and legal errors that are now fixed and wait for the next wave; zh waits on its drug names being checked against a source, and on the PDF font (D3) |
