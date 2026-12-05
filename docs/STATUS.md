@@ -7,14 +7,17 @@ A resume-here snapshot: what is shipped, what is in flight, and what the open th
 
 ## Next steps (as of 2026-11-12)
 
-**In flight (2026-12-04), both awaiting Steve's test, on one branch:** `feat/pdf-calendar`, which
-sits on top of `feat/ship-pl-cs`.
-- **Czech and Polish switched on** (`feat/ship-pl-cs`): the first two languages, after the
-  machine review of 2026-12-04 (386 fixes across six languages, PR #43) and the revised bar
-  (TRANSLATIONS.md D8). Weblate's review workflow is off. French, German and Ukrainian are fixed
-  and wait for the next wave; Chinese waits on its drug names and the PDF font.
-- **#32, the calendar page in the PDF** (`feat/pdf-calendar`): built, see BACKLOG #32 "As built".
-- Test scripts: `.claude/test-ship-pl-cs.md` and `.claude/test-pdf-calendar.md`.
+**Merged to main 2026-12-05, waiting for the next release (1.0.10):**
+- **Czech and Polish switched on**: the first two languages, after the machine review of
+  2026-12-04 (386 fixes across six languages, PR #43) and the revised bar (TRANSLATIONS.md D8).
+  Weblate's review workflow is off. French, German and Ukrainian are fixed and wait for the next
+  wave; Chinese waits on its drug names and the PDF font.
+- **#32, the calendar page in the PDF**: built, see BACKLOG #32 "As built".
+- Steve tested both on the Android emulator (2026-12-05). Not tested: a real phone and iOS
+  (his call). Open: the Polish daily-reminder retest (`.claude/test-ship-pl-cs.md` A6b, optional;
+  the first try waited 3 minutes for an inexact alarm).
+- The five new calendar messages need translating in Weblate for fr, de, uk and zh.
+- Promised on issue #22: say there when a build with Czech is available.
 
 **1.0.9 is released** (see the section below). F-Droid picks it up by itself, usually about a
 week after the tag (2026-11-10): check f-droid.org shows 1.0.9 (versionCodes 141–143).
