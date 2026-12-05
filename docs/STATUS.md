@@ -546,9 +546,11 @@ please keep that precision if editing the privacy copy.
   2. Retake the store screenshots if `tools/screenshots.py --stale` says so, and commit the Android
      set before the tag (F-Droid reads the tagged commit).
   3. Release commit: `pubspec.yaml` version and build, `kAppVersion` in `app/lib/legal.dart`,
-     `tools/sync_changelogs.py`, the README's "Latest release" line (missed for 1.0.9 and 1.0.10),
-     and "ships in" → "shipped in" across README, STATUS, SPEC and
-     BACKLOG. Build a release APK locally and check its version and permissions.
+     `tools/sync_changelogs.py`, and "ships in" → "shipped in" across README, STATUS, SPEC and
+     BACKLOG. **Re-read the whole README** against what the app does now (the "Latest release"
+     line was left at v1.0.8 through 1.0.9 and 1.0.10; also Features, languages, store status,
+     links) and fix what is stale. Build a release APK locally and check its version and
+     permissions.
   4. Steve tags `v<version>`; `release.yml` publishes the APK and AAB. Check the published APK
      (version, signer `c316cce2…`, permissions).
   5. **The GitHub release description** is posted by `release.yml` from
@@ -559,3 +561,6 @@ please keep that precision if editing the privacy copy.
   6. iOS: `flutter build ipa --build-number=<last + 1>`, upload via the Xcode Organizer, What's
      New (the notes minus Android-only lines), screenshots, review notes, submit.
   7. Update this file once each store has it; F-Droid takes about a week after the tag.
+  8. **Clean up the branches** once the release is published and checked: delete every branch
+     that holds nothing `main` lacks, on GitHub and on the VM, and give Steve the steps to prune
+     his Mac. (Steps 3 and 8 are also printed by the release hooks, from `.claude/reminders/`.)
