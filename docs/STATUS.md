@@ -1,6 +1,6 @@
 # Megrim — where things stand
 
-_Last updated: 2026-12-05: **v1.0.10 release commit made** (Czech and Polish, the PDF calendar page #32); tag and iOS build 16 are Steve's next steps. v1.0.9 is out everywhere. #28 moved to a later release. C2 (widget, iOS Live Activity) is deferred to 1.1.0._
+_Last updated: 2026-12-05: **v1.0.10 tagged and on GitHub** (Czech and Polish, the PDF calendar page #32; APK verified: 1.0.10 (15), signer `c316cce2…`, permissions unchanged). iOS build 16 is Steve's next step; F-Droid follows by itself (versionCodes 151–153). v1.0.9 is out everywhere. #28 moved to a later release. C2 (widget, iOS Live Activity) is deferred to 1.1.0._
 
 A resume-here snapshot: what is shipped, what is in flight, and what the open threads are.
 `docs/SPEC.md` §12 remains the detailed running history; this file is the short version.
