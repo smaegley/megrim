@@ -82,8 +82,9 @@ come before them.
 
 **Reports, export and backup**
 
-- **Export report (PDF)**: a printable summary for a clinician, built on the device, now with
-  medication days, preventives, symptoms, impact and the clear-day comparison.
+- **Export report (PDF)**: a printable summary for a clinician, built on the device, with
+  medication days, preventives, symptoms, impact, the clear-day comparison and a **calendar page**
+  of the last 12 months shaded by severity (readable in black and white).
 - Export to JSON (a full backup, including the computed analytics) or CSV; import JSON (merge or replace). Your phone's own backup (Google on Android, iCloud or a computer on iPhone) includes the diary too.
 - An optional **backup reminder** that shows when you last exported and can warn you after an
   interval you choose.
@@ -119,6 +120,13 @@ planned and proposed work is in [`docs/BACKLOG.md`](docs/BACKLOG.md).
 Newest first. Full notes for each release are on the
 [Releases page](https://github.com/smaegley/megrim/releases).
 
+- **`v1.0.10`** (in preparation):
+  - **Czech and Polish:** the app, its notifications and the PDF report follow your phone's
+    language, thanks to volunteer translators on
+    [Hosted Weblate](https://hosted.weblate.org/projects/megrim/).
+  - **A calendar page in the PDF report:** the last 12 months, each day shaded by its most severe
+    migraine, readable in black and white (issue #23).
+  - Sleep hours are shown with your region's decimal separator when editing.
 - **`v1.0.9`** (2026-11-10):
   - **Dates and times follow your phone's region** and its 12/24-hour setting, in the app and the
     PDF report; the History calendar starts on Monday where that's the custom.
@@ -285,8 +293,9 @@ This is a hobby project with no SLA; see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 Megrim is translated by volunteers on [Hosted Weblate](https://hosted.weblate.org/projects/megrim/),
 in the browser, with no Git or Flutter needed. Start with the
-[translator guide](docs/TRANSLATING.md). A language ships in the app once it is complete and
-reviewed; until then the app stays in English.
+[translator guide](docs/TRANSLATING.md). The app is in **English, Czech and
+Polish**; another language is added once it is complete and has been checked against the English
+text and on every screen.
 
 ## License
 

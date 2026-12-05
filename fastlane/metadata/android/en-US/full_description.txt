@@ -10,9 +10,10 @@ What's inside:
 * Fast logging — one tap starts a migraine, or long-press the app icon and choose "Log migraine". Record symptoms, how much it affected your day, attacks without headache, medications and non-drug relief.
 * Medications — classes for acute medications with a monthly medication-days count and a medication-overuse notice, preventives with start and stop dates, and what helped.
 * Optional reminders — a daily reminder to log, and a "Migraine in progress" notification with an End button. Off until you turn them on (the notification permission is asked for only then), and never shown on a secure lock screen.
-* Your data stays yours — on-device storage only, with full export and import (JSON and CSV), a printable PDF report for your doctor, and an optional backup reminder.
+* Your data stays yours — on-device storage only, with full export and import (JSON and CSV), a printable PDF report for your doctor (with a 12-month calendar page), and an optional backup reminder.
 * Optional app lock — open Megrim with your phone's own fingerprint, face or PIN, and hide it in the recent-apps switcher.
 * No accounts, no servers, no telemetry — by default the app makes no automatic network requests (the only exception is the place-name search you type when setting your home location). Weather enrichment is opt-in; when enabled, the only network request is to Open-Meteo.com, to fetch weather for the approximate (~1 km rounded) location and date of the entries you create.
+* In English, Czech and Polish, translated by volunteers; more languages are on the way.
 * Free and open source (GPL-3.0-or-later).
 
 Megrim is a personal diary and is NOT a medical device. It does not diagnose, treat, cure, or prevent any condition. "Suspected factors" are statistical associations in your own log — association is not causation. Always consult a qualified healthcare professional.

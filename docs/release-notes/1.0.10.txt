@@ -1,0 +1,4 @@
+• Megrim in Czech and Polish: the app, its notifications and the PDF report follow your phone's language. Thank you to the volunteer translators.
+• The PDF report gains a calendar page: the last 12 months, each day shaded by its most severe migraine, readable in black and white.
+• Fixed: sleep hours are shown with your region's decimal separator.
+• No new permissions, no database change.
