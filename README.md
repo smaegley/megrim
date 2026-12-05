@@ -27,6 +27,26 @@ come before them.
 
 > *"Megrim"* is an archaic English word literally meaning *migraine*.
 
+## Why I built Megrim
+
+I get migraines. For a long time I tracked them by hand in a spreadsheet: the date, how bad it
+was, what I took, what I thought had set it off.
+
+When I went looking for a phone app to replace the spreadsheet, none of them fit. Most wanted a
+subscription, showed ads, or kept useful features behind extra fees. None of the ones I tried
+were open source, and with some I could not tell what happened to my data once I typed it in. A
+migraine diary is a health record, and I wanted to know exactly where mine was. Several also
+looked dated and were not pleasant to use, which matters for something you open when you already
+feel awful.
+
+So I wrote the app I wanted. The first version was private, just for me. Megrim is a ground-up
+rebuild of it, made to be shared: no account, no server, no ads, no subscription. Your diary is
+stored only on your phone, and the code is open so anyone can check that for themselves.
+
+It is free, and it will stay free. If you live with migraines too, I hope it helps.
+
+— Steve
+
 ## Features
 
 **Logging**
