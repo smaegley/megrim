@@ -100,8 +100,8 @@ come before them.
 
 ## Status
 
-**Latest release: [`v1.0.8`](https://github.com/smaegley/megrim/releases/tag/v1.0.8)**
-(2026-10-30). App id `org.maegley.megrim`.
+**Latest release: [`v1.0.10`](https://github.com/smaegley/megrim/releases/tag/v1.0.10)**
+(2026-12-05). App id `org.maegley.megrim`.
 
 - **F-Droid:** in the catalogue since 2026-08-23
   ([!43692](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/43692)); new `v*` tags are
