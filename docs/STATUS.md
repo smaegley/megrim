@@ -1,13 +1,15 @@
 # Megrim — where things stand
 
-_Last updated: 2026-11-12: **v1.0.9 out** (GitHub 2026-11-10; App Store build 15, approved 2026-11-11; F-Droid to follow by itself). **iOS now in 175 countries and regions** (all but China mainland) since 2026-11-12. French translation under way on Weblate. Next release: #32 (calendar page in the PDF) and #28. C2 (widget, iOS Live Activity) is deferred to 1.1.0._
+_Last updated: 2026-12-05: **v1.0.10 release commit made** (Czech and Polish, the PDF calendar page #32); tag and iOS build 16 are Steve's next steps. v1.0.9 is out everywhere. #28 moved to a later release. C2 (widget, iOS Live Activity) is deferred to 1.1.0._
 
 A resume-here snapshot: what is shipped, what is in flight, and what the open threads are.
 `docs/SPEC.md` §12 remains the detailed running history; this file is the short version.
 
 ## Next steps (as of 2026-11-12)
 
-**Merged to main 2026-12-05, waiting for the next release (1.0.10):**
+**`v1.0.10` (release commit 2026-12-05; version 1.0.10+15, F-Droid 151–153, iOS build 16):**
+steps in `.claude/test-release-1.0.10.md`. Tagged the same day as the English freeze, by Steve's
+decision (both shipped languages were complete), so D9's 3–5 day wait was not used.
 - **Czech and Polish switched on**: the first two languages, after the machine review of
   2026-12-04 (386 fixes across six languages, PR #43) and the revised bar (TRANSLATIONS.md D8).
   Weblate's review workflow is off. French, German and Ukrainian are fixed and wait for the next
@@ -30,12 +32,13 @@ A language ships once complete and reviewed (TRANSLATIONS.md D5). **Still waitin
 libre hosting approval (requested 2026-11-10; the project is on a trial until then), then post
 on GitHub #22 and #19 with the Weblate link (drafts ready; Claude posts on Steve's OK).
 
-**Next release (`v1.0.10`, planned):**
-1. **#32: a calendar page in the PDF report**: the last 12 months, shaded with a single-hue
-   purple scale (readable in black and white). From GitHub issue #23, labelled `planned`, reply
-   posted 2026-11-10. Design agreed with Steve in BACKLOG #32.
-2. **#28**: move `share_plus` off the Kotlin Gradle Plugin before the next Flutter upgrade.
-3. Proposed for the same or a later release: **#33**, a "Colour-blind friendly colours"
+**Next release (after `v1.0.10`):**
+1. **#28**: move `share_plus` off the Kotlin Gradle Plugin before the next Flutter upgrade (left
+   out of 1.0.10: it needs real-phone and iPhone share tests).
+2. The next wave of languages: French, German, Ukrainian (machine-reviewed 2026-12-04), then
+   Chinese (drug names, PDF font).
+3. iOS `InfoPlist.strings` so the Face ID reason and the shortcut title are translated.
+4. Proposed: **#33**, a "Colour-blind friendly colours"
    setting (severity in purple instead of green → red; donuts unchanged).
 
 **Then:** C2 for 1.1.0 (home-screen widget #23 (2), iOS Live Activity #23 (3)); #30

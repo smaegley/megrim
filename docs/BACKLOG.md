@@ -7,8 +7,9 @@ Non-blocking improvements captured for later. Not committed to a release; groom 
 > **Status (2026-11-02):** #1–14 are **DONE** (see [`SPEC.md` §12](SPEC.md)), kept here as a
 > record. #17, #23 (1) and #24 shipped in `v1.0.7`. **`v1.0.8` (2026-10-30) shipped #16, #18,
 > #19, #20, #22(a), #26, #27 and #23 (3) on Android.** Still open:
-> - **Next release (planned):** **#32** (a 12-month calendar page in the PDF, GitHub issue #23)
->   and **#28** (`share_plus` before the next Flutter upgrade). #29 (App Store header and iPhone
+> - **`v1.0.10` (2026-12-05) shipped #32** (a 12-month calendar page in the PDF, GitHub issue
+>   #23) and the first two translations, Czech and Polish. **Next release (planned): #28**
+>   (`share_plus` before the next Flutter upgrade). #29 (App Store header and iPhone
 >   Duo screenshots) went out with `v1.0.9` (2026-11-10).
 > - **1.1.0:** #23 (2) home-screen widget on both platforms and #23 (3) iOS Live Activity (group
 >   C2, deferred by Steve 2026-10-30; the Live Activity shows only "Megrim" and a timer).
@@ -992,7 +993,7 @@ else for 10–24 hours. #22(a)'s Impact (Normal / Reduced / Unable) has two gaps
 of an unknown value still dropped cleanly. (b) migration, per-day fallback to the entry value,
 monthly impact counts, export/import round-trip.
 
-### 32. PDF report: a calendar page of the last 12 months, shaded by severity — **BUILT on `feat/pdf-calendar`, awaiting Steve's test** *(2026-11-10, from GitHub issue #23; built 2026-12-04)*
+### 32. PDF report: a calendar page of the last 12 months, shaded by severity — **DONE, shipped in `v1.0.10`** *(2026-11-10, from GitHub issue #23; built 2026-12-04, tested by Steve 2026-12-05)*
 
 > **As built (2026-12-04).** One page right after the Summary, 3 × 4 months, newest first, with
 > the legend. It fitted one A4 page with room to spare, so the two-pages-of-six fallback wasn't

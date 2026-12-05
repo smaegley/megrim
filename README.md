@@ -120,7 +120,7 @@ planned and proposed work is in [`docs/BACKLOG.md`](docs/BACKLOG.md).
 Newest first. Full notes for each release are on the
 [Releases page](https://github.com/smaegley/megrim/releases).
 
-- **`v1.0.10`** (in preparation):
+- **`v1.0.10`** (2026-12-05):
   - **Czech and Polish:** the app, its notifications and the PDF report follow your phone's
     language, thanks to volunteer translators on
     [Hosted Weblate](https://hosted.weblate.org/projects/megrim/).
