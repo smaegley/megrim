@@ -37,7 +37,12 @@ on GitHub #22 and #19 with the Weblate link (drafts ready; Claude posts on Steve
    out of 1.0.10: it needs real-phone and iPhone share tests).
 2. The next wave of languages: French, German, Ukrainian (machine-reviewed 2026-12-04), then
    Chinese (drug names, PDF font).
-3. iOS `InfoPlist.strings` so the Face ID reason and the shortcut title are translated.
+3. iOS `InfoPlist.strings` so the Face ID reason and the shortcut title are translated. This
+   adds `cs.lproj`/`pl.lproj` folders, which may also be what the App Store page's "Languages"
+   line is built from: on 2026-12-06 the store listed English only for 1.0.10, although the app
+   follows the phone's language (Steve checked Czech on his iPhone). The per-app Language row in
+   iOS Settings showed only once the phone had a second preferred language (developer reports on
+   Apple's forums say the same; not confirmed by Apple).
 4. Proposed: **#33**, a "Colour-blind friendly colours"
    setting (severity in purple instead of green → red; donuts unchanged).
 
