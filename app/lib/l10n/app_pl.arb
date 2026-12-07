@@ -431,7 +431,7 @@
   "@medClassSimpleExamples": {
     "description": "[medical] Examples under the class name. Generic drug names; use the local names (paracetamol / acetaminophen)."
   },
-  "medClassGepantExamples": "ubrogepant, rymegepant, zavegepant",
+  "medClassGepantExamples": "ubrogepant, rimegepant, zavegepant",
   "@medClassGepantExamples": {
     "description": "[medical] Examples under the class name. Generic drug names."
   },

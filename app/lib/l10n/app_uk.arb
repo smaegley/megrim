@@ -2559,7 +2559,7 @@
   "@reportHeadingFactors": {
     "description": "Report section heading: factors more common on migraine days."
   },
-  "reportFactorsReadFirst": "Спочатку прочитайте це. Це асоціації в межах записів однієї людини, обчислені за днями з мігренню. Асоціація – це не причинно-наслідковий зв'язок; результати для малих вибірок мають високу похибку, а оскільки одночасно перевіряється багато чинників, деякі здаватимуться підвищеними випадково. Сприймайте їх як питання для обговорення, а не як висновки.",
+  "reportFactorsReadFirst": "Спочатку прочитайте це. Це асоціації у межах записів однієї людини, обчислені за днями з мігренню. Асоціація – це не причинно-наслідковий зв'язок; результати для малих вибірок мають високу похибку, а оскільки одночасно перевіряється багато чинників, деякі здаватимуться підвищеними випадково. Сприймайте їх як питання для обговорення, а не як висновки.",
   "@reportFactorsReadFirst": {
     "description": "[medical] Report box at the top of 'Suspected factors'."
   },
@@ -3488,5 +3488,31 @@
         "example": "2:05 PM"
       }
     }
+  },
+  "reportHeadingCalendar": "Календар: останні 12 місяців",
+  "@reportHeadingCalendar": {
+    "description": "Report section heading: a page with a calendar of the last 12 months, each day shaded by how severe the migraine was."
+  },
+  "reportCalendarNote": "Кожен день зафарбовано відповідно до найінтенсивнішого нападу мігрені цього дня. Напад мігрені, що тривав кілька днів, зафарбовує кожен день, який він охоплював.",
+  "@reportCalendarNote": {
+    "description": "Report: small note under the calendar heading. 'Shaded' means the day's square is filled with a colour from pale to dark."
+  },
+  "reportCalendarLegendSeverity": "Інтенсивність {range}",
+  "@reportCalendarLegendSeverity": {
+    "description": "[medical] Report: calendar legend, beside a colour sample. {range} is a severity range on the 1-10 scale, like '4–5'. Use the same word for severity as the rest of the report.",
+    "placeholders": {
+      "range": {
+        "type": "String",
+        "example": "4–5"
+      }
+    }
+  },
+  "reportCalendarLegendUnrated": "Напад без головного болю або без записаної інтенсивності",
+  "@reportCalendarLegendUnrated": {
+    "description": "[medical] Report: calendar legend, beside an empty outlined square: a day with a migraine that has no severity, either an attack without headache or one where severity was not recorded."
+  },
+  "reportCalendarLegendBlank": "Нічого не записано (не означає день без мігрені)",
+  "@reportCalendarLegendBlank": {
+    "description": "[medical] Report: calendar legend, beside a white square: no entry for that day. It must not read as 'a day without migraine': the person may simply not have logged."
   }
 }

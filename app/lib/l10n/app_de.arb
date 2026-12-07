@@ -3488,5 +3488,31 @@
   "reportColumnMonth": "Monat",
   "@reportColumnMonth": {
     "description": "Report table column header."
+  },
+  "reportHeadingCalendar": "Kalender: die letzten 12 Monate",
+  "@reportHeadingCalendar": {
+    "description": "Report section heading: a page with a calendar of the last 12 months, each day shaded by how severe the migraine was."
+  },
+  "reportCalendarNote": "Jeder Tag wird entsprechend seiner schwersten Migräne eingefärbt. Eine Migräne, die mehrere Tage dauerte, färbt jeden Tag ein, den sie abdeckte.",
+  "@reportCalendarNote": {
+    "description": "Report: small note under the calendar heading. 'Shaded' means the day's square is filled with a colour from pale to dark."
+  },
+  "reportCalendarLegendSeverity": "Schwere {range}",
+  "@reportCalendarLegendSeverity": {
+    "description": "[medical] Report: calendar legend, beside a colour sample. {range} is a severity range on the 1-10 scale, like '4–5'. Use the same word for severity as the rest of the report.",
+    "placeholders": {
+      "range": {
+        "type": "String",
+        "example": "4–5"
+      }
+    }
+  },
+  "reportCalendarLegendUnrated": "Attacke ohne Kopfschmerzen oder ohne erfasste Schwere",
+  "@reportCalendarLegendUnrated": {
+    "description": "[medical] Report: calendar legend, beside an empty outlined square: a day with a migraine that has no severity, either an attack without headache or one where severity was not recorded."
+  },
+  "reportCalendarLegendBlank": "Nichts erfasst (kein Beweis für einen Tag ohne Migräne)",
+  "@reportCalendarLegendBlank": {
+    "description": "[medical] Report: calendar legend, beside a white square: no entry for that day. It must not read as 'a day without migraine': the person may simply not have logged."
   }
 }
