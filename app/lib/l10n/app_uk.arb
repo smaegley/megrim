@@ -504,7 +504,7 @@
       }
     }
   },
-  "correlationsMidAttackNote": "{count, plural, =1{1 день усередині багатоденного нападу мігрені не враховано: новий напад не може початися, поки триває поточний.} one{{count} день усередині багатоденного нападу мігрені не враховано: новий напад не може початися, поки триває поточний.} few{{count} дні усередині багатоденного нападу мігрені не враховано: новий напад не може початися, поки триває поточний.} many{{count} днів усередині багатоденного нападу мігрені не враховано: новий напад не може початися, поки триває поточний.} other{{count} днів усередині багатоденного нападу мігрені не враховано: новий напад не може початися, поки триває поточний.}}",
+  "correlationsMidAttackNote": "{count, plural, one{{count} день усередині багатоденного нападу мігрені не враховано: новий напад не може початися, поки триває поточний.} few{{count} дні усередині багатоденного нападу мігрені не враховано: новий напад не може початися, поки триває поточний.} many{{count} днів усередині багатоденного нападу мігрені не враховано: новий напад не може початися, поки триває поточний.} other{{count} днів усередині багатоденного нападу мігрені не враховано: новий напад не може початися, поки триває поточний.}}",
   "@correlationsMidAttackNote": {
     "description": "Caveat under Suspected Factors: days inside a multi-day attack (not its first day) are not counted.",
     "placeholders": {
@@ -777,7 +777,7 @@
   "@backupYesterday": {
     "description": "Last backup: yesterday."
   },
-  "backupDaysAgo": "{count, plural, =1{1 день тому} one{{count} день тому} few{{count} дні тому} many{{count} днів тому} other{{count} днів тому}}",
+  "backupDaysAgo": "{count, plural, one{{count} день тому} few{{count} дні тому} many{{count} днів тому} other{{count} днів тому}}",
   "@backupDaysAgo": {
     "description": "Last backup: this many days ago (2 or more in practice).",
     "placeholders": {
@@ -786,7 +786,7 @@
       }
     }
   },
-  "backupReminderEvery": "{count, plural, =1{Щодня} one{Кожний {count} день} few{Кожні {count} дні} many{Кожні {count} днів} other{Кожні {count} днів}}",
+  "backupReminderEvery": "{count, plural, one{Кожний {count} день} few{Кожні {count} дні} many{Кожні {count} днів} other{Кожні {count} днів}}",
   "@backupReminderEvery": {
     "description": "Backup reminder interval (7, 14, 30 or 90 days).",
     "placeholders": {
@@ -917,7 +917,7 @@
   "@appLockImmediately": {
     "description": "App lock timeout: lock as soon as the app goes to the background."
   },
-  "appLockAfterMinutes": "{count, plural, =1{Через 1 хвилину} one{Через {count} хвилину} few{Через {count} хвилини} many{Через {count} хвилин} other{Через {count} хвилин}}",
+  "appLockAfterMinutes": "{count, plural, one{Через {count} хвилину} few{Через {count} хвилини} many{Через {count} хвилин} other{Через {count} хвилин}}",
   "@appLockAfterMinutes": {
     "description": "App lock timeout.",
     "placeholders": {
@@ -1117,7 +1117,7 @@
       }
     }
   },
-  "daysSinceLabel": "{count, plural, =1{день від останнього нападу} one{день від останнього нападу} few{дні від останнього нападу} many{днів від останнього нападу} other{днів від останнього нападу}}",
+  "daysSinceLabel": "{count, plural, one{день від останнього нападу} few{дні від останнього нападу} many{днів від останнього нападу} other{днів від останнього нападу}}",
   "@daysSinceLabel": {
     "description": "Days-since-last-migraine card: shown next to a big number (the count is displayed separately, so the text has no number).",
     "placeholders": {
@@ -1220,7 +1220,7 @@
       }
     }
   },
-  "chartMonthDays": "{month}: {count, plural, =1{1 день} one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
+  "chartMonthDays": "{month}: {count, plural, one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
   "@chartMonthDays": {
     "description": "Month chart, read by screen readers: one month and its count of days.",
     "placeholders": {
@@ -1233,7 +1233,7 @@
       }
     }
   },
-  "chartMonthDaysSoFar": "{month} поки що: {count, plural, =1{1 день} one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
+  "chartMonthDaysSoFar": "{month} поки що: {count, plural, one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
   "@chartMonthDaysSoFar": {
     "description": "Month chart, read by screen readers: the current, unfinished month and its count of days so far.",
     "placeholders": {
@@ -1304,7 +1304,7 @@
   "@medCardNoneLast30": {
     "description": "Acute medication days card: no medication days in the last 30 days."
   },
-  "medCardClassDays": "{count, plural, =1{1 день} one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
+  "medCardClassDays": "{count, plural, one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
   "@medCardClassDays": {
     "description": "Acute medication days card: days for one medication class, shown next to the class name.",
     "placeholders": {
@@ -1321,7 +1321,7 @@
   "@medCardFootnote": {
     "description": "Note under the medication days chart. '*' marks the current, unfinished month."
   },
-  "medCardUnclassified": "{count, plural, =1{1 препарат не має класу ({names}), тому не перевіряється за довідковими рівнями.} one{{count} препарат не має класу ({names}), тому не перевіряється за довідковими рівнями.} few{{count} препарати не мають класу ({names}), тому не перевіряються за довідковими рівнями.} many{{count} препаратів не мають класу ({names}), тому не перевіряються за довідковими рівнями.} other{{count} препаратів не мають класу ({names}), тому не перевіряються за довідковими рівнями.}}",
+  "medCardUnclassified": "{count, plural, one{{count} препарат не має класу ({names}), тому не перевіряється за довідковими рівнями.} few{{count} препарати не мають класу ({names}), тому не перевіряються за довідковими рівнями.} many{{count} препаратів не мають класу ({names}), тому не перевіряються за довідковими рівнями.} other{{count} препаратів не мають класу ({names}), тому не перевіряються за довідковими рівнями.}}",
   "@medCardUnclassified": {
     "description": "[medical] Acute medication days card: medications without a class are not compared with the ICHD-3 medication-overuse reference levels. {names} is a comma-separated list of names the user typed.",
     "placeholders": {
@@ -1499,7 +1499,7 @@
   "@analyticsTriggersTitle": {
     "description": "Analytics: title of the card listing how often each trigger was tagged."
   },
-  "analyticsTriggersDescription": "{count, plural, =1{Як часто ви позначали кожен тригер – за 1 напад.} one{Як часто ви позначали кожен тригер – за {count} напад.} few{Як часто ви позначали кожен тригер – за {count} напади.} many{Як часто ви позначали кожен тригер – за {count} нападів.} other{Як часто ви позначали кожен тригер – за {count} нападів.}}",
+  "analyticsTriggersDescription": "{count, plural, one{Як часто ви позначали кожен тригер – за {count} напад.} few{Як часто ви позначали кожен тригер – за {count} напади.} many{Як часто ви позначали кожен тригер – за {count} нападів.} other{Як часто ви позначали кожен тригер – за {count} нападів.}}",
   "@analyticsTriggersDescription": {
     "description": "Analytics: intro of the Most-tagged triggers card.",
     "placeholders": {
@@ -1529,7 +1529,7 @@
   "@analyticsSymptomsTitle": {
     "description": "Analytics: title of the card listing how often each symptom was ticked."
   },
-  "analyticsSymptomsDescription": "{count, plural, =1{Як часто ви відмічали кожен симптом – за 1 напад.} one{Як часто ви відмічали кожен симптом – за {count} напад.} few{Як часто ви відмічали кожен симптом – за {count} напади.} many{Як часто ви відмічали кожен симптом – за {count} нападів.} other{Як часто ви відмічали кожен симптом – за {count} нападів.}}",
+  "analyticsSymptomsDescription": "{count, plural, one{Як часто ви відмічали кожен симптом – за {count} напад.} few{Як часто ви відмічали кожен симптом – за {count} напади.} many{Як часто ви відмічали кожен симптом – за {count} нападів.} other{Як часто ви відмічали кожен симптом – за {count} нападів.}}",
   "@analyticsSymptomsDescription": {
     "description": "Analytics: intro of the Most common symptoms card.",
     "placeholders": {
@@ -1831,7 +1831,7 @@
       }
     }
   },
-  "awayNone": "{count, plural, =1{Єдиний запис із місцезнаходженням був у межах {km} км від дому.} one{Усі {count} запис із місцезнаходженням були у межах {km} км від дому.} few{Усі {count} записи із місцезнаходженням були у межах {km} км від дому.} many{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.} other{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.}}",
+  "awayNone": "{count, plural, one{Кожен запис із місцезнаходженням ({count}) був у межах {km} км від дому.} few{Усі {count} записи із місцезнаходженням були у межах {km} км від дому.} many{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.} other{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.}}",
   "@awayNone": {
     "description": "Analytics, Away from home: every entry with a location was near home. 'Located' = has a recorded location.",
     "placeholders": {
@@ -1868,7 +1868,7 @@
       }
     }
   },
-  "awayUnlocated": "{count, plural, =1{1 запис не має місцезнаходження й тут не враховується.} one{{count} запис не має місцезнаходження й тут не враховується.} few{{count} записи не мають місцезнаходження й тут не враховуються.} many{{count} записів не мають місцезнаходження й тут не враховуються.} other{{count} записів не мають місцезнаходження й тут не враховуються.}}",
+  "awayUnlocated": "{count, plural, one{{count} запис не має місцезнаходження й тут не враховується.} few{{count} записи не мають місцезнаходження й тут не враховуються.} many{{count} записів не мають місцезнаходження й тут не враховуються.} other{{count} записів не мають місцезнаходження й тут не враховуються.}}",
   "@awayUnlocated": {
     "description": "Analytics, Away from home: entries without a location.",
     "placeholders": {
@@ -1881,7 +1881,7 @@
   "@reportTitle": {
     "description": "Title of the printable PDF report a patient can give their doctor."
   },
-  "reportEntryCount": "{count, plural, =1{1 запис} one{{count} запис} few{{count} записи} many{{count} записів} other{{count} записів}}",
+  "reportEntryCount": "{count, plural, one{{count} запис} few{{count} записи} many{{count} записів} other{{count} записів}}",
   "@reportEntryCount": {
     "description": "Report subtitle: how many entries (logged migraine attacks) the report covers.",
     "placeholders": {
@@ -2021,7 +2021,7 @@
       }
     }
   },
-  "reportMonthlyWithoutHeadache": "{count, plural, =1{Включає 1 день лише з нападами без головного болю.} one{Включає {count} день лише з нападами без головного болю.} few{Включає {count} дні лише з нападами без головного болю.} many{Включає {count} днів лише з нападами без головного болю.} other{Включає {count} днів лише з нападами без головного болю.}}",
+  "reportMonthlyWithoutHeadache": "{count, plural, one{Включає {count} день лише з нападами без головного болю.} few{Включає {count} дні лише з нападами без головного болю.} many{Включає {count} днів лише з нападами без головного болю.} other{Включає {count} днів лише з нападами без головного болю.}}",
   "@reportMonthlyWithoutHeadache": {
     "description": "Note under the monthly chart: days whose only attacks had no headache (aura only, vertigo).",
     "placeholders": {
@@ -2076,7 +2076,7 @@
   "@reportChartByMoon": {
     "description": "Report chart title."
   },
-  "reportAwayAllHome": "{count, plural, =1{Єдиний запис із місцезнаходженням був у межах {km} км від дому.} one{Усі {count} запис із місцезнаходженням були у межах {km} км від дому.} few{Усі {count} записи із місцезнаходженням були у межах {km} км від дому.} many{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.} other{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.}}",
+  "reportAwayAllHome": "{count, plural, one{Кожен запис із місцезнаходженням ({count}) був у межах {km} км від дому.} few{Усі {count} записи із місцезнаходженням були у межах {km} км від дому.} many{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.} other{Усі {count} записів із місцезнаходженням були у межах {km} км від дому.}}",
   "@reportAwayAllHome": {
     "description": "Report: none of the entries with a location was far from home.",
     "placeholders": {
@@ -2143,7 +2143,7 @@
       }
     }
   },
-  "reportDayCount": "{count, plural, =1{1 день} one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
+  "reportDayCount": "{count, plural, one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
   "@reportDayCount": {
     "description": "A number of days, used inside other report sentences.",
     "placeholders": {
@@ -2833,7 +2833,7 @@
   "@entryEndBeforeStart": {
     "description": "Error when saving an entry whose end is before its start."
   },
-  "entryCheckinsRemoved": "{count, plural, =1{Видалено відмітку «Без мігрені» за той день.} one{Видалено {count} відмітку «Без мігрені» за ті дні.} few{Видалено {count} відмітки «Без мігрені» за ті дні.} many{Видалено {count} відміток «Без мігрені» за ті дні.} other{Видалено {count} відміток «Без мігрені» за ті дні.}}",
+  "entryCheckinsRemoved": "{count, plural, one{Видалено {count} відмітку «Без мігрені».} few{Видалено {count} відмітки «Без мігрені» за ті дні.} many{Видалено {count} відміток «Без мігрені» за ті дні.} other{Видалено {count} відміток «Без мігрені» за ті дні.}}",
   "@entryCheckinsRemoved": {
     "description": "Snack bar after saving an entry: check-ins (days logged as migraine-free) on the days the entry covers were removed, since an entry wins. 'No migraine' is the check-in's name.",
     "placeholders": {
@@ -3259,7 +3259,7 @@
       }
     }
   },
-  "historySpanDays": "{count, plural, =1{1 день} one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
+  "historySpanDays": "{count, plural, one{{count} день} few{{count} дні} many{{count} днів} other{{count} днів}}",
   "@historySpanDays": {
     "description": "How many calendar days a migraine covered, in a list row (only shown for 2 or more).",
     "placeholders": {
@@ -3272,7 +3272,7 @@
   "@historyOngoing": {
     "description": "A migraine with no end time yet, in a list row. Lowercase in English."
   },
-  "historyEntriesOn": "{count, plural, =1{1 запис за {date}} one{{count} запис за {date}} few{{count} записи за {date}} many{{count} записів за {date}} other{{count} записів за {date}}}",
+  "historyEntriesOn": "{count, plural, one{{count} запис за {date}} few{{count} записи за {date}} many{{count} записів за {date}} other{{count} записів за {date}}}",
   "@historyEntriesOn": {
     "description": "Heading of the sheet listing a day's entries when it has several.",
     "placeholders": {
