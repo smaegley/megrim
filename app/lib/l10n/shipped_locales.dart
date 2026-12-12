@@ -14,4 +14,5 @@ const List<Locale> kShippedLocales = [
   Locale('en'),
   Locale('cs'),
   Locale('pl'),
+  Locale('uk'),
 ];
