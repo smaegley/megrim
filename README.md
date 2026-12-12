@@ -140,6 +140,11 @@ planned and proposed work is in [`docs/BACKLOG.md`](docs/BACKLOG.md).
 Newest first. Full notes for each release are on the
 [Releases page](https://github.com/smaegley/megrim/releases).
 
+- **`v1.0.11`** (2026-12-12):
+  - **Ukrainian:** the app, its notifications and the PDF report follow your phone's language,
+    thanks to a volunteer translator on
+    [Hosted Weblate](https://hosted.weblate.org/projects/megrim/).
+  - Polish: the gepant example reads "rimegepant".
 - **`v1.0.10`** (2026-12-05):
   - **Czech and Polish:** the app, its notifications and the PDF report follow your phone's
     language, thanks to volunteer translators on
@@ -313,8 +318,8 @@ This is a hobby project with no SLA; see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 Megrim is translated by volunteers on [Hosted Weblate](https://hosted.weblate.org/projects/megrim/),
 in the browser, with no Git or Flutter needed. Start with the
-[translator guide](docs/TRANSLATING.md). The app is in **English, Czech and
-Polish**; another language is added once it is complete and has been checked against the English
+[translator guide](docs/TRANSLATING.md). The app is in **English, Czech,
+Polish and Ukrainian**; another language is added once it is complete and has been checked against the English
 text and on every screen.
 
 ## License
