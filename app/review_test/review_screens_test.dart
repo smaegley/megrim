@@ -76,6 +76,7 @@ const _configs = [
   _Config('de-DE', [Locale('de', 'DE')], full: false),
   _Config('cs-CZ', [Locale('cs', 'CZ')]),
   _Config('pl-PL', [Locale('pl', 'PL')]),
+  _Config('uk-UA', [Locale('uk', 'UA')]),
   _Config('pseudo', [_pseudo]),
   _Config('large-text', [Locale('en', 'US')], textScale: 1.5),
   _Config('narrow', [Locale('en', 'US')], size: Size(320, 640)),
