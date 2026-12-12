@@ -319,8 +319,8 @@ This is a hobby project with no SLA; see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 Megrim is translated by volunteers on [Hosted Weblate](https://hosted.weblate.org/projects/megrim/),
 in the browser, with no Git or Flutter needed. Start with the
 [translator guide](docs/TRANSLATING.md). The app is in **English, Czech,
-Polish and Ukrainian**; another language is added once it is complete and has been checked against the English
-text and on every screen.
+Polish and Ukrainian**; another language is added once it is complete and has been checked
+against the English text and on every screen.
 
 ## License
 
