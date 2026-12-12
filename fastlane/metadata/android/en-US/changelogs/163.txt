@@ -1,0 +1,3 @@
+• Megrim in Ukrainian: the app, its notifications and the PDF report follow your phone's language. Thank you to the volunteer translator.
+• Polish: the gepant example now reads "rimegepant", corrected by the Polish translator.
+• No new permissions, no database change.

@@ -120,8 +120,8 @@ It is free, and it will stay free. If you live with migraines too, I hope it hel
 
 ## Status
 
-**Latest release: [`v1.0.10`](https://github.com/smaegley/megrim/releases/tag/v1.0.10)**
-(2026-12-05). App id `org.maegley.megrim`.
+**Latest release: [`v1.0.11`](https://github.com/smaegley/megrim/releases/tag/v1.0.11)**
+(2026-12-12). App id `org.maegley.megrim`.
 
 - **F-Droid:** in the catalogue since 2026-08-23
   ([!43692](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/43692)); new `v*` tags are

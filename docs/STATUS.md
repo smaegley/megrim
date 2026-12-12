@@ -1,11 +1,26 @@
 # Megrim — where things stand
 
-_Last updated: 2026-12-06: **v1.0.10 on GitHub (12-05) and approved by Apple (12-06)** (Czech and Polish, the PDF calendar page #32; APK verified: 1.0.10 (15), signer `c316cce2…`, permissions unchanged). iOS build 16 approved 2026-12-06; GitHub issue #23 closed; F-Droid follows by itself (versionCodes 151–153). v1.0.9 is out everywhere. #28 moved to a later release. C2 (widget, iOS Live Activity) is deferred to 1.1.0._
+_Last updated: 2026-12-12: **v1.0.11 prepared on `feat/ship-uk`, not tagged** (Ukrainian; translations only; version 1.0.11+16, F-Droid 161–163, iOS build 17). Waiting on Steve's test (`.claude/test-ship-uk.md`), then merge and tag. **v1.0.10 is out everywhere**: GitHub 12-05, App Store 12-06, F-Droid (151–153) by 12-12. #28 moved to a later release. C2 (widget, iOS Live Activity) is deferred to 1.1.0._
 
 A resume-here snapshot: what is shipped, what is in flight, and what the open threads are.
 `docs/SPEC.md` §12 remains the detailed running history; this file is the short version.
 
 ## Next steps (as of 2026-11-12)
+
+**`v1.0.11` (prepared 2026-12-12 on `feat/ship-uk`; translations only):**
+- **Ukrainian switched on.** The translator (`wulflviv2009-droid` on GitHub) was asked on
+  2026-12-06 to go over the 128 machine-review corrections; no pass was reported by 12-12, and
+  Steve decided to ship on the D8 bar (machine review plus every screen and the PDF rendered).
+- Fixed in Weblate on 2026-12-12 (PRs #46 and #47): 20 plurals that had both `=1` and `one`
+  (Flutter uses `one` for 1 and for 21, 31…, so the `=1` text was never shown and gen-l10n
+  warned); "Not sure" for Headache? shortened to "Не знаю" and the PDF's Duration column to
+  "Трив." (both broke mid-word); "861 днів" in the PDF's Suspected Factors line reworded.
+- Known, left as is: Ukrainian dates end in "р." ("7 груд. 2026 р."), which wraps in the PDF
+  entries table's Date column and makes the sample report 12 pages against 10 in English.
+- Also in the release: the Polish "rimegepant" correction (1.0.10 shipped "rymegepant").
+- Not in it: French, German, Chinese (machine-reviewed 12-04, not rendered yet) and Spanish
+  (100% since 12-06, almost certainly a machine translation, not reviewed at all).
+
 
 **`v1.0.10` (release commit 2026-12-05; version 1.0.10+15, F-Droid 151–153, iOS build 16):**
 steps in `.claude/test-release-1.0.10.md`. Tagged the same day as the English freeze, by Steve's
@@ -18,8 +33,8 @@ decision (both shipped languages were complete), so D9's 3–5 day wait was not 
 - Steve tested both on the Android emulator (2026-12-05). Not tested: a real phone and iOS
   (his call). Open: the Polish daily-reminder retest (`.claude/test-ship-pl-cs.md` A6b, optional;
   the first try waited 3 minutes for an inexact alarm).
-- The five new calendar messages need translating in Weblate for fr, de, uk and zh.
-- Promised on issue #22: say there when a build with Czech is available.
+- The five new calendar messages: translated in Weblate for fr, de, uk and zh on 2026-12-06 (PR #45).
+- The promise on issue #22 (say when a build with Czech is available) was kept on 2026-12-05/06.
 
 **1.0.9 is released** (see the section below). F-Droid picks it up by itself, usually about a
 week after the tag (2026-11-10): check f-droid.org shows 1.0.9 (versionCodes 141–143).
@@ -35,8 +50,8 @@ on GitHub #22 and #19 with the Weblate link (drafts ready; Claude posts on Steve
 **Next release (after `v1.0.10`):**
 1. **#28**: move `share_plus` off the Kotlin Gradle Plugin before the next Flutter upgrade (left
    out of 1.0.10: it needs real-phone and iPhone share tests).
-2. The next wave of languages: French, German, Ukrainian (machine-reviewed 2026-12-04), then
-   Chinese (drug names, PDF font).
+2. The next wave of languages: French and German (machine-reviewed 2026-12-04), Spanish (not
+   reviewed), then Chinese (drug names, PDF font). Ukrainian goes out in 1.0.11.
 3. iOS `InfoPlist.strings` so the Face ID reason and the shortcut title are translated. This
    adds `cs.lproj`/`pl.lproj` folders, which may also be what the App Store page's "Languages"
    line is built from: on 2026-12-06 the store listed English only for 1.0.10, although the app
