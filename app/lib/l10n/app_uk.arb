@@ -2425,7 +2425,7 @@
   "@reportFootnoteFont": {
     "description": "Report footnote. Keep the '?'."
   },
-  "reportFactorsWindow": "{migraineDays} днів із мігренню за {days} днів ({pct}% днів).",
+  "reportFactorsWindow": "Днів із мігренню: {migraineDays} за період у {days} дн. ({pct}% днів).",
   "@reportFactorsWindow": {
     "description": "Report: what Suspected Factors is based on.",
     "placeholders": {
@@ -2636,7 +2636,7 @@
   "@reportColumnSev": {
     "description": "Report entries table column: severity, abbreviated. Very narrow."
   },
-  "reportColumnDuration": "Тривалість",
+  "reportColumnDuration": "Трив.",
   "@reportColumnDuration": {
     "description": "Report entries table column. Narrow."
   },
@@ -2902,7 +2902,7 @@
   "@entryHeadacheQuestion": {
     "description": "Question above Yes / No / Not sure: did this attack have a headache? (Some migraine attacks have none.)"
   },
-  "entryHeadacheNotSure": "Не впевнений(-а)",
+  "entryHeadacheNotSure": "Не знаю",
   "@entryHeadacheNotSure": {
     "description": "Answer to 'Headache?': the user isn't sure."
   },
