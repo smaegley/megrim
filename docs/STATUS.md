@@ -7,6 +7,20 @@ A resume-here snapshot: what is shipped, what is in flight, and what the open th
 
 ## Next steps (as of 2026-11-12)
 
+**`v1.0.12` (in progress on `feat/l10n-1.0.12`, started 2026-12-19; translations release):**
+- Waiting for French: a translator wrote to Steve on 12-19 that they will finish it in the next
+  few days. Then render French, switch it on, and do the release steps.
+- On the branch: **German switched on** (rendered and reviewed 12-19; wording fixes went through
+  Weblate, PR #50, with three Polish and Czech PDF headers that broke mid-word); the PDF entries
+  table's Date, Sev and Symptoms columns widened (German and Ukrainian dates on one line); the
+  **app-icon shortcut and iOS's Face ID question translated** (three new messages,
+  `native*`, written into `values-<lang>/strings.xml`, `<lang>.lproj/InfoPlist.strings` and the
+  Xcode project by `tools/l10n.py sync`); CI actions bumped off Node.js 20.
+- Steve's check: `.claude/test-l10n-1.0.12.md` (iOS Simulator; the Xcode project file was
+  edited on the VM and has not been through a Mac build). CI runs only on `main` and on pull
+  requests, so the bumped actions first run when the branch is merged.
+- Not in it: #28 (`share_plus`), #33, Spanish, Chinese.
+
 **`v1.0.11` (tagged and published on GitHub 2026-12-12; translations only):**
 - Merged without a manual test (Steve, 2026-12-12): the change is one line through the path
   tested for Czech and Polish, every screen and the PDF were rendered, and the PDF font was
