@@ -73,7 +73,8 @@ class _Config {
 const _configs = [
   _Config('en-US', [Locale('en', 'US')]),
   _Config('en-GB', [Locale('en', 'GB')], full: false),
-  _Config('de-DE', [Locale('de', 'DE')], full: false),
+  _Config('it-IT', [Locale('it', 'IT')], full: false), // not shipped: falls back to English
+  _Config('de-DE', [Locale('de', 'DE')]),
   _Config('cs-CZ', [Locale('cs', 'CZ')]),
   _Config('pl-PL', [Locale('pl', 'PL')]),
   _Config('uk-UA', [Locale('uk', 'UA')]),

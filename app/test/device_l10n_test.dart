@@ -10,7 +10,7 @@ void main() {
     addTearDown(tester.platformDispatcher.clearLocalesTestValue);
     tester.platformDispatcher.localesTestValue = const [Locale('en', 'GB')];
     expect(deviceLocale().languageCode, 'en');
-    tester.platformDispatcher.localesTestValue = const [Locale('de', 'DE')];
+    tester.platformDispatcher.localesTestValue = const [Locale('it', 'IT')];
     expect(deviceLocale().languageCode, 'en');
     expect(deviceL10n().notifReminderBody, 'How was today?');
   });

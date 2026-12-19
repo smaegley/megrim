@@ -35,9 +35,9 @@ void main() {
     addTearDown(tester.platformDispatcher.clearLocalesTestValue);
     tester.platformDispatcher.localesTestValue = const [Locale('en', 'GB')];
     expect(formatLocale(englishL10n), 'en_GB');
-    tester.platformDispatcher.localesTestValue = const [Locale('de', 'DE'), Locale('en', 'AU')];
+    tester.platformDispatcher.localesTestValue = const [Locale('it', 'IT'), Locale('en', 'AU')];
     expect(formatLocale(englishL10n), 'en_AU');
-    tester.platformDispatcher.localesTestValue = const [Locale('de', 'DE')];
+    tester.platformDispatcher.localesTestValue = const [Locale('it', 'IT')];
     expect(formatLocale(englishL10n), 'en');
   });
 }
