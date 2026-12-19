@@ -2654,11 +2654,11 @@
   "@reportColumnDate": {
     "description": "Report entries table column. Narrow."
   },
-  "reportColumnTime": "Godzina",
+  "reportColumnTime": "Godz.",
   "@reportColumnTime": {
     "description": "Report entries table column. Narrow."
   },
-  "reportColumnSev": "Nasilenie",
+  "reportColumnSev": "Nasil.",
   "@reportColumnSev": {
     "description": "Report entries table column: severity, abbreviated. Very narrow."
   },
