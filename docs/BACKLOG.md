@@ -15,7 +15,7 @@ Non-blocking improvements captured for later. Not committed to a release; groom 
 > - **1.1.0:** #23 (2) home-screen widget on both platforms and #23 (3) iOS Live Activity (group
 >   C2, deferred by Steve 2026-10-30; the Live Activity shows only "Megrim" and a timer).
 > - **Proposed:** #30 (postdrome: "Headache ended" inside an attack, plus Aphasia as a default
->   symptom), #33 (a colour-blind friendly colours setting), #31 (a "needed care" impact level, and impact per day on multi-day attacks), #25 (translations, **next**;
+>   symptom), #33 (a colour-blind friendly colours setting), #34 (choose which Analytics charts and factors show, GitHub #48) and #35 (more weather factors, GitHub #49), both from a user on 2026-12-19, #31 (a "needed care" impact level, and impact per day on multi-day attacks), #25 (translations, **next**;
 >   design in `TRANSLATIONS.md`, GitHub #22/#19), #21 (menstrual cycle
 >   log), #22(b) (blocked on licensing). **#15 is DEFERRED.**
 >
@@ -1062,6 +1062,48 @@ red-green colour-blind users can't tell apart. Fits the open and accessible etho
 
 **Verification:** widget tests for the calendar and badge in both settings and both themes;
 the visual review renders both.
+
+### 34. Analytics: choose which charts and factors are shown — **PROPOSED** *(2026-12-19, GitHub issue #48)*
+
+**Want:** a user asked to switch individual Analytics charts and Suspected Factors on or off
+(month, day of week, season, moon phase, daylight hours), without touching the recorded data.
+
+**Shape (to design):**
+
+- A list of switches, one per chart or factor, all on by default; reached from Analytics or
+  Settings.
+- A hidden factor is left out of the Analytics cards and of Suspected Factors. To decide: whether
+  the PDF report follows the same choice or always shows everything.
+- Display setting only: entries, enrichment and the export are unchanged.
+- Goes with #35: switches matter more once there are more factors.
+
+**Verification:** unit tests that a hidden factor is absent from the dashboard and the factor
+list; the visual review renders one setup with factors hidden.
+
+### 35. Weather factors beyond pressure change — **PROPOSED** *(2026-12-19, GitHub issue #49, same user as #34)*
+
+**Want:** pressure level (low, normal, high), air temperature, humidity and air quality as
+Analytics charts and Suspected Factors. (Rising and falling pressure, also asked for, is already
+there as "Pressure Δ 24h".)
+
+**Shape (to design):**
+
+- `tempC`, `humidityPct`, `pressureHpa` and `aqi` are stored per migraine entry, but a factor
+  needs the same value for every other day. Only pressure change has that today
+  (`PressureBaseline`, one bulk Open-Meteo archive fetch for the home location); extend that
+  fetch and its cache. Same host, same weather opt-in.
+- **Pressure level** relative to the user's own home series (surface pressure depends on
+  altitude), not fixed hPa limits.
+- **Temperature** largely repeats the season and daylight factors; consider "warmer or colder
+  than usual for the time of year" instead of plain buckets.
+- **Air quality:** Open-Meteo serves it from a separate service with a shorter history. Check
+  how far back it goes before promising it.
+- Each extra factor is another chance of a chance finding: revisit the thresholds and the
+  wording in `METHODS.md`.
+- Order: pressure level, humidity and temperature first; air quality after the history check.
+
+**Verification:** unit tests for the new buckets and the extended baseline with canned API
+responses; METHODS.md updated.
 
 ### Reviewed, not planned *(2026-10-06)*
 

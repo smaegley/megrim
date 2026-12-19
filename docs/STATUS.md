@@ -65,7 +65,9 @@ on GitHub #22 and #19 with the Weblate link (drafts ready; Claude posts on Steve
    setting (severity in purple instead of green → red; donuts unchanged).
 
 **Then:** C2 for 1.1.0 (home-screen widget #23 (2), iOS Live Activity #23 (3)); #30
-(postdrome) and #31 (care status) from the 2026-11-02 user email, order to decide; #21 (cycle
+(postdrome) and #31 (care status) from the 2026-11-02 user email, order to decide; backlog #34
+(Analytics switches, GitHub #48) and #35 (more weather factors, GitHub #49), asked for 2026-12-19
+and answered on #49; #21 (cycle
 log), #15, #22(b) once licensing is settled.
 
 **Small chores:** `actions/checkout@v4` and `actions/setup-java@v4` in CI target Node.js 20,
