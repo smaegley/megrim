@@ -16,8 +16,10 @@ A resume-here snapshot: what is shipped, what is in flight, and what the open th
   **app-icon shortcut and iOS's Face ID question translated** (three new messages,
   `native*`, written into `values-<lang>/strings.xml`, `<lang>.lproj/InfoPlist.strings` and the
   Xcode project by `tools/l10n.py sync`); CI actions bumped off Node.js 20.
-- Steve's check: `.claude/test-l10n-1.0.12.md` (iOS Simulator; the Xcode project file was
-  edited on the VM and has not been through a Mac build). CI runs only on `main` and on pull
+- Steve's check, 2026-12-19: passed. `flutter build ios --no-codesign` on the Mac built, and
+  the app bundle holds `de.lproj/InfoPlist.strings` with both German texts, so Xcode accepts
+  the project file the VM edited. Not looked at on screen (`.claude/test-l10n-1.0.12.md` A2,
+  A3, optional). CI runs only on `main` and on pull
   requests, so the bumped actions first run when the branch is merged.
 - Not in it: #28 (`share_plus`), #33, Spanish, Chinese.
 
