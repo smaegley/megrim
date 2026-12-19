@@ -95,7 +95,7 @@ Future<Uint8List> renderReportPdf(
             child: pw.Row(
               children: [
                 pw.SizedBox(
-                  width: 78,
+                  width: 92,
                   child: pw.Text(b.label,
                       style: const pw.TextStyle(fontSize: 8, color: _muted)),
                 ),
@@ -606,7 +606,10 @@ Future<Uint8List> renderReportPdf(
       // attack without headache) ~26, the "Symptoms" header ~48. Narrower and they wrap. Meds
       // needs ~80 for a long generic name ("Metoclopramide") without breaking mid-word, and holds
       // the relief line too (backlog #19).
-      flex: const [54, 28, 27, 43, 27, 60, 74, 72, 80, 66],
+      // 2026-12-19: Date widened from 54 to 66 for "14. Dez. 2026" and "14 груд. 2026 р.", and
+      // Symptoms from 74 to 86 for "Lichtempfindlichkeit," on one line; Head, Triggers and Notes
+      // gave up the room. Sev stays 27: translations abbreviate its header ("Schw.", "Int.").
+      flex: const [66, 28, 27, 43, 27, 54, 86, 64, 80, 56],
       rightAlign: const [false, false, true, false, false, false, false, false, false, false],
     ),
   ];
