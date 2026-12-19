@@ -3,7 +3,7 @@
   "@dataTriggerStress": {
     "description": "Default trigger, and the 'Stress' factor in Migraine days vs clear days (stress level 1-5)."
   },
-  "dataTriggerSleepChange": "Changement de sommeil",
+  "dataTriggerSleepChange": "Changement de rythme de sommeil",
   "@dataTriggerSleepChange": {
     "description": "Default trigger: sleeping more or less than usual, or at different times."
   },

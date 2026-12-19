@@ -2658,7 +2658,7 @@
   "@reportColumnTime": {
     "description": "Report entries table column. Narrow."
   },
-  "reportColumnSev": "Intenzita",
+  "reportColumnSev": "Int.",
   "@reportColumnSev": {
     "description": "Report entries table column: severity, abbreviated. Very narrow."
   },
