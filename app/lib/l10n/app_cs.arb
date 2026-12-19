@@ -3514,5 +3514,17 @@
         "example": "2:05 PM"
       }
     }
+  },
+  "nativeShortcutShort": "Zaznamenat migrénu",
+  "@nativeShortcutShort": {
+    "description": "iPhone and Android: the app-icon shortcut (long-press Megrim's icon on the home screen), which starts a migraine entry. Keep it short, about 20 characters at most, and not in capitals."
+  },
+  "nativeShortcutLong": "Zaznamenat migrénu teď",
+  "@nativeShortcutLong": {
+    "description": "Android only: the longer label of the same app-icon shortcut, shown when there is room. About 25 characters at most."
+  },
+  "nativeFaceIdReason": "Megrim používá Face ID k odemknutí aplikace, když v Nastavení zapnete Zámek aplikace.",
+  "@nativeFaceIdReason": {
+    "description": "iPhone only: iOS shows this the first time it asks whether Megrim may use Face ID. 'App lock' and 'Settings' are the names used in the app; 'Face ID' is Apple's name and stays as it is."
   }
 }

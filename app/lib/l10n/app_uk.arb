@@ -3514,5 +3514,17 @@
   "reportCalendarLegendBlank": "Нічого не записано (не означає день без мігрені)",
   "@reportCalendarLegendBlank": {
     "description": "[medical] Report: calendar legend, beside a white square: no entry for that day. It must not read as 'a day without migraine': the person may simply not have logged."
+  },
+  "nativeShortcutShort": "Записати мігрень",
+  "@nativeShortcutShort": {
+    "description": "iPhone and Android: the app-icon shortcut (long-press Megrim's icon on the home screen), which starts a migraine entry. Keep it short, about 20 characters at most, and not in capitals."
+  },
+  "nativeShortcutLong": "Записати мігрень зараз",
+  "@nativeShortcutLong": {
+    "description": "Android only: the longer label of the same app-icon shortcut, shown when there is room. About 25 characters at most."
+  },
+  "nativeFaceIdReason": "Megrim використовує Face ID для розблокування додатка, коли ви вмикаєте блокування додатка в Налаштуваннях.",
+  "@nativeFaceIdReason": {
+    "description": "iPhone only: iOS shows this the first time it asks whether Megrim may use Face ID. 'App lock' and 'Settings' are the names used in the app; 'Face ID' is Apple's name and stays as it is."
   }
 }
