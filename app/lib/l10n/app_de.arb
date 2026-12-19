@@ -95,7 +95,7 @@
   "@dataSymptomLight": {
     "description": "[medical] Default migraine symptom (photophobia)."
   },
-  "dataSymptomSound": "Geräuschempfindlichkeit",
+  "dataSymptomSound": "Lärmempfindlichkeit",
   "@dataSymptomSound": {
     "description": "[medical] Default migraine symptom (phonophobia)."
   },
@@ -247,7 +247,7 @@
   "@dataFactorSleep": {
     "description": "Name of a factor in Migraine days vs clear days: hours slept the night before."
   },
-  "dataFactorTrigger": "Trigger notiert",
+  "dataFactorTrigger": "Auslöser notiert",
   "@dataFactorTrigger": {
     "description": "Name of a factor in Migraine days vs clear days: a trigger written down for that day."
   },
@@ -339,7 +339,7 @@
   "@impactNormal": {
     "description": "Impact on the day, short button label: functioned normally. Answers 'How well could you do your usual things?'"
   },
-  "impactReduced": "Eingeschränkt",
+  "impactReduced": "Teilweise",
   "@impactReduced": {
     "description": "Impact on the day, short button label: reduced function, did less or less well."
   },
@@ -2435,7 +2435,7 @@
   "@reportNoData": {
     "description": "Report: shown in place of an empty chart."
   },
-  "reportColumnTaken": "Eingenommen",
+  "reportColumnTaken": "Genommen",
   "@reportColumnTaken": {
     "description": "Report table column: times a medication or relief was used."
   },
@@ -2618,7 +2618,7 @@
   "@reportColumnTime": {
     "description": "Report entries table column. Narrow."
   },
-  "reportColumnSev": "Schwere",
+  "reportColumnSev": "Schw.",
   "@reportColumnSev": {
     "description": "Report entries table column: severity, abbreviated. Very narrow."
   },
@@ -2888,7 +2888,7 @@
   "@entryHeadacheQuestion": {
     "description": "Question above Yes / No / Not sure: did this attack have a headache? (Some migraine attacks have none.)"
   },
-  "entryHeadacheNotSure": "Nicht sicher",
+  "entryHeadacheNotSure": "Unsicher",
   "@entryHeadacheNotSure": {
     "description": "Answer to 'Headache?': the user isn't sure."
   },
