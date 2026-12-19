@@ -608,8 +608,9 @@ Future<Uint8List> renderReportPdf(
       // the relief line too (backlog #19).
       // 2026-12-19: Date widened from 54 to 66 for "14. Dez. 2026" and "14 груд. 2026 р.", and
       // Symptoms from 74 to 86 for "Lichtempfindlichkeit," on one line; Head, Triggers and Notes
-      // gave up the room. Sev stays 27: translations abbreviate its header ("Schw.", "Int.").
-      flex: const [66, 28, 27, 43, 27, 54, 86, 64, 80, 56],
+      // gave up the room. Sev went from 27 to 33: translations abbreviate its header and the
+      // longest ("Schw.", "Nasil.") need that much.
+      flex: const [66, 28, 33, 43, 27, 54, 86, 64, 80, 50],
       rightAlign: const [false, false, true, false, false, false, false, false, false, false],
     ),
   ];
