@@ -103,7 +103,7 @@
   "@dataSymptomSmell": {
     "description": "[medical] Default migraine symptom (osmophobia)."
   },
-  "dataSymptomNeck": "Douleurs ou raideur au cou",
+  "dataSymptomNeck": "Douleurs / raideurs au cou",
   "@dataSymptomNeck": {
     "description": "[medical] Default migraine symptom."
   },
@@ -159,7 +159,7 @@
   "@dataSeasonAutumn": {
     "description": "Season (fall)."
   },
-  "dataMoonNew": "Nouvelle Lune",
+  "dataMoonNew": "Nouvelle lune",
   "@dataMoonNew": {
     "description": "Moon phase."
   },
@@ -167,7 +167,7 @@
   "@dataMoonFirstQuarter": {
     "description": "Moon phase."
   },
-  "dataMoonFull": "Pleine Lune",
+  "dataMoonFull": "Pleine lune",
   "@dataMoonFull": {
     "description": "Moon phase."
   },
@@ -215,7 +215,7 @@
   "@dataFactorSleep": {
     "description": "Name of a factor in Migraine days vs clear days: hours slept the night before."
   },
-  "dataFactorTrigger": "Déclencheurs notés",
+  "dataFactorTrigger": "Déclencheur noté",
   "@dataFactorTrigger": {
     "description": "Name of a factor in Migraine days vs clear days: a trigger written down for that day."
   },
@@ -233,7 +233,7 @@
       }
     }
   },
-  "dataBucketBelow": "<{value}",
+  "dataBucketBelow": "< {value}",
   "@dataBucketBelow": {
     "description": "Chart bucket: values below a bound.",
     "placeholders": {
@@ -243,7 +243,7 @@
       }
     }
   },
-  "dataBucketAbove": ">{value}",
+  "dataBucketAbove": "> {value}",
   "@dataBucketAbove": {
     "description": "Chart bucket: values above a bound.",
     "placeholders": {
@@ -323,7 +323,7 @@
   "@dataSymptomMotion": {
     "description": "[medical] Default migraine symptom: symptoms made worse by moving the head or by motion."
   },
-  "dataSymptomBrainFog": "Brouillard mental",
+  "dataSymptomBrainFog": "Brouillard cérébral",
   "@dataSymptomBrainFog": {
     "description": "[medical] Default migraine symptom: trouble thinking clearly or concentrating."
   },
@@ -2021,7 +2021,7 @@
       }
     }
   },
-  "reportMonthlyWithoutHeadache": "{count, plural, one{Comprend {count} jour avec uniquement des crises sans maux de tête.} other{Comprend {count} jours avec uniquement des crises sans maux de tête.}}",
+  "reportMonthlyWithoutHeadache": "{count, plural, one{Comprend {count} jour avec uniquement des crises sans céphalées.} other{Comprend {count} jours avec uniquement des crises sans céphalées.}}",
   "@reportMonthlyWithoutHeadache": {
     "description": "Note under the monthly chart: days whose only attacks had no headache (aura only, vertigo).",
     "placeholders": {
@@ -2186,7 +2186,7 @@
       }
     }
   },
-  "reportWithoutHeadacheSummary": "{events} des {total} entrées ({pct} %) ont été enregistrées sans maux de tête : {aura} avec aura, {vertigo} avec vertiges ou étourdissements, {other} autres.",
+  "reportWithoutHeadacheSummary": "{events} des {total} entrées ({pct} %) ont été enregistrées sans céphalées : {aura} avec aura, {vertigo} avec vertiges ou étourdissements, {other} autres.",
   "@reportWithoutHeadacheSummary": {
     "description": "[medical] Report: attacks recorded with no headache, by kind.",
     "placeholders": {
@@ -2483,11 +2483,11 @@
   "@reportHeadingSummary": {
     "description": "Report section heading."
   },
-  "reportHeadingWithoutHeadache": "Crises sans maux de tête",
+  "reportHeadingWithoutHeadache": "Crises sans céphalées",
   "@reportHeadingWithoutHeadache": {
     "description": "[medical] Report section heading: migraine attacks with no headache (aura only, vertigo, other)."
   },
-  "reportWithoutHeadacheNote": "Entrées marquées comme sans maux de tête : aura uniquement, vertiges ou autres symptômes sans douleur. Elles comptent comme des jours de migraine ci-dessus. L'intensité n'est pas évaluée pour elles, donc l'intensité moyenne couvre uniquement les crises avec céphalées. Quand l'aura et les vertiges sont tous deux enregistrés, l'entrée compte comme « avec aura ».",
+  "reportWithoutHeadacheNote": "Entrées marquées comme sans céphalées : aura uniquement, vertiges ou autres symptômes sans douleur. Elles comptent comme des jours de migraine ci-dessus. L'intensité n'est pas évaluée pour elles, donc l'intensité moyenne couvre uniquement les crises avec céphalées. Quand l'aura et les vertiges sont tous deux enregistrés, l'entrée compte comme « avec aura ».",
   "@reportWithoutHeadacheNote": {
     "description": "[medical] Report note under 'Attacks without headache'."
   },
