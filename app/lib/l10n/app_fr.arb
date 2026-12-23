@@ -375,7 +375,7 @@
   "@medClassTriptan": {
     "description": "[medical] Class of acute migraine medication."
   },
-  "medClassErgot": "Dérivé de l'ergot de seigle",
+  "medClassErgot": "Dérivé ergoté",
   "@medClassErgot": {
     "description": "[medical] Class of acute migraine medication (ergotamines)."
   },
@@ -399,7 +399,7 @@
   "@medClassDitan": {
     "description": "[medical] Class of acute migraine medication (lasmiditan)."
   },
-  "medClassAntiemetic": "Anti-nausée",
+  "medClassAntiemetic": "Anti-nauséeux",
   "@medClassAntiemetic": {
     "description": "[medical] Class of medication against nausea (antiemetic)."
   },
@@ -443,7 +443,7 @@
   "@medClassAntiemeticExamples": {
     "description": "[medical] Examples under the class name. Generic drug names."
   },
-  "medClassOtherExamples": "tout le reste",
+  "medClassOtherExamples": "tout autre médicament",
   "@medClassOtherExamples": {
     "description": "Under 'Other' in the medication class picker."
   },
@@ -451,7 +451,7 @@
   "@overuseNoticeTitle": {
     "description": "[medical] Title of the notice shown when acute-medication days reached the ICHD-3 medication-overuse reference level in each of the last 3 months. Calm and factual; not a warning or a diagnosis."
   },
-  "overuseNoticeBody": "Au cours de chacun des 3 derniers mois complets, vos jours avec traitement de crise ont atteint un niveau que les recommandations sur les céphalées (ICHD-3) utilisent pour évaluer la céphalée par abus médicamenteux, dans laquelle l'usage fréquent de traitements de crise peut rendre les céphalées plus fréquentes. Il s'agit d'un décompte de ce que vous avez consigné, et non d'un diagnostic. Ne modifiez pas la façon dont vous prenez un médicament à cause de cela ; il peut être utile d'en parler à votre médecin.",
+  "overuseNoticeBody": "Au cours de chacun des 3 derniers mois complets, vos jours avec traitement de crise ont atteint un niveau que les recommandations sur les céphalées (ICHD-3) utilisent pour évaluer la céphalée par abus médicamenteux, où une prise fréquente de ces traitements peut rendre les céphalées plus fréquentes. Il s'agit d'un décompte de ce que vous avez consigné, et non d'un diagnostic. Ne modifiez pas la façon dont vous prenez un médicament pour autant. Il peut être utile d'en parler à votre médecin.",
   "@overuseNoticeBody": {
     "description": "[medical] Body of the medication-overuse notice. It must not say the user has medication-overuse headache, and must not tell them to stop or change a medication. Needs a second reviewer."
   },
@@ -1174,7 +1174,7 @@
   "@monthlyFootnote": {
     "description": "Note under the monthly chart. The '*' marks the current, unfinished month on the chart."
   },
-  "monthlyFootnoteWithLower": "Jours avec migraine, pas entrées. * mois en cours. Partie inférieure d'une barre : jours avec uniquement des crises sans maux de tête.",
+  "monthlyFootnoteWithLower": "Nombre de jours avec migraine, et non d'entrées. * mois en cours. Partie inférieure d'une barre : jours avec uniquement des crises sans maux de tête.",
   "@monthlyFootnoteWithLower": {
     "description": "Note under the monthly chart when some bars have a lighter lower part. The '*' marks the current, unfinished month."
   },
@@ -2620,7 +2620,7 @@
   "@reportHeadingEntries": {
     "description": "Report section heading: the list of logged attacks."
   },
-  "reportEntriesNote": "Du plus récent au plus ancien. Les heures sont affichées dans le fuseau où chaque entrée a été consignée. Int. « aucune » : une crise sans maux de tête.",
+  "reportEntriesNote": "Du plus récent au plus ancien. Les heures sont affichées dans le fuseau où chaque entrée a été consignée. Int. « aucune » : une crise sans céphalées.",
   "@reportEntriesNote": {
     "description": "Report note above the entries table. \"none\" is reportSeverityNone; 'Sev' is reportColumnSev."
   },
@@ -3507,7 +3507,7 @@
       }
     }
   },
-  "reportCalendarLegendUnrated": "Crise sans maux de tête ou intensité non enregistrée",
+  "reportCalendarLegendUnrated": "Crise sans céphalées ou intensité non enregistrée",
   "@reportCalendarLegendUnrated": {
     "description": "[medical] Report: calendar legend, beside an empty outlined square: a day with a migraine that has no severity, either an attack without headache or one where severity was not recorded."
   },
