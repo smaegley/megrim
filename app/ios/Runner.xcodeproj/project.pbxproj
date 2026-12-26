@@ -64,6 +64,7 @@
 		4C31304EF00000002AE2467A /* pl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pl"; path = "pl.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		4C31304EF0000000C9F1279C /* uk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "uk"; path = "uk.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		4C31304EF00000007D90298B /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "de"; path = "de.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		4C31304EF0000000CC75CECE /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "fr"; path = "fr.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -208,6 +209,7 @@
 				pl,
 				uk,
 				de,
+				fr,
 			);
 			mainGroup = 97C146E51CF9000F007C117D;
 			packageReferences = (
@@ -332,6 +334,7 @@
 				4C31304EF00000002AE2467A /* pl */,
 				4C31304EF0000000C9F1279C /* uk */,
 				4C31304EF00000007D90298B /* de */,
+				4C31304EF0000000CC75CECE /* fr */,
 			);
 			name = InfoPlist.strings;
 			sourceTree = "<group>";

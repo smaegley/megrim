@@ -75,6 +75,7 @@ const _configs = [
   _Config('en-GB', [Locale('en', 'GB')], full: false),
   _Config('it-IT', [Locale('it', 'IT')], full: false), // not shipped: falls back to English
   _Config('de-DE', [Locale('de', 'DE')]),
+  _Config('fr-FR', [Locale('fr', 'FR')]),
   _Config('cs-CZ', [Locale('cs', 'CZ')]),
   _Config('pl-PL', [Locale('pl', 'PL')]),
   _Config('uk-UA', [Locale('uk', 'UA')]),
