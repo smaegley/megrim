@@ -610,7 +610,9 @@ Future<Uint8List> renderReportPdf(
       // Symptoms from 74 to 86 for "Lichtempfindlichkeit," on one line; Head, Triggers and Notes
       // gave up the room. Sev went from 27 to 33: translations abbreviate its header and the
       // longest ("Schw.", "Nasil.") need that much.
-      flex: const [66, 28, 33, 43, 27, 54, 86, 64, 80, 50],
+      // 2026-12-26: Time went from 28 to 31 for French "Heure"; Notes gave up the room (33 for Time
+      // cost the Polish report a page).
+      flex: const [66, 31, 33, 43, 27, 54, 86, 64, 80, 47],
       rightAlign: const [false, false, true, false, false, false, false, false, false, false],
     ),
   ];
