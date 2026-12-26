@@ -447,7 +447,7 @@
   "@medClassOtherExamples": {
     "description": "Under 'Other' in the medication class picker."
   },
-  "overuseNoticeTitle": "Jours de médication à un niveau de référence",
+  "overuseNoticeTitle": "Jours avec traitement de crise à un niveau de référence",
   "@overuseNoticeTitle": {
     "description": "[medical] Title of the notice shown when acute-medication days reached the ICHD-3 medication-overuse reference level in each of the last 3 months. Calm and factual; not a warning or a diagnosis."
   },
@@ -1170,7 +1170,7 @@
       }
     }
   },
-  "monthlyFootnote": "Jours avec migraine, pas entrées. * mois en cours.",
+  "monthlyFootnote": "Nombre de jours avec migraine, et non d'entrées. * mois en cours.",
   "@monthlyFootnote": {
     "description": "Note under the monthly chart. The '*' marks the current, unfinished month on the chart."
   },
@@ -2007,7 +2007,7 @@
   "@reportChartMonthly": {
     "description": "Report chart title."
   },
-  "reportMonthlyNote": "Jours avec migraine, pas entrées ; une migraine de plusieurs jours compte chaque jour.",
+  "reportMonthlyNote": "Nombre de jours avec migraine, et non d'entrées ; une migraine de plusieurs jours compte chaque jour.",
   "@reportMonthlyNote": {
     "description": "Note under the monthly chart."
   },
@@ -2302,7 +2302,7 @@
       }
     }
   },
-  "reportPreventiveSince": "{medication} : depuis {start}",
+  "reportPreventiveSince": "{medication} : depuis le {start}",
   "@reportPreventiveSince": {
     "description": "[medical] Report: a preventive medication still taken. {medication} is its name and dose as the user typed them.",
     "placeholders": {
@@ -2523,7 +2523,7 @@
   "@reportHeadingMedDays": {
     "description": "[medical] Report section heading: days with as-needed (acute) medication."
   },
-  "reportMedDaysNote": "Jours distincts par mois avec au moins une dose ; un jour avec deux classes compte une fois sous « Toutes ». Niveaux de référence (ICHD-3 8.2) : 10 jours par mois pour les triptans, les dérivés de l'ergot de seigle, les opioïdes et les antalgiques combinés ; 15 pour les antalgiques simples ; 10 au total pour un mélange de ces classes. Les gépants, les ditans et les médicaments anti-nausée sont comptés mais non comparés. * mois en cours.",
+  "reportMedDaysNote": "Jours distincts par mois avec au moins une dose ; un jour avec deux classes compte une fois sous « Toutes ». Niveaux de référence (ICHD-3 8.2) : 10 jours par mois pour les triptans, les dérivés ergotés, les opioïdes et les antalgiques combinés ; 15 pour les antalgiques simples ; 10 au total pour un mélange de ces classes. Les gépants, les ditans et les anti-nauséeux sont comptés mais non comparés. * mois en cours.",
   "@reportMedDaysNote": {
     "description": "[medical] Report note under the medication-days table. \"Any\" is the column header reportColumnAny. ICHD-3 8.2 is the headache classification's section on medication overuse. Needs a second reviewer."
   },
@@ -3329,7 +3329,7 @@
   "@medsAcuteTitle": {
     "description": "Section heading: acute medications, taken to treat a migraine attack."
   },
-  "medsAcuteHint": "Liste établie à partir de vos entrées. La classe sert à compter les jours de médication dans les statistiques.",
+  "medsAcuteHint": "Liste établie à partir de vos entrées. La classe sert à compter les jours avec traitement de crise dans les statistiques.",
   "@medsAcuteHint": {
     "description": "[medical] Under 'Taken for an attack': the list is built from what was typed in entries; the class (triptan, etc.) is used to count medication days."
   },
@@ -3407,7 +3407,7 @@
       }
     }
   },
-  "vocabManageTitle": "Gérer {item}",
+  "vocabManageTitle": "Gérer : {item}",
   "@vocabManageTitle": {
     "description": "Screen title for editing a list of choices; {item} is the list's name as it reads mid-sentence, e.g. 'Manage suspected triggers'.",
     "placeholders": {
@@ -3427,7 +3427,7 @@
       }
     }
   },
-  "medClassPickerHint": "Utilisé pour compter les jours de médication par classe. Facultatif ; vous pouvez le modifier plus tard dans Réglages › Médicaments.",
+  "medClassPickerHint": "Utilisé pour compter les jours avec traitement de crise par classe. Facultatif ; vous pouvez le modifier plus tard dans Réglages › Médicaments.",
   "@medClassPickerHint": {
     "description": "[medical] Hint under the medication class picker's title. Keep the '›' between Settings and Medications."
   },
