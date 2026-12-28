@@ -1,26 +1,32 @@
 # Megrim — where things stand
 
-_Last updated: 2026-12-19: **v1.0.11 is out everywhere** (Ukrainian; translations only): GitHub 12-12 (APK verified: 1.0.11 (16), signer `c316cce2…`, permissions unchanged), App Store build 17 and F-Droid 161–163 both confirmed 12-19. Announced on issue #22 on 12-19, with the Weblate changes listed for the translator to check. #28 moved to a later release. C2 (widget, iOS Live Activity) is deferred to 1.1.0._
+_Last updated: 2026-12-28: **v1.0.12 release commit prepared** (French and German; the phone's own texts translated; PDF columns): version 1.0.12+17, F-Droid 171–173, iOS build 18; waiting for Steve's tag. v1.0.11 is out everywhere (GitHub 12-12, App Store build 17 and F-Droid 161–163 confirmed 12-19). #28 moved to a later release. C2 (widget, iOS Live Activity) is deferred to 1.1.0._
 
 A resume-here snapshot: what is shipped, what is in flight, and what the open threads are.
 `docs/SPEC.md` §12 remains the detailed running history; this file is the short version.
 
 ## Next steps (as of 2026-11-12)
 
-**`v1.0.12` (in progress on `feat/l10n-1.0.12`, started 2026-12-19; translations release):**
-- Waiting for French: a translator wrote to Steve on 12-19 that they will finish it in the next
-  few days. Then render French, switch it on, and do the release steps.
-- On the branch: **German switched on** (rendered and reviewed 12-19; wording fixes went through
-  Weblate, PR #50, with three Polish and Czech PDF headers that broke mid-word); the PDF entries
-  table's Date, Sev and Symptoms columns widened (German and Ukrainian dates on one line); the
-  **app-icon shortcut and iOS's Face ID question translated** (three new messages,
-  `native*`, written into `values-<lang>/strings.xml`, `<lang>.lproj/InfoPlist.strings` and the
-  Xcode project by `tools/l10n.py sync`); CI actions bumped off Node.js 20.
-- Steve's check, 2026-12-19: passed. `flutter build ios --no-codesign` on the Mac built, and
-  the app bundle holds `de.lproj/InfoPlist.strings` with both German texts, so Xcode accepts
-  the project file the VM edited. Not looked at on screen (`.claude/test-l10n-1.0.12.md` A2,
-  A3, optional). CI runs only on `main` and on pull
-  requests, so the bumped actions first run when the branch is merged.
+**`v1.0.12` (release commit 2026-12-28; version 1.0.12+17, F-Droid 171–173, iOS build 18;
+translations release):** steps in `.claude/test-release-1.0.12.md`.
+- **German switched on** (rendered and reviewed 12-19; wording fixes went through Weblate,
+  PR #50, with three Polish and Czech PDF headers that broke mid-word).
+- **French switched on** (12-26/28). A native speaker (`younrx`, from issue #22) made 20 edits
+  on Weblate between 12-19 and 12-22 and has not said whether they are finished; Steve chose
+  to go ahead on 12-26. Rendered 12-26: eight texts brought in line with the reviewer's own
+  wording (Weblate PR #53), and the PDF's Time column widened from 28 to 31 for "Heure".
+  Steve's emulator and iOS-build test passed 12-28 (`.claude/test-ship-fr.md`).
+- The PDF entries table's Date, Time, Sev and Symptoms columns widened (German and most
+  Ukrainian dates on one line; one Ukrainian date form, "13 черв. 2025 р.", still wraps).
+- **The app-icon shortcut and iOS's Face ID question translated** (three messages, `native*`,
+  written into `values-<lang>/strings.xml`, `<lang>.lproj/InfoPlist.strings` and the Xcode
+  project by `tools/l10n.py sync`). The `.lproj` folders may also change the App Store page's
+  "Languages" line (English only so far): look after the release.
+- CI actions bumped off Node.js 20; `release.yml` uses them for the first time at this tag.
+- Mac, 2026-12-28: adb 37.0.0 predated macOS 27 and its daemon crashed on every start, hiding
+  the emulator from `flutter run`; `sdkmanager "platform-tools"` (37.0.3) fixed it. Test
+  scripts now start with an adb update and check.
+- No store screenshot retake: no screen changed since v1.0.11.
 - Not in it: #28 (`share_plus`), #33, Spanish, Chinese.
 
 **`v1.0.11` (tagged and published on GitHub 2026-12-12; translations only):**

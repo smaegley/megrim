@@ -9,7 +9,7 @@ Non-blocking improvements captured for later. Not committed to a release; groom 
 > #19, #20, #22(a), #26, #27 and #23 (3) on Android.** Still open:
 > - **`v1.0.10` (2026-12-05) shipped #32** (a 12-month calendar page in the PDF, GitHub issue
 >   #23) and the first two translations, Czech and Polish. `v1.0.11` adds Ukrainian
->   (translations only). **Next release after that (planned): #28**
+>   and `v1.0.12` French and German (translations only). **Next release after that (planned): #28**
 >   (`share_plus` before the next Flutter upgrade). #29 (App Store header and iPhone
 >   Duo screenshots) went out with `v1.0.9` (2026-11-10).
 > - **1.1.0:** #23 (2) home-screen widget on both platforms and #23 (3) iOS Live Activity (group

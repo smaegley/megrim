@@ -1,0 +1,4 @@
+• Megrim in French and German: the app, its notifications and the PDF report follow your phone's language. Thank you to the volunteer translators and the French reviewer.
+• The app-icon shortcut and, on iPhone, the Face ID question are now translated too.
+• PDF report: wider table columns, so headers no longer break mid-word in other languages.
+• No new permissions, no database change.

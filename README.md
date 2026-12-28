@@ -120,8 +120,8 @@ It is free, and it will stay free. If you live with migraines too, I hope it hel
 
 ## Status
 
-**Latest release: [`v1.0.11`](https://github.com/smaegley/megrim/releases/tag/v1.0.11)**
-(2026-12-12). App id `org.maegley.megrim`.
+**Latest release: [`v1.0.12`](https://github.com/smaegley/megrim/releases/tag/v1.0.12)**
+(2026-12-28). App id `org.maegley.megrim`.
 
 - **F-Droid:** in the catalogue since 2026-08-23
   ([!43692](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/43692)); new `v*` tags are
@@ -140,6 +140,12 @@ planned and proposed work is in [`docs/BACKLOG.md`](docs/BACKLOG.md).
 Newest first. Full notes for each release are on the
 [Releases page](https://github.com/smaegley/megrim/releases).
 
+- **`v1.0.12`** (2026-12-28):
+  - **French and German:** the app, its notifications and the PDF report follow your phone's
+    language, thanks to volunteer translators and a native French reviewer on
+    [Hosted Weblate](https://hosted.weblate.org/projects/megrim/).
+  - The app-icon shortcut and, on iPhone, the Face ID question are translated in every language.
+  - PDF report: wider table columns, so headers and long words no longer break mid-word.
 - **`v1.0.11`** (2026-12-12):
   - **Ukrainian:** the app, its notifications and the PDF report follow your phone's language,
     thanks to a volunteer translator on
@@ -319,7 +325,7 @@ This is a hobby project with no SLA; see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 Megrim is translated by volunteers on [Hosted Weblate](https://hosted.weblate.org/projects/megrim/),
 in the browser, with no Git or Flutter needed. Start with the
 [translator guide](docs/TRANSLATING.md). The app is in **English, Czech,
-Polish and Ukrainian**; another language is added once it is complete and has been checked
+French, German, Polish and Ukrainian**; another language is added once it is complete and has been checked
 against the English text and on every screen.
 
 ## License
