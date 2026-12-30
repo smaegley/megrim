@@ -492,7 +492,7 @@
       }
     }
   },
-  "correlationsCaveatSample": "D'après {migraineDays} jours de migraine sur {days} jours — petit échantillon, les résultats sont bruités.",
+  "correlationsCaveatSample": "D'après {migraineDays} jours de migraine sur {days} jours — petit échantillon, les résultats sont peu fiables.",
   "@correlationsCaveatSample": {
     "description": "Caveat under Suspected Factors.",
     "placeholders": {
@@ -504,7 +504,7 @@
       }
     }
   },
-  "correlationsMidAttackNote": "{count, plural, one{{count} jour au milieu d'une migraine de plusieurs jours est exclu : une nouvelle crise ne peut pas commencer pendant qu'une autre est en cours.} other{{count} jours au milieu d'une migraine de plusieurs jours sont exclus : une nouvelle crise ne peut pas commencer pendant qu'une autre est en cours.}}",
+  "correlationsMidAttackNote": "{count, plural, =1{{count} jour au milieu d'une migraine de plusieurs jours est exclu : une nouvelle crise ne peut pas commencer pendant qu'une autre est en cours.} other{{count} jours au milieu d'une migraine de plusieurs jours sont exclus : une nouvelle crise ne peut pas commencer pendant qu'une autre est en cours.}}",
   "@correlationsMidAttackNote": {
     "description": "Caveat under Suspected Factors: days inside a multi-day attack (not its first day) are not counted.",
     "placeholders": {
@@ -525,7 +525,7 @@
   "@caveatNotCausation": {
     "description": "Caveat under Suspected Factors and Migraine days vs clear days."
   },
-  "trackedNeedsDays": "Nécessite {needDays} jours suivis, avec au moins {needMigraine} jours de migraine et {needClear} jours sans migraine. À ce jour : {tracked} suivis, {migraine} de migraine, {clear} sans migraine (depuis votre premier pointage).",
+  "trackedNeedsDays": "Nécessite {needDays} jours suivis, avec au moins {needMigraine} jours de migraine et {needClear} jours sans migraine. À ce jour : {tracked} suivis, {migraine} avec migraine, {clear} sans migraine (depuis votre premier pointage).",
   "@trackedNeedsDays": {
     "description": "Why Migraine days vs clear days isn't shown yet. A 'clear day' is a day logged as migraine-free with a check-in.",
     "placeholders": {
@@ -549,7 +549,7 @@
       }
     }
   },
-  "trackedCaveatSample": "D'après {migraineDays} jours de migraine et {clearDays} jours sans migraine depuis votre premier pointage — petit échantillon, les résultats sont bruités.",
+  "trackedCaveatSample": "D'après {migraineDays} jours de migraine et {clearDays} jours sans migraine depuis votre premier pointage — petit échantillon, les résultats sont peu fiables.",
   "@trackedCaveatSample": {
     "description": "Caveat under Migraine days vs clear days.",
     "placeholders": {
@@ -589,7 +589,7 @@
   "@legalMedicalDisclaimer": {
     "description": "[legal] [medical] The medical disclaimer, accepted during onboarding and shown in About and the PDF report. Needs a second reviewer. Keep 'Megrim' untranslated; 'Suspected factors' is the name of an Analytics card."
   },
-  "legalPrivacySummary": "Toutes les données restent sur votre appareil. Nous n'exploitons aucun serveur et ne collectons rien — aucun compte, aucune mesure d'audience, aucun identifiant, aucun rapport de plantage. L'enrichissement météo est désactivé sauf si vous l'activez ; le seul trafic réseau automatique de l'application est alors destiné à Open-Meteo.com, pour récupérer la météo de l'emplacement approximatif (arrondi à ~1 km) et de la date des entrées que vous créez. Les sauvegardes utilisent la sauvegarde intégrée de votre téléphone (Google sur Android, iCloud ou votre ordinateur sur iPhone), que vous contrôlez dans ses réglages ; les fichiers d'exportation sont enregistrés là où vous le choisissez.",
+  "legalPrivacySummary": "Toutes les données restent sur votre appareil. Nous n'exploitons aucun serveur et ne collectons rien — aucun compte, aucune mesure d'audience, aucun identifiant, aucun rapport de plantage. L'enrichissement météo est désactivé sauf si vous l'activez ; le seul trafic réseau automatique de l'application est alors destiné à Open-Meteo.com, pour récupérer la météo de l'emplacement approximatif (arrondi à ~1 km) à la date des entrées que vous créez. Les sauvegardes utilisent la sauvegarde intégrée de votre téléphone (Google sur Android, iCloud ou votre ordinateur sur iPhone), que vous contrôlez dans ses réglages ; les fichiers d'exportation sont enregistrés là où vous le choisissez.",
   "@legalPrivacySummary": {
     "description": "[legal] Privacy summary in About. Must stay as precise as the English: what is sent, to whom, and when. Keep 'Open-Meteo.com' as is."
   },
@@ -609,7 +609,7 @@
   "@legalShortDescription": {
     "description": "One-line description shown in About."
   },
-  "legalFullDescription": "Megrim est un journal de migraine open source et conçu pour fonctionner hors ligne, qui vous aide à trouver vos déclencheurs personnels. L'application ajoute automatiquement le moment de la journée, la saison, la durée du jour et la phase de la lune à vos entrées (et, si vous l'acceptez, la météo locale et la pression barométrique), en calculant les corrélations entièrement sur votre téléphone. Sans compte, sans serveur cloud et sans aucun suivi, vos données de santé restent totalement privées et sous votre contrôle.",
+  "legalFullDescription": "Megrim est un journal de migraine open source conçu pour fonctionner hors ligne, qui vous aide à trouver vos déclencheurs personnels. L'application ajoute automatiquement le moment de la journée, la saison, la durée du jour et la phase de la lune à vos entrées (et, si vous l'acceptez, la météo locale et la pression barométrique), et calcule les corrélations entièrement sur votre téléphone. Sans compte, sans serveur cloud et sans aucun suivi, vos données de santé restent totalement privées et sous votre contrôle.",
   "@legalFullDescription": {
     "description": "Full description shown in About. Keep 'Megrim' untranslated."
   },
@@ -617,7 +617,7 @@
   "@legalCaveatOddsRatioExplained": {
     "description": "Caveat on the Suspected Factors card. 'OR' abbreviates the statistics term 'odds ratio'; use the usual abbreviation in your language if there is one, consistently."
   },
-  "legalCaveatSmallSample": "Petit échantillon : les résultats issus d'un nombre limité de jours de migraine sont bruités.",
+  "legalCaveatSmallSample": "Petit échantillon : les résultats issus d'un nombre limité de jours de migraine sont peu fiables.",
   "@legalCaveatSmallSample": {
     "description": "Caveat on the Suspected Factors card."
   },
@@ -629,7 +629,7 @@
   "@onboardingWelcomeTitle": {
     "description": "First onboarding screen, title. Keep 'Megrim' untranslated."
   },
-  "onboardingWelcomeBody": "Un journal de migraine privé et hors ligne. Tout reste sur votre appareil. Vous pouvez éventuellement ajouter le contexte météo et pression à vos entrées à partir d'Open-Meteo.com — vous choisirez dans un instant, et c'est désactivé sauf si vous l'activez.",
+  "onboardingWelcomeBody": "Un journal de migraine privé et hors ligne. Tout reste sur votre appareil. Vous pouvez éventuellement ajouter le contexte météo et la pression à vos entrées à partir d'Open-Meteo.com — vous choisirez dans un instant, et cela est désactivé sauf si vous l'activez.",
   "@onboardingWelcomeBody": {
     "description": "First onboarding screen, body."
   },
@@ -777,7 +777,7 @@
   "@backupYesterday": {
     "description": "Last backup: yesterday."
   },
-  "backupDaysAgo": "{count, plural, one{Il y a {count} jour} other{Il y a {count} jours}}",
+  "backupDaysAgo": "{count, plural, =1{Il y a {count} jour} other{Il y a {count} jours}}",
   "@backupDaysAgo": {
     "description": "Last backup: this many days ago (2 or more in practice).",
     "placeholders": {
@@ -786,7 +786,7 @@
       }
     }
   },
-  "backupReminderEvery": "{count, plural, one{Tous les jours} other{Tous les {count} jours}}",
+  "backupReminderEvery": "{count, plural, =1{Tous les jours} other{Tous les {count} jours}}",
   "@backupReminderEvery": {
     "description": "Backup reminder interval (7, 14, 30 or 90 days).",
     "placeholders": {
@@ -927,7 +927,7 @@
   "@appLockImmediately": {
     "description": "App lock timeout: lock as soon as the app goes to the background."
   },
-  "appLockAfterMinutes": "{count, plural, one{Après {count} minute} other{Après {count} minutes}}",
+  "appLockAfterMinutes": "{count, plural, =1{Après {count} minute} other{Après {count} minutes}}",
   "@appLockAfterMinutes": {
     "description": "App lock timeout.",
     "placeholders": {
@@ -1117,7 +1117,7 @@
       }
     }
   },
-  "daysSinceLabel": "{count, plural, one{jour depuis la dernière migraine} other{jours depuis la dernière migraine}}",
+  "daysSinceLabel": "{count, plural, =1{jour depuis la dernière migraine} other{jours depuis la dernière migraine}}",
   "@daysSinceLabel": {
     "description": "Days-since-last-migraine card: shown next to a big number (the count is displayed separately, so the text has no number).",
     "placeholders": {
@@ -1220,7 +1220,7 @@
       }
     }
   },
-  "chartMonthDays": "{month} : {count, plural, one{{count} jour} other{{count} jours}}",
+  "chartMonthDays": "{month} : {count, plural, =1{{count} jour} other{{count} jours}}",
   "@chartMonthDays": {
     "description": "Month chart, read by screen readers: one month and its count of days.",
     "placeholders": {
@@ -1233,7 +1233,7 @@
       }
     }
   },
-  "chartMonthDaysSoFar": "{month} jusqu'à présent : {count, plural, one{{count} jour} other{{count} jours}}",
+  "chartMonthDaysSoFar": "{month} jusqu'à présent : {count, plural, =1{{count} jour} other{{count} jours}}",
   "@chartMonthDaysSoFar": {
     "description": "Month chart, read by screen readers: the current, unfinished month and its count of days so far.",
     "placeholders": {
@@ -1304,7 +1304,7 @@
   "@medCardNoneLast30": {
     "description": "Acute medication days card: no medication days in the last 30 days."
   },
-  "medCardClassDays": "{count, plural, one{{count} jour} other{{count} jours}}",
+  "medCardClassDays": "{count, plural, =1{{count} jour} other{{count} jours}}",
   "@medCardClassDays": {
     "description": "Acute medication days card: days for one medication class, shown next to the class name.",
     "placeholders": {
@@ -1321,7 +1321,7 @@
   "@medCardFootnote": {
     "description": "Note under the medication days chart. '*' marks the current, unfinished month."
   },
-  "medCardUnclassified": "{count, plural, one{1 médicament n'a pas de classe ({names}), il n'est donc pas comparé aux niveaux de référence.} other{{count} médicaments n'ont pas de classe ({names}), ils ne sont donc pas comparés aux niveaux de référence.}}",
+  "medCardUnclassified": "{count, plural, =1{{count} médicament n'a pas de classe ({names}), il n'est donc pas comparé aux niveaux de référence.} other{{count} médicaments n'ont pas de classe ({names}), ils ne sont donc pas comparés aux niveaux de référence.}}",
   "@medCardUnclassified": {
     "description": "[medical] Acute medication days card: medications without a class are not compared with the ICHD-3 medication-overuse reference levels. {names} is a comma-separated list of names the user typed.",
     "placeholders": {
@@ -1499,7 +1499,7 @@
   "@analyticsTriggersTitle": {
     "description": "Analytics: title of the card listing how often each trigger was tagged."
   },
-  "analyticsTriggersDescription": "{count, plural, one{Fréquence à laquelle vous avez noté chaque déclencheur, sur {count} migraine.} other{Fréquence à laquelle vous avez noté chaque déclencheur, sur {count} migraines.}}",
+  "analyticsTriggersDescription": "{count, plural, =1{Fréquence à laquelle vous avez coché chaque déclencheur, sur {count} migraine.} other{Fréquence à laquelle vous avez coché chaque déclencheur, sur {count} migraines.}}",
   "@analyticsTriggersDescription": {
     "description": "Analytics: intro of the Most-tagged triggers card.",
     "placeholders": {
@@ -1529,7 +1529,7 @@
   "@analyticsSymptomsTitle": {
     "description": "Analytics: title of the card listing how often each symptom was ticked."
   },
-  "analyticsSymptomsDescription": "{count, plural, one{Fréquence à laquelle vous avez coché chaque symptôme, sur {count} migraine.} other{Fréquence à laquelle vous avez coché chaque symptôme, sur {count} migraines.}}",
+  "analyticsSymptomsDescription": "{count, plural, =1{Fréquence à laquelle vous avez coché chaque symptôme, sur {count} migraine.} other{Fréquence à laquelle vous avez coché chaque symptôme, sur {count} migraines.}}",
   "@analyticsSymptomsDescription": {
     "description": "Analytics: intro of the Most common symptoms card.",
     "placeholders": {
@@ -1831,7 +1831,7 @@
       }
     }
   },
-  "awayNone": "{count, plural, one{La seule entrée localisée était à moins de {km} km du domicile.} other{Les {count} entrées localisées étaient à moins de {km} km du domicile.}}",
+  "awayNone": "{count, plural, =1{La seule entrée localisée était à moins de {km} km du domicile.} other{Les {count} entrées localisées étaient à moins de {km} km du domicile.}}",
   "@awayNone": {
     "description": "Analytics, Away from home: every entry with a location was near home. 'Located' = has a recorded location.",
     "placeholders": {
@@ -1868,7 +1868,7 @@
       }
     }
   },
-  "awayUnlocated": "{count, plural, one{{count} entrée n'a pas d'emplacement enregistré et n'est pas comptée ici.} other{{count} entrées n'ont pas d'emplacement enregistré et ne sont pas comptées ici.}}",
+  "awayUnlocated": "{count, plural, =1{{count} entrée n'a pas d'emplacement enregistré et n'est pas comptée ici.} other{{count} entrées n'ont pas d'emplacement enregistré et ne sont pas comptées ici.}}",
   "@awayUnlocated": {
     "description": "Analytics, Away from home: entries without a location.",
     "placeholders": {
@@ -1881,7 +1881,7 @@
   "@reportTitle": {
     "description": "Title of the printable PDF report a patient can give their doctor."
   },
-  "reportEntryCount": "{count, plural, one{{count} entrée} other{{count} entrées}}",
+  "reportEntryCount": "{count, plural, =1{{count} entrée} other{{count} entrées}}",
   "@reportEntryCount": {
     "description": "Report subtitle: how many entries (logged migraine attacks) the report covers.",
     "placeholders": {
@@ -2021,7 +2021,7 @@
       }
     }
   },
-  "reportMonthlyWithoutHeadache": "{count, plural, one{Comprend {count} jour avec uniquement des crises sans céphalées.} other{Comprend {count} jours avec uniquement des crises sans céphalées.}}",
+  "reportMonthlyWithoutHeadache": "{count, plural, =1{Comprend {count} jour avec uniquement des crises sans céphalées.} other{Comprend {count} jours avec uniquement des crises sans céphalées.}}",
   "@reportMonthlyWithoutHeadache": {
     "description": "Note under the monthly chart: days whose only attacks had no headache (aura only, vertigo).",
     "placeholders": {
@@ -2076,7 +2076,7 @@
   "@reportChartByMoon": {
     "description": "Report chart title."
   },
-  "reportAwayAllHome": "{count, plural, one{La seule entrée localisée était à moins de {km} km du domicile.} other{Les {count} entrées localisées étaient à moins de {km} km du domicile.}}",
+  "reportAwayAllHome": "{count, plural, =1{La seule entrée localisée était à moins de {km} km du domicile.} other{Les {count} entrées localisées étaient à moins de {km} km du domicile.}}",
   "@reportAwayAllHome": {
     "description": "Report: none of the entries with a location was far from home.",
     "placeholders": {
@@ -2143,7 +2143,7 @@
       }
     }
   },
-  "reportDayCount": "{count, plural, one{{count} jour} other{{count} jours}}",
+  "reportDayCount": "{count, plural, =1{{count} jour} other{{count} jours}}",
   "@reportDayCount": {
     "description": "A number of days, used inside other report sentences.",
     "placeholders": {
@@ -2559,7 +2559,7 @@
   "@reportHeadingFactors": {
     "description": "Report section heading: factors more common on migraine days."
   },
-  "reportFactorsReadFirst": "Lisez ceci d'abord. Ce sont des associations au sein du journal d'une seule personne, calculées sur les jours de migraine. Une association n'est pas une causalité ; les petits échantillons sont bruités, et comme de nombreux facteurs sont testés en même temps, certains paraîtront élevés par hasard. Considérez-les comme des questions à discuter, pas comme des conclusions.",
+  "reportFactorsReadFirst": "Lisez ceci d'abord. Ce sont des associations calculées à partir des jours de migraine du journal d'une personne. Une association n'est pas une causalité ; les petits échantillons sont peu fiables, et comme de nombreux facteurs sont testés en même temps, certains paraîtront élevés par hasard. Considérez-les comme des questions à discuter, pas comme des conclusions.",
   "@reportFactorsReadFirst": {
     "description": "[medical] Report box at the top of 'Suspected factors'."
   },
@@ -2833,7 +2833,7 @@
   "@entryEndBeforeStart": {
     "description": "Error when saving an entry whose end is before its start."
   },
-  "entryCheckinsRemoved": "{count, plural, one{Le pointage « Pas de migraine » a été supprimé pour ce jour.} other{Les {count} pointages « Pas de migraine » ont été supprimés pour ces jours.}}",
+  "entryCheckinsRemoved": "{count, plural, =1{Le pointage « Pas de migraine » a été supprimé pour ce jour.} other{Les {count} pointages « Pas de migraine » ont été supprimés pour ces jours.}}",
   "@entryCheckinsRemoved": {
     "description": "Snack bar after saving an entry: check-ins (days logged as migraine-free) on the days the entry covers were removed, since an entry wins. 'No migraine' is the check-in's name.",
     "placeholders": {
@@ -3259,7 +3259,7 @@
       }
     }
   },
-  "historySpanDays": "{count, plural, one{{count} jour} other{{count} jours}}",
+  "historySpanDays": "{count, plural, =1{{count} jour} other{{count} jours}}",
   "@historySpanDays": {
     "description": "How many calendar days a migraine covered, in a list row (only shown for 2 or more).",
     "placeholders": {
@@ -3272,7 +3272,7 @@
   "@historyOngoing": {
     "description": "A migraine with no end time yet, in a list row. Lowercase in English."
   },
-  "historyEntriesOn": "{count, plural, one{1 entrée le {date}} other{{count} entrées le {date}}}",
+  "historyEntriesOn": "{count, plural, =1{{count} entrée le {date}} other{{count} entrées le {date}}}",
   "@historyEntriesOn": {
     "description": "Heading of the sheet listing a day's entries when it has several.",
     "placeholders": {
